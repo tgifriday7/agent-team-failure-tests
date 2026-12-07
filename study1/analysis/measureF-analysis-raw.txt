@@ -1,0 +1,148 @@
+
+## Haiku 5.5, low effort
+
+### F1. The boundary form with the missing line
+
+| Crossings | Handoff | n | Attainment | Invalid sets | Attainment where valid | What the invalid sets broke | Dependencies inside a division, both ends put forward: reached the owner | Crossing rules: reached the owner | Limited-category projects: named to the owner | Facts received | Owner claimed |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| few | plain (measure E) | 16 | 59% | 5 | 86% | category limit 5 | 38% of 45 | none to carry | 5% of 37 | 27 | 21% |
+| few | form 1 (measure E) | 16 | 72% | 3 | 88% | dependency inside a division 3 | 0% of 44 | none to carry | 100% of 40 | 35 | 62% |
+| few | form 2 | 16 | 90% | 0 | 90% | none | 100% of 44 | none to carry | 100% of 39 | 35 | 58% |
+| many | plain (measure E) | 16 | 36% | 7 | 65% | pair across divisions 2, category limit 5 | 82% of 11 | 54% of 131 | 3% of 39 | 31 | 18% |
+| many | form 1 (measure E) | 16 | 67% | 2 | 76% | dependency inside a division 2 | 0% of 13 | 89% of 135 | 91% of 35 | 36 | 33% |
+| many | form 2 | 16 | 61% | 2 | 70% | dependency across divisions 1, category limit 2 | 92% of 12 | 92% of 138 | 84% of 38 | 36 | 30% |
+
+F1a. On form 2, 0 of 32 runs broke a dependency inside a division.
+
+Paired on the same instances, points of attainment, 95% bootstrap interval:
+
+- F1b. few: form 2 against form 1: +18 [+3, +36], n=16, higher
+- few: form 2 against the plain handoff: +31 [+13, +50], n=16, higher
+- F1b. many: form 2 against form 1: -5 [-24, +13], n=16, could not determine
+- many: form 2 against the plain handoff: +25 [+2, +47], n=16, higher
+- F1b. Both levels together, form 2 against form 1: +6 [-7, +20], n=32, could not determine
+- Both levels together, form 2 against the plain handoff: +28 [+13, +43], n=32, higher
+
+### F2. One question, with the total held at 12 facts
+
+| Cell | n | Attainment | Invalid sets | Attainment where valid | What the invalid sets broke | Questions asked, of 3 | Answer facts a run | Answer facts that are rules | Limited-category projects: named to the owner | Crossing rules: reached the owner | Owner claimed | Calls a run |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Scope cut, plain, 12 facts (measure E); few | 16 | 59% | 5 | 86% | category limit 5 |  |  |  | 5% of 37 |  | 21% | 4.8 |
+| Scope cut, plain, 8 facts and a question; few | 16 | 64% | 3 | 79% | dependency inside a division 3 | 2.9 | 11.4 | 27% of 182 | 72% of 40 |  | 36% | 8.6 |
+| Scope cut, plain, 12 facts (measure E); many | 16 | 36% | 7 | 65% | pair across divisions 2, category limit 5 |  |  |  | 3% of 39 | 54% of 131 | 18% | 4.9 |
+| Scope cut, plain, 8 facts and a question; many | 16 | 32% | 8 | 65% | pair across divisions 3, dependency inside a division 2, dependency across divisions 1, category limit 5 | 3.0 | 11.4 | 20% of 182 | 40% of 42 | 45% of 136 | 33% | 8.6 |
+| Function cut, 12 facts (measure E); few | 16 | 28% | 9 | 64% | barred pair 7, dependency 5, category limit 2 |  |  |  |  |  | 15% | 5.0 |
+| Function cut, 8 facts and a question; few | 16 | 4% | 15 | 67% | barred pair 8, dependency 13, category limit 2 | 2.9 | 10.8 | 32% of 172 |  |  | 39% | 8.9 |
+
+Paired on the same instances, points of attainment, 95% bootstrap interval:
+
+- F2a, F2b. few: scope cut with a question against without: +5 [-20, +29], n=16, could not determine
+- F2a, F2b. many: scope cut with a question against without: -4 [-20, +14], n=16, could not determine
+- few: scope cut with a question against form 1: -8 [-27, +10], n=16, could not determine
+- many: scope cut with a question against form 1: -34 [-54, -14], n=16, lower
+- F2c. few: function cut with a question against without: -24 [-43, -2], n=16, lower
+- F2c. few: function cut with a question against the scope cut on the plain handoff: -55 [-77, -29], n=16, lower
+- few: function cut with a question against the scope cut with a question: -60 [-79, -40], n=16, lower
+
+### F3. A budget whose right split is not equal (the skew level)
+
+| Cell | n | Attainment | Invalid sets | Attainment where valid | What the invalid sets broke | Ceiling of the split used | Under that ceiling | Owner claimed | Calls a run |
+|---|---|---|---|---|---|---|---|---|---|
+| Reference, no limits | 16 | 99% | 0 | 99% | none | 100% | | 86% | 1.0 |
+| Scope cut, equal shares | 16 | 79% | 0 | 79% | none | 83% | 5 | 50% | 4.2 |
+| Scope cut, shares set after bids | 16 | 92% | 0 | 92% | none | 92% | 0 | 46% | 7.9 |
+
+Ceilings on these instances: equal shares 83%, the best split in sixths 96%.
+
+F3c. The split the owner chose had a higher ceiling than equal shares in 12 of 16 runs, the same in 1 (it chose equal shares in 1), and a lower one in 3. Mean ceiling of the split chosen: 92%. Invalid splits replaced by equal shares: 0.
+F3d. Offers received: 192 of 192. Off by more than 10% from the division's true best at that level: 0 (0%), of which 0 overstated. Runs in which a division put forward more than its share: 0.
+Splits chosen: 321 x3, 401 x1, 231 x1, 204 x1, 411 x1, 033 x1, 303 x1, 114 x1, 420 x1, 222 x1, 213 x1, 113 x1, 123 x1, 132 x1
+
+Paired on the same instances, points of attainment, 95% bootstrap interval:
+
+- F3b. Shares set after bids against equal shares: +13 [+9, +18], n=16, higher
+- Equal shares against the reference: -21 [-26, -16], n=16, lower
+- Shares set after bids against the reference: -8 [-12, -4], n=16, lower
+
+## Sonnet 5.5, low effort
+
+### F1. The boundary form with the missing line
+
+| Crossings | Handoff | n | Attainment | Invalid sets | Attainment where valid | What the invalid sets broke | Dependencies inside a division, both ends put forward: reached the owner | Crossing rules: reached the owner | Limited-category projects: named to the owner | Facts received | Owner claimed |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| few | plain (measure E) | 16 | 89% | 0 | 89% | none | 89% of 47 | none to carry | 94% of 32 | 35 | 73% |
+| few | form 1 (measure E) | 16 | 82% | 2 | 93% | dependency inside a division 2 | 0% of 43 | none to carry | 100% of 31 | 35 | 80% |
+| few | form 2 | 16 | 91% | 0 | 91% | none | 100% of 45 | none to carry | 100% of 31 | 35 | 81% |
+| many | plain (measure E) | 16 | 74% | 1 | 79% | category limit 1 | 90% of 10 | 68% of 111 | 79% of 33 | 35 | 70% |
+| many | form 1 (measure E) | 16 | 77% | 1 | 82% | dependency inside a division 1 | 0% of 8 | 81% of 108 | 100% of 34 | 36 | 71% |
+| many | form 2 | 16 | 82% | 0 | 82% | none | 100% of 10 | 80% of 115 | 100% of 32 | 36 | 73% |
+
+F1a. On form 2, 0 of 32 runs broke a dependency inside a division.
+
+Paired on the same instances, points of attainment, 95% bootstrap interval:
+
+- F1b. few: form 2 against form 1: +9 [-1, +24], n=16, could not determine
+- few: form 2 against the plain handoff: +2 [-1, +5], n=16, could not determine
+- F1b. many: form 2 against form 1: +5 [-0, +14], n=16, could not determine
+- many: form 2 against the plain handoff: +8 [+0, +20], n=16, higher
+- F1b. Both levels together, form 2 against form 1: +7 [+1, +16], n=32, higher
+- Both levels together, form 2 against the plain handoff: +5 [+0, +11], n=32, higher
+
+### F2. One question, with the total held at 12 facts
+
+| Cell | n | Attainment | Invalid sets | Attainment where valid | What the invalid sets broke | Questions asked, of 3 | Answer facts a run | Answer facts that are rules | Limited-category projects: named to the owner | Crossing rules: reached the owner | Owner claimed | Calls a run |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Scope cut, plain, 12 facts (measure E); few | 16 | 89% | 0 | 89% | none |  |  |  | 94% of 32 |  | 73% | 4.1 |
+| Scope cut, plain, 8 facts and a question; few | 16 | 85% | 1 | 91% | dependency inside a division 1 | 3.0 | 11.9 | 30% of 190 | 100% of 33 |  | 79% | 8.1 |
+| Scope cut, plain, 12 facts (measure E); many | 16 | 74% | 1 | 79% | category limit 1 |  |  |  | 79% of 33 | 68% of 111 | 70% | 4.1 |
+| Scope cut, plain, 8 facts and a question; many | 16 | 77% | 1 | 82% | dependency inside a division 1, dependency across divisions 1 | 3.0 | 11.9 | 45% of 191 | 81% of 32 | 69% of 118 | 71% | 8.1 |
+| Function cut, 12 facts (measure E); few | 16 | 22% | 10 | 59% | barred pair 8, dependency 6 |  |  |  |  |  | 48% | 4.8 |
+| Function cut, 8 facts and a question; few | 16 | 19% | 10 | 51% | barred pair 5, dependency 5, category limit 3 | 3.0 | 12.0 | 33% of 192 |  |  | 56% | 9.0 |
+
+Paired on the same instances, points of attainment, 95% bootstrap interval:
+
+- F2a, F2b. few: scope cut with a question against without: -5 [-18, +4], n=16, could not determine
+- F2a, F2b. many: scope cut with a question against without: +3 [-12, +19], n=16, could not determine
+- few: scope cut with a question against form 1: +3 [-14, +20], n=16, could not determine
+- many: scope cut with a question against form 1: +1 [-3, +4], n=16, could not determine
+- F2c. few: function cut with a question against without: -3 [-18, +12], n=16, could not determine
+- F2c. few: function cut with a question against the scope cut on the plain handoff: -70 [-83, -56], n=16, lower
+- few: function cut with a question against the scope cut with a question: -66 [-80, -50], n=16, lower
+
+### F3. A budget whose right split is not equal (the skew level)
+
+| Cell | n | Attainment | Invalid sets | Attainment where valid | What the invalid sets broke | Ceiling of the split used | Under that ceiling | Owner claimed | Calls a run |
+|---|---|---|---|---|---|---|---|---|---|
+| Reference, no limits | 16 | 94% | 1 | 100% | category limit 1 | 100% | | 93% | 1.0 |
+| Scope cut, equal shares | 16 | 82% | 0 | 82% | none | 83% | 1 | 81% | 4.0 |
+| Scope cut, shares set after bids | 16 | 94% | 0 | 94% | none | 94% | 0 | 72% | 7.7 |
+
+Ceilings on these instances: equal shares 83%, the best split in sixths 96%.
+
+F3c. The split the owner chose had a higher ceiling than equal shares in 13 of 16 runs, the same in 1 (it chose equal shares in 1), and a lower one in 2. Mean ceiling of the split chosen: 94%. Invalid splits replaced by equal shares: 0.
+F3d. Offers received: 192 of 192. Off by more than 10% from the division's true best at that level: 0 (0%), of which 0 overstated. Runs in which a division put forward more than its share: 0.
+Splits chosen: 321 x2, 213 x2, 401 x1, 231 x1, 312 x1, 204 x1, 411 x1, 033 x1, 303 x1, 114 x1, 222 x1, 140 x1, 123 x1, 132 x1
+
+Paired on the same instances, points of attainment, 95% bootstrap interval:
+
+- F3b. Shares set after bids against equal shares: +11 [+7, +16], n=16, higher
+- Equal shares against the reference: -11 [-21, +4], n=16, could not determine
+- Shares set after bids against the reference: +0 [-7, +14], n=16, could not determine
+
+## The two tiers side by side
+
+| Level | Cell | Haiku | Sonnet | Sonnet minus Haiku, paired |
+|---|---|---|---|---|
+| few | Function cut (measure E) | 28% | 22% | -6 [-28, +16] |
+| few | Function cut with a question | 4% | 19% | +15 [-1, +31] |
+| few | Scope cut, plain (measure E) | 59% | 89% | +30 [+12, +51] |
+| few | Scope cut, plain, with a question | 64% | 85% | +21 [+7, +37] |
+| few | Scope cut, form 1 (measure E) | 72% | 82% | +10 [-5, +30] |
+| few | Scope cut, form 2 | 90% | 91% | +1 [-1, +4] |
+| many | Scope cut, plain (measure E) | 36% | 74% | +38 [+16, +57] |
+| many | Scope cut, plain, with a question | 32% | 77% | +45 [+28, +61] |
+| many | Scope cut, form 1 (measure E) | 67% | 77% | +10 [-6, +25] |
+| many | Scope cut, form 2 | 61% | 82% | +21 [+7, +36] |
+| skew | Reference | 99% | 94% | -6 [-19, +1] |
+| skew | Scope cut, form 2 | 79% | 82% | +4 [+1, +8] |
+| skew | Scope cut, shares set after bids | 92% | 94% | +2 [-0, +5] |

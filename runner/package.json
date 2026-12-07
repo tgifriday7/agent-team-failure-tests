@@ -1,0 +1,8 @@
+{
+  "name": "agent-team-failure-tests-runner",
+  "private": true,
+  "type": "module",
+  "description": "Runs the study's workflow scripts against the public Claude API.",
+  "dependencies": { "@anthropic-ai/sdk": "1.17.0" },
+  "engines": { "node": ">=20" }
+}

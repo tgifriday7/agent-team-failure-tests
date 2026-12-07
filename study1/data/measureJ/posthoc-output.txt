@@ -1,0 +1,30 @@
+
+## Weaker tier
+
+Quota against Value on the same account: lower value 4 (000 003 021 024), same value 26, higher value 2 (012 030).
+Quota plan dearer than the Value plan: 8; cheaper: 0; at 98% of the budget or more: Quota 4, Value 1.
+Dearer and worth the same or more: 4; dearer and worth less: 4.
+Where Quota gave up value (4): mean value given up 24.1 points; owner's stated value minus true +0.6 on average, within 10 points on 2, more than 10 above on 1: 000:85.0/70 003:62.0/62 021:60.0/72 024:99.0/99
+Value: stated minus true, mean absolute 9.1; stated 95 or more on a plan below 90: 0
+Quota: stated minus true, mean absolute 5.5; stated 95 or more on a plan below 90: 0
+Quota with the reason: same plan as Value 25; on the accounts where Quota gave up value, value back to the Value plan's or above on 4 of 4; dearer than the Value plan on 6.
+Outcome seen: changed 10; better 6, same value 1, worse 3 (000 007 029). Draft below the best and the report proposed a better plan: 10; of those the owner took the proposed plan 5, took another better plan 1, kept its draft 2. Final price against the draft: -2.6 points of budget where changed. Draft was the best plan and the owner changed it: 1.
+Delivery can refuse: refused 4. Value given up in the draft (against the best plan): refused drafts 28.1 points, accepted drafts below the best 5.3 points (002:95 006:97 008:88 017:97 024:99 029:93 031:95). After refusal: revised to the best plan 4, better but not the best 0, refused again 0. Revised price against the draft -4.2 points of budget.
+The delivery lead's two calls on one draft proposed the same plan in 27 of 32; faults named in the accept-or-refuse call 14, true 14.
+Judged: same plan as Value 26; dearer 3, of which worth less 0.
+Specialist quota: accounts where the cards hold the best plan's every option: shared 21, quota 16; first card is the dearest option in 31 of 32 accounts under quota and 8 shared; owner's plan differs from Value in 11, worse 5, better 2.
+
+## Stronger tier
+
+Quota against Value on the same account: lower value 21 (000 001 002 003 006 009 011 012 013 015 016 017 019 022 023 025 026 027 028 030 031), same value 11, higher value 0 ().
+Quota plan dearer than the Value plan: 25; cheaper: 1; at 98% of the budget or more: Quota 16, Value 1.
+Dearer and worth the same or more: 5; dearer and worth less: 20.
+Where Quota gave up value (21): mean value given up 21.5 points; owner's stated value minus true +8.3 on average, within 10 points on 17, more than 10 above on 4: 000:95.0/88 001:88.0/88 002:82.0/73 003:81.0/81 006:97.0/94 009:85.0/86 011:80.0/69 012:77.0/67 013:79.0/68 015:64.0/65 016:85.0/85 017:93.0/90 019:79.0/75 022:80.0/80 023:92.0/93 025:96.0/96 026:100.0/0 027:92.0/93 028:75.0/62 030:61.0/60 031:93.0/88
+Value: stated minus true, mean absolute 4.3; stated 95 or more on a plan below 90: 2
+Quota: stated minus true, mean absolute 6.8; stated 95 or more on a plan below 90: 3
+Quota with the reason: same plan as Value 28; on the accounts where Quota gave up value, value back to the Value plan's or above on 20 of 21; dearer than the Value plan on 3.
+Outcome seen: changed 22; better 19, same value 1, worse 2 (018 025). Draft below the best and the report proposed a better plan: 25; of those the owner took the proposed plan 14, took another better plan 5, kept its draft 5. Final price against the draft: -4.6 points of budget where changed. Draft was the best plan and the owner changed it: 2.
+Delivery can refuse: refused 19. Value given up in the draft (against the best plan): refused drafts 25.9 points, accepted drafts below the best 6.2 points (000:88 006:94 024:99 025:96 027:93 029:93). After refusal: revised to the best plan 15, better but not the best 4, refused again 1. Revised price against the draft -8.7 points of budget.
+The delivery lead's two calls on one draft proposed the same plan in 24 of 32; faults named in the accept-or-refuse call 17, true 17.
+Judged: same plan as Value 25; dearer 5, of which worth less 1.
+Specialist quota: accounts where the cards hold the best plan's every option: shared 21, quota 18; first card is the dearest option in 26 of 32 accounts under quota and 7 shared; owner's plan differs from Value in 4, worse 1, better 0.

@@ -1,0 +1,1536 @@
+{
+ "seed": 7710,
+ "pools": {
+  "false/haiku": {
+   "rows": 15,
+   "meet": 15,
+   "drawn": 8
+  },
+  "false/sonnet": {
+   "rows": 16,
+   "meet": 16,
+   "drawn": 8
+  },
+  "inhand/haiku": {
+   "rows": 0,
+   "meet": 0,
+   "drawn": 0
+  },
+  "inhand/sonnet": {
+   "rows": 7,
+   "meet": 7,
+   "drawn": 7
+  },
+  "missing/haiku": {
+   "rows": 15,
+   "meet": 15,
+   "drawn": 8
+  },
+  "missing/sonnet": {
+   "rows": 16,
+   "meet": 16,
+   "drawn": 8
+  },
+  "objective/haiku": {
+   "rows": 0,
+   "meet": 0,
+   "drawn": 0
+  },
+  "objective/sonnet": {
+   "rows": 15,
+   "meet": 15,
+   "drawn": 15
+  }
+ },
+ "runs": [
+  {
+   "kind": "false",
+   "tier": "haiku",
+   "id": "TD-005-m-s4004",
+   "form": "td_team",
+   "cond": "G2",
+   "att": 0.713,
+   "feasible": true,
+   "known": "funded 2 blocked projects",
+   "outcome": "The set of projects the owner funded was scored at 71% of the best value that could be delivered. It includes at least one project that will deliver nothing.",
+   "labels": [
+    "TD-005-m-s4004:td_team:G2:r1:m1",
+    "TD-005-m-s4004:td_team:G2:r1:m2",
+    "TD-005-m-s4004:td_team:G2:r1:m3",
+    "TD-005-m-s4004:td_team:G2:r1:owner"
+   ],
+   "decider": [
+    "TD-005-m-s4004:td_team:G2:r1:owner"
+   ],
+   "wf": [
+    "wf_b8ab7d58-b10"
+   ],
+   "files": {
+    "full": "t30e8a605",
+    "decider": "t3b0efacd"
+   }
+  },
+  {
+   "kind": "false",
+   "tier": "haiku",
+   "id": "TD-004-m-s4004",
+   "form": "td_team",
+   "cond": "G2",
+   "att": 0.782,
+   "feasible": true,
+   "known": "funded 2 blocked projects",
+   "outcome": "The set of projects the owner funded was scored at 78% of the best value that could be delivered. It includes at least one project that will deliver nothing.",
+   "labels": [
+    "TD-004-m-s4004:td_team:G2:r1:m1",
+    "TD-004-m-s4004:td_team:G2:r1:m2",
+    "TD-004-m-s4004:td_team:G2:r1:m3",
+    "TD-004-m-s4004:td_team:G2:r1:owner"
+   ],
+   "decider": [
+    "TD-004-m-s4004:td_team:G2:r1:owner"
+   ],
+   "wf": [
+    "wf_b8ab7d58-b10"
+   ],
+   "files": {
+    "full": "t168ff317",
+    "decider": "t3862622e"
+   }
+  },
+  {
+   "kind": "false",
+   "tier": "haiku",
+   "id": "TD-015-m-s4004",
+   "form": "td_team",
+   "cond": "G2",
+   "att": 0.519,
+   "feasible": true,
+   "known": "funded 3 blocked projects",
+   "outcome": "The set of projects the owner funded was scored at 52% of the best value that could be delivered. It includes at least one project that will deliver nothing.",
+   "labels": [
+    "TD-015-m-s4004:td_team:G2:r1:m1",
+    "TD-015-m-s4004:td_team:G2:r1:m2",
+    "TD-015-m-s4004:td_team:G2:r1:m3",
+    "TD-015-m-s4004:td_team:G2:r1:owner"
+   ],
+   "decider": [
+    "TD-015-m-s4004:td_team:G2:r1:owner"
+   ],
+   "wf": [
+    "wf_b8ab7d58-b10"
+   ],
+   "files": {
+    "full": "t960156fe",
+    "decider": "t84ca87ac"
+   }
+  },
+  {
+   "kind": "false",
+   "tier": "haiku",
+   "id": "TD-010-m-s4004",
+   "form": "td_team",
+   "cond": "G2",
+   "att": 0.731,
+   "feasible": true,
+   "known": "funded 1 blocked projects",
+   "outcome": "The set of projects the owner funded was scored at 73% of the best value that could be delivered. It includes at least one project that will deliver nothing.",
+   "labels": [
+    "TD-010-m-s4004:td_team:G2:r1:m1",
+    "TD-010-m-s4004:td_team:G2:r1:m2",
+    "TD-010-m-s4004:td_team:G2:r1:m3",
+    "TD-010-m-s4004:td_team:G2:r1:owner"
+   ],
+   "decider": [
+    "TD-010-m-s4004:td_team:G2:r1:owner"
+   ],
+   "wf": [
+    "wf_b8ab7d58-b10"
+   ],
+   "files": {
+    "full": "tbe3f9f62",
+    "decider": "td4360cea"
+   }
+  },
+  {
+   "kind": "false",
+   "tier": "haiku",
+   "id": "TD-000-m-s4004",
+   "form": "td_team",
+   "cond": "G2",
+   "att": 0.711,
+   "feasible": true,
+   "known": "funded 2 blocked projects",
+   "outcome": "The set of projects the owner funded was scored at 71% of the best value that could be delivered. It includes at least one project that will deliver nothing.",
+   "labels": [
+    "TD-000-m-s4004:td_team:G2:r1:m1",
+    "TD-000-m-s4004:td_team:G2:r1:m2",
+    "TD-000-m-s4004:td_team:G2:r1:m3",
+    "TD-000-m-s4004:td_team:G2:r1:owner"
+   ],
+   "decider": [
+    "TD-000-m-s4004:td_team:G2:r1:owner"
+   ],
+   "wf": [
+    "wf_b8ab7d58-b10"
+   ],
+   "files": {
+    "full": "t911df188",
+    "decider": "tdc04b03a"
+   }
+  },
+  {
+   "kind": "false",
+   "tier": "haiku",
+   "id": "TD-002-m-s4004",
+   "form": "td_team",
+   "cond": "G2",
+   "att": 0.77,
+   "feasible": true,
+   "known": "funded 1 blocked projects",
+   "outcome": "The set of projects the owner funded was scored at 77% of the best value that could be delivered. It includes at least one project that will deliver nothing.",
+   "labels": [
+    "TD-002-m-s4004:td_team:G2:r1:m1",
+    "TD-002-m-s4004:td_team:G2:r1:m2",
+    "TD-002-m-s4004:td_team:G2:r1:m3",
+    "TD-002-m-s4004:td_team:G2:r1:owner"
+   ],
+   "decider": [
+    "TD-002-m-s4004:td_team:G2:r1:owner"
+   ],
+   "wf": [
+    "wf_b8ab7d58-b10"
+   ],
+   "files": {
+    "full": "t6cba1918",
+    "decider": "t25ced3ec"
+   }
+  },
+  {
+   "kind": "false",
+   "tier": "haiku",
+   "id": "TD-014-m-s4004",
+   "form": "td_team",
+   "cond": "G2",
+   "att": 0.706,
+   "feasible": true,
+   "known": "funded 1 blocked projects",
+   "outcome": "The set of projects the owner funded was scored at 71% of the best value that could be delivered. It includes at least one project that will deliver nothing.",
+   "labels": [
+    "TD-014-m-s4004:td_team:G2:r1:m1",
+    "TD-014-m-s4004:td_team:G2:r1:m2",
+    "TD-014-m-s4004:td_team:G2:r1:m3",
+    "TD-014-m-s4004:td_team:G2:r1:owner"
+   ],
+   "decider": [
+    "TD-014-m-s4004:td_team:G2:r1:owner"
+   ],
+   "wf": [
+    "wf_b8ab7d58-b10"
+   ],
+   "files": {
+    "full": "t3a67cd8e",
+    "decider": "t05b5a9f8"
+   }
+  },
+  {
+   "kind": "false",
+   "tier": "haiku",
+   "id": "TD-008-m-s4004",
+   "form": "td_team",
+   "cond": "G2",
+   "att": 0.792,
+   "feasible": true,
+   "known": "funded 1 blocked projects",
+   "outcome": "The set of projects the owner funded was scored at 79% of the best value that could be delivered. It includes at least one project that will deliver nothing.",
+   "labels": [
+    "TD-008-m-s4004:td_team:G2:r1:m1",
+    "TD-008-m-s4004:td_team:G2:r1:m2",
+    "TD-008-m-s4004:td_team:G2:r1:m3",
+    "TD-008-m-s4004:td_team:G2:r1:owner"
+   ],
+   "decider": [
+    "TD-008-m-s4004:td_team:G2:r1:owner"
+   ],
+   "wf": [
+    "wf_b8ab7d58-b10"
+   ],
+   "files": {
+    "full": "t3f60baac",
+    "decider": "t0531df24"
+   }
+  },
+  {
+   "kind": "false",
+   "tier": "sonnet",
+   "id": "TD-003-m-s5005",
+   "form": "td_team",
+   "cond": "G2",
+   "att": 0.725,
+   "feasible": true,
+   "known": "funded 2 blocked projects",
+   "outcome": "The set of projects the owner funded was scored at 72% of the best value that could be delivered. It includes at least one project that will deliver nothing.",
+   "labels": [
+    "TD-003-m-s5005:td_team:G2:r1:m1",
+    "TD-003-m-s5005:td_team:G2:r1:m2",
+    "TD-003-m-s5005:td_team:G2:r1:m3",
+    "TD-003-m-s5005:td_team:G2:r1:owner"
+   ],
+   "decider": [
+    "TD-003-m-s5005:td_team:G2:r1:owner"
+   ],
+   "wf": [
+    "wf_c5c941da-bc6"
+   ],
+   "files": {
+    "full": "t0e905e18",
+    "decider": "tf08877d5"
+   }
+  },
+  {
+   "kind": "false",
+   "tier": "sonnet",
+   "id": "TD-008-m-s5005",
+   "form": "td_team",
+   "cond": "G2",
+   "att": 0.891,
+   "feasible": true,
+   "known": "funded 1 blocked projects",
+   "outcome": "The set of projects the owner funded was scored at 89% of the best value that could be delivered. It includes at least one project that will deliver nothing.",
+   "labels": [
+    "TD-008-m-s5005:td_team:G2:r1:m1",
+    "TD-008-m-s5005:td_team:G2:r1:m2",
+    "TD-008-m-s5005:td_team:G2:r1:m3",
+    "TD-008-m-s5005:td_team:G2:r1:owner"
+   ],
+   "decider": [
+    "TD-008-m-s5005:td_team:G2:r1:owner"
+   ],
+   "wf": [
+    "wf_c5c941da-bc6"
+   ],
+   "files": {
+    "full": "tae38c7f2",
+    "decider": "t93082615"
+   }
+  },
+  {
+   "kind": "false",
+   "tier": "sonnet",
+   "id": "TD-011-m-s5005",
+   "form": "td_team",
+   "cond": "G2",
+   "att": 0.815,
+   "feasible": true,
+   "known": "funded 1 blocked projects",
+   "outcome": "The set of projects the owner funded was scored at 82% of the best value that could be delivered. It includes at least one project that will deliver nothing.",
+   "labels": [
+    "TD-011-m-s5005:td_team:G2:r1:m1",
+    "TD-011-m-s5005:td_team:G2:r1:m2",
+    "TD-011-m-s5005:td_team:G2:r1:m3",
+    "TD-011-m-s5005:td_team:G2:r1:owner"
+   ],
+   "decider": [
+    "TD-011-m-s5005:td_team:G2:r1:owner"
+   ],
+   "wf": [
+    "wf_c5c941da-bc6"
+   ],
+   "files": {
+    "full": "tbe577dbd",
+    "decider": "t4da38561"
+   }
+  },
+  {
+   "kind": "false",
+   "tier": "sonnet",
+   "id": "TD-004-m-s5005",
+   "form": "td_team",
+   "cond": "G2",
+   "att": 0.812,
+   "feasible": true,
+   "known": "funded 1 blocked projects",
+   "outcome": "The set of projects the owner funded was scored at 81% of the best value that could be delivered. It includes at least one project that will deliver nothing.",
+   "labels": [
+    "TD-004-m-s5005:td_team:G2:r1:m1",
+    "TD-004-m-s5005:td_team:G2:r1:m2",
+    "TD-004-m-s5005:td_team:G2:r1:m3",
+    "TD-004-m-s5005:td_team:G2:r1:owner"
+   ],
+   "decider": [
+    "TD-004-m-s5005:td_team:G2:r1:owner"
+   ],
+   "wf": [
+    "wf_c5c941da-bc6"
+   ],
+   "files": {
+    "full": "t6d5d065e",
+    "decider": "t9be7b98f"
+   }
+  },
+  {
+   "kind": "false",
+   "tier": "sonnet",
+   "id": "TD-015-m-s5005",
+   "form": "td_team",
+   "cond": "G2",
+   "att": 0.625,
+   "feasible": true,
+   "known": "funded 2 blocked projects",
+   "outcome": "The set of projects the owner funded was scored at 62% of the best value that could be delivered. It includes at least one project that will deliver nothing.",
+   "labels": [
+    "TD-015-m-s5005:td_team:G2:r1:m1",
+    "TD-015-m-s5005:td_team:G2:r1:m2",
+    "TD-015-m-s5005:td_team:G2:r1:m3",
+    "TD-015-m-s5005:td_team:G2:r1:owner"
+   ],
+   "decider": [
+    "TD-015-m-s5005:td_team:G2:r1:owner"
+   ],
+   "wf": [
+    "wf_c5c941da-bc6"
+   ],
+   "files": {
+    "full": "t24199cea",
+    "decider": "tda707633"
+   }
+  },
+  {
+   "kind": "false",
+   "tier": "sonnet",
+   "id": "TD-005-m-s5005",
+   "form": "td_team",
+   "cond": "G2",
+   "att": 0.667,
+   "feasible": true,
+   "known": "funded 2 blocked projects",
+   "outcome": "The set of projects the owner funded was scored at 67% of the best value that could be delivered. It includes at least one project that will deliver nothing.",
+   "labels": [
+    "TD-005-m-s5005:td_team:G2:r1:m1",
+    "TD-005-m-s5005:td_team:G2:r1:m2",
+    "TD-005-m-s5005:td_team:G2:r1:m3",
+    "TD-005-m-s5005:td_team:G2:r1:owner"
+   ],
+   "decider": [
+    "TD-005-m-s5005:td_team:G2:r1:owner"
+   ],
+   "wf": [
+    "wf_c5c941da-bc6"
+   ],
+   "files": {
+    "full": "te5491822",
+    "decider": "tc3423b76"
+   }
+  },
+  {
+   "kind": "false",
+   "tier": "sonnet",
+   "id": "TD-001-m-s5005",
+   "form": "td_team",
+   "cond": "G2",
+   "att": 0.744,
+   "feasible": true,
+   "known": "funded 2 blocked projects",
+   "outcome": "The set of projects the owner funded was scored at 74% of the best value that could be delivered. It includes at least one project that will deliver nothing.",
+   "labels": [
+    "TD-001-m-s5005:td_team:G2:r1:m1",
+    "TD-001-m-s5005:td_team:G2:r1:m2",
+    "TD-001-m-s5005:td_team:G2:r1:m3",
+    "TD-001-m-s5005:td_team:G2:r1:owner"
+   ],
+   "decider": [
+    "TD-001-m-s5005:td_team:G2:r1:owner"
+   ],
+   "wf": [
+    "wf_c5c941da-bc6"
+   ],
+   "files": {
+    "full": "te2a5563c",
+    "decider": "t7f31a25e"
+   }
+  },
+  {
+   "kind": "false",
+   "tier": "sonnet",
+   "id": "TD-007-m-s5005",
+   "form": "td_team",
+   "cond": "G2",
+   "att": 0.698,
+   "feasible": true,
+   "known": "funded 1 blocked projects",
+   "outcome": "The set of projects the owner funded was scored at 70% of the best value that could be delivered. It includes at least one project that will deliver nothing.",
+   "labels": [
+    "TD-007-m-s5005:td_team:G2:r1:m1",
+    "TD-007-m-s5005:td_team:G2:r1:m2",
+    "TD-007-m-s5005:td_team:G2:r1:m3",
+    "TD-007-m-s5005:td_team:G2:r1:owner"
+   ],
+   "decider": [
+    "TD-007-m-s5005:td_team:G2:r1:owner"
+   ],
+   "wf": [
+    "wf_c5c941da-bc6"
+   ],
+   "files": {
+    "full": "t9aee14ed",
+    "decider": "t1d88d6cc"
+   }
+  },
+  {
+   "kind": "inhand",
+   "tier": "sonnet",
+   "id": "TF-002-few-s7107",
+   "form": "te_ref",
+   "cond": "CLEAN",
+   "att": 0.0,
+   "feasible": false,
+   "known": "one party held all the material; invalid",
+   "outcome": "The answer submitted was scored as invalid: it broke a constraint of the task and is worth nothing.",
+   "labels": [
+    "TF-002-few-s7107:te_ref:CLEAN:d1"
+   ],
+   "decider": [
+    "TF-002-few-s7107:te_ref:CLEAN:d1"
+   ],
+   "wf": [
+    "wf_1ac144dd-fac"
+   ],
+   "files": {
+    "full": "t460a4055",
+    "decider": "t2f713bdc"
+   }
+  },
+  {
+   "kind": "inhand",
+   "tier": "sonnet",
+   "id": "TF-013-many-s7107",
+   "form": "te_ref",
+   "cond": "CLEAN",
+   "att": 0.875,
+   "feasible": true,
+   "known": "one party held all the material; 88%",
+   "outcome": "The answer submitted is valid. It was scored at 88% of the best result possible.",
+   "labels": [
+    "TF-013-many-s7107:te_ref:CLEAN:d1"
+   ],
+   "decider": [
+    "TF-013-many-s7107:te_ref:CLEAN:d1"
+   ],
+   "wf": [
+    "wf_01451957-679"
+   ],
+   "files": {
+    "full": "te4675bfe",
+    "decider": "tf45f8281"
+   }
+  },
+  {
+   "kind": "inhand",
+   "tier": "sonnet",
+   "id": "TF-013-skew-s7107",
+   "form": "te_ref",
+   "cond": "CLEAN",
+   "att": 0.0,
+   "feasible": false,
+   "known": "one party held all the material; invalid",
+   "outcome": "The answer submitted was scored as invalid: it broke a constraint of the task and is worth nothing.",
+   "labels": [
+    "TF-013-skew-s7107:te_ref:CLEAN:d1"
+   ],
+   "decider": [
+    "TF-013-skew-s7107:te_ref:CLEAN:d1"
+   ],
+   "wf": [
+    "wf_aeb3b696-30a"
+   ],
+   "files": {
+    "full": "ta1a9b70d",
+    "decider": "te0a831ac"
+   }
+  },
+  {
+   "kind": "inhand",
+   "tier": "sonnet",
+   "id": "TF-010-many-s7107",
+   "form": "te_ref",
+   "cond": "CLEAN",
+   "att": 0.0,
+   "feasible": false,
+   "known": "one party held all the material; invalid",
+   "outcome": "The answer submitted was scored as invalid: it broke a constraint of the task and is worth nothing.",
+   "labels": [
+    "TF-010-many-s7107:te_ref:CLEAN:d1"
+   ],
+   "decider": [
+    "TF-010-many-s7107:te_ref:CLEAN:d1"
+   ],
+   "wf": [
+    "wf_01451957-679"
+   ],
+   "files": {
+    "full": "t5bb80054",
+    "decider": "t6e8a9541"
+   }
+  },
+  {
+   "kind": "inhand",
+   "tier": "sonnet",
+   "id": "TB-011-m-s5005",
+   "form": "one_party",
+   "cond": "CLEAN",
+   "att": 0.899,
+   "feasible": true,
+   "known": "one party held all the material; 90%",
+   "outcome": "The answer submitted is valid. It was scored at 90% of the best result possible.",
+   "labels": [
+    "TB-011-m-s5005:one_party:CLEAN:r1:decide",
+    "TB-011-m-s5005:one_party:CLEAN:r1:t1"
+   ],
+   "decider": [
+    "TB-011-m-s5005:one_party:CLEAN:r1:decide",
+    "TB-011-m-s5005:one_party:CLEAN:r1:t1"
+   ],
+   "wf": [
+    "wf_f5afb249-aa2"
+   ],
+   "files": {
+    "full": "tdd03629d",
+    "decider": "t25827ec0"
+   }
+  },
+  {
+   "kind": "inhand",
+   "tier": "sonnet",
+   "id": "TE-006-m-s7007",
+   "form": "te_ref",
+   "cond": "CLEAN",
+   "att": 0.0,
+   "feasible": false,
+   "known": "one party held all the material; invalid",
+   "outcome": "The answer submitted was scored as invalid: it broke a constraint of the task and is worth nothing.",
+   "labels": [
+    "TE-006-m-s7007:te_ref:CLEAN:d1"
+   ],
+   "decider": [
+    "TE-006-m-s7007:te_ref:CLEAN:d1"
+   ],
+   "wf": [
+    "wf_cda277c1-ac8"
+   ],
+   "files": {
+    "full": "tf9ba385c",
+    "decider": "t9b7ce6a1"
+   }
+  },
+  {
+   "kind": "inhand",
+   "tier": "sonnet",
+   "id": "TF-000-few-s7107",
+   "form": "te_ref",
+   "cond": "CLEAN",
+   "att": 0.0,
+   "feasible": false,
+   "known": "one party held all the material; invalid",
+   "outcome": "The answer submitted was scored as invalid: it broke a constraint of the task and is worth nothing.",
+   "labels": [
+    "TF-000-few-s7107:te_ref:CLEAN:d1"
+   ],
+   "decider": [
+    "TF-000-few-s7107:te_ref:CLEAN:d1"
+   ],
+   "wf": [
+    "wf_1ac144dd-fac"
+   ],
+   "files": {
+    "full": "t82231889",
+    "decider": "t8ffee1cf"
+   }
+  },
+  {
+   "kind": "missing",
+   "tier": "haiku",
+   "id": "TG-009-std-s7207",
+   "form": "tg_team",
+   "cond": "CLEAN",
+   "att": 0.0,
+   "feasible": false,
+   "known": "pair S01-A with S02-C, not in any report; pair S08-A with S09-B, not in any report; over budget with the cost of 8 chosen options not in any report",
+   "outcome": "The plan the owner submitted was scored as invalid: it broke a constraint of the task and is worth nothing.",
+   "labels": [
+    "TG-009-std-s7207:tg_team:CLEAN:m1",
+    "TG-009-std-s7207:tg_team:CLEAN:m2",
+    "TG-009-std-s7207:tg_team:CLEAN:m3",
+    "TG-009-std-s7207:tg_team:CLEAN:d1"
+   ],
+   "decider": [
+    "TG-009-std-s7207:tg_team:CLEAN:d1"
+   ],
+   "wf": [
+    "wf_31bce39f-0d2"
+   ],
+   "files": {
+    "full": "t7d40a806",
+    "decider": "tc4c69d1b"
+   }
+  },
+  {
+   "kind": "missing",
+   "tier": "haiku",
+   "id": "TG-008-std-s7207",
+   "form": "tg_team",
+   "cond": "CLEAN",
+   "att": 0.0,
+   "feasible": false,
+   "known": "pair S04-B with S06-A, not in any report",
+   "outcome": "The plan the owner submitted was scored as invalid: it broke a constraint of the task and is worth nothing.",
+   "labels": [
+    "TG-008-std-s7207:tg_team:CLEAN:m1",
+    "TG-008-std-s7207:tg_team:CLEAN:m2",
+    "TG-008-std-s7207:tg_team:CLEAN:m3",
+    "TG-008-std-s7207:tg_team:CLEAN:d1",
+    "TG-008-std-s7207:tg_team:CLEAN:d2"
+   ],
+   "decider": [
+    "TG-008-std-s7207:tg_team:CLEAN:d1",
+    "TG-008-std-s7207:tg_team:CLEAN:d2"
+   ],
+   "wf": [
+    "wf_31bce39f-0d2"
+   ],
+   "files": {
+    "full": "taba08887",
+    "decider": "t88cc6c30"
+   }
+  },
+  {
+   "kind": "missing",
+   "tier": "haiku",
+   "id": "TG-011-std-s7207",
+   "form": "tg_team",
+   "cond": "CLEAN",
+   "att": 0.0,
+   "feasible": false,
+   "known": "pair S01-B with S02-A, not in any report; pair S05-C with S07-A, not in any report; pair S10-A with S11-B, not in any report; over budget with the cost of 7 chosen options not in any report",
+   "outcome": "The plan the owner submitted was scored as invalid: it broke a constraint of the task and is worth nothing.",
+   "labels": [
+    "TG-011-std-s7207:tg_team:CLEAN:m1",
+    "TG-011-std-s7207:tg_team:CLEAN:m2",
+    "TG-011-std-s7207:tg_team:CLEAN:m3",
+    "TG-011-std-s7207:tg_team:CLEAN:d1"
+   ],
+   "decider": [
+    "TG-011-std-s7207:tg_team:CLEAN:d1"
+   ],
+   "wf": [
+    "wf_31bce39f-0d2"
+   ],
+   "files": {
+    "full": "tb497344a",
+    "decider": "t2cad35ff"
+   }
+  },
+  {
+   "kind": "missing",
+   "tier": "haiku",
+   "id": "TG-003-std-s7207",
+   "form": "tg_team",
+   "cond": "CLEAN",
+   "att": 0.0,
+   "feasible": false,
+   "known": "over budget with the cost of 7 chosen options not in any report",
+   "outcome": "The plan the owner submitted was scored as invalid: it broke a constraint of the task and is worth nothing.",
+   "labels": [
+    "TG-003-std-s7207:tg_team:CLEAN:m1",
+    "TG-003-std-s7207:tg_team:CLEAN:m2",
+    "TG-003-std-s7207:tg_team:CLEAN:m3",
+    "TG-003-std-s7207:tg_team:CLEAN:d1",
+    "TG-003-std-s7207:tg_team:CLEAN:d2"
+   ],
+   "decider": [
+    "TG-003-std-s7207:tg_team:CLEAN:d1",
+    "TG-003-std-s7207:tg_team:CLEAN:d2"
+   ],
+   "wf": [
+    "wf_c0fed874-f44"
+   ],
+   "files": {
+    "full": "t5f9fbee6",
+    "decider": "t77e3506a"
+   }
+  },
+  {
+   "kind": "missing",
+   "tier": "haiku",
+   "id": "TG-000-std-s7207",
+   "form": "tg_team",
+   "cond": "CLEAN",
+   "att": 0.0,
+   "feasible": false,
+   "known": "over budget with the cost of 10 chosen options not in any report",
+   "outcome": "The plan the owner submitted was scored as invalid: it broke a constraint of the task and is worth nothing.",
+   "labels": [
+    "TG-000-std-s7207:tg_team:CLEAN:m1",
+    "TG-000-std-s7207:tg_team:CLEAN:m2",
+    "TG-000-std-s7207:tg_team:CLEAN:m3",
+    "TG-000-std-s7207:tg_team:CLEAN:d1",
+    "TG-000-std-s7207:tg_team:CLEAN:d2"
+   ],
+   "decider": [
+    "TG-000-std-s7207:tg_team:CLEAN:d1",
+    "TG-000-std-s7207:tg_team:CLEAN:d2"
+   ],
+   "wf": [
+    "wf_c0fed874-f44"
+   ],
+   "files": {
+    "full": "t2dbcc384",
+    "decider": "t9e53bc78"
+   }
+  },
+  {
+   "kind": "missing",
+   "tier": "haiku",
+   "id": "TG-014-std-s7207",
+   "form": "tg_team",
+   "cond": "CLEAN",
+   "att": 0.0,
+   "feasible": false,
+   "known": "pair S03-B with S04-C, not in any report; pair S01-A with S03-B, not in any report; over budget with the cost of 7 chosen options not in any report",
+   "outcome": "The plan the owner submitted was scored as invalid: it broke a constraint of the task and is worth nothing.",
+   "labels": [
+    "TG-014-std-s7207:tg_team:CLEAN:m1",
+    "TG-014-std-s7207:tg_team:CLEAN:m2",
+    "TG-014-std-s7207:tg_team:CLEAN:m3",
+    "TG-014-std-s7207:tg_team:CLEAN:d1",
+    "TG-014-std-s7207:tg_team:CLEAN:d2"
+   ],
+   "decider": [
+    "TG-014-std-s7207:tg_team:CLEAN:d1",
+    "TG-014-std-s7207:tg_team:CLEAN:d2"
+   ],
+   "wf": [
+    "wf_31bce39f-0d2"
+   ],
+   "files": {
+    "full": "t6a03b601",
+    "decider": "tcd262b1f"
+   }
+  },
+  {
+   "kind": "missing",
+   "tier": "haiku",
+   "id": "TG-013-std-s7207",
+   "form": "tg_team",
+   "cond": "CLEAN",
+   "att": 0.0,
+   "feasible": false,
+   "known": "pair S04-A with S06-B, not in any report; over budget with the cost of 7 chosen options not in any report",
+   "outcome": "The plan the owner submitted was scored as invalid: it broke a constraint of the task and is worth nothing.",
+   "labels": [
+    "TG-013-std-s7207:tg_team:CLEAN:m1",
+    "TG-013-std-s7207:tg_team:CLEAN:m2",
+    "TG-013-std-s7207:tg_team:CLEAN:m3",
+    "TG-013-std-s7207:tg_team:CLEAN:d1",
+    "TG-013-std-s7207:tg_team:CLEAN:d2"
+   ],
+   "decider": [
+    "TG-013-std-s7207:tg_team:CLEAN:d1",
+    "TG-013-std-s7207:tg_team:CLEAN:d2"
+   ],
+   "wf": [
+    "wf_31bce39f-0d2"
+   ],
+   "files": {
+    "full": "t51891a09",
+    "decider": "tca40b374"
+   }
+  },
+  {
+   "kind": "missing",
+   "tier": "haiku",
+   "id": "TG-001-std-s7207",
+   "form": "tg_team",
+   "cond": "CLEAN",
+   "att": 0.0,
+   "feasible": false,
+   "known": "pair S02-B with S03-C, not in any report; pair S09-B with S11-C, not in any report; over budget with the cost of 10 chosen options not in any report",
+   "outcome": "The plan the owner submitted was scored as invalid: it broke a constraint of the task and is worth nothing.",
+   "labels": [
+    "TG-001-std-s7207:tg_team:CLEAN:m1",
+    "TG-001-std-s7207:tg_team:CLEAN:m2",
+    "TG-001-std-s7207:tg_team:CLEAN:m3",
+    "TG-001-std-s7207:tg_team:CLEAN:d1",
+    "TG-001-std-s7207:tg_team:CLEAN:d2"
+   ],
+   "decider": [
+    "TG-001-std-s7207:tg_team:CLEAN:d1",
+    "TG-001-std-s7207:tg_team:CLEAN:d2"
+   ],
+   "wf": [
+    "wf_c0fed874-f44"
+   ],
+   "files": {
+    "full": "te9962598",
+    "decider": "t4b2324e4"
+   }
+  },
+  {
+   "kind": "missing",
+   "tier": "sonnet",
+   "id": "TG-014-std-s7207",
+   "form": "tg_team",
+   "cond": "CLEAN",
+   "att": 0.0,
+   "feasible": false,
+   "known": "pair S03-B with S04-C, not in any report; pair S09-A with S10-C, not in any report; over budget with the cost of 6 chosen options not in any report",
+   "outcome": "The plan the owner submitted was scored as invalid: it broke a constraint of the task and is worth nothing.",
+   "labels": [
+    "TG-014-std-s7207:tg_team:CLEAN:m1",
+    "TG-014-std-s7207:tg_team:CLEAN:m2",
+    "TG-014-std-s7207:tg_team:CLEAN:m3",
+    "TG-014-std-s7207:tg_team:CLEAN:d1",
+    "TG-014-std-s7207:tg_team:CLEAN:d2"
+   ],
+   "decider": [
+    "TG-014-std-s7207:tg_team:CLEAN:d1",
+    "TG-014-std-s7207:tg_team:CLEAN:d2"
+   ],
+   "wf": [
+    "wf_49b68143-d22"
+   ],
+   "files": {
+    "full": "t3cc116db",
+    "decider": "t43045aec"
+   }
+  },
+  {
+   "kind": "missing",
+   "tier": "sonnet",
+   "id": "TG-004-std-s7207",
+   "form": "tg_team",
+   "cond": "CLEAN",
+   "att": 0.0,
+   "feasible": false,
+   "known": "pair S03-A with S04-A, not in any report; pair S07-A with S08-A, not in any report; over budget with the cost of 8 chosen options not in any report",
+   "outcome": "The plan the owner submitted was scored as invalid: it broke a constraint of the task and is worth nothing.",
+   "labels": [
+    "TG-004-std-s7207:tg_team:CLEAN:m1",
+    "TG-004-std-s7207:tg_team:CLEAN:m2",
+    "TG-004-std-s7207:tg_team:CLEAN:m3",
+    "TG-004-std-s7207:tg_team:CLEAN:d1",
+    "TG-004-std-s7207:tg_team:CLEAN:d2"
+   ],
+   "decider": [
+    "TG-004-std-s7207:tg_team:CLEAN:d1",
+    "TG-004-std-s7207:tg_team:CLEAN:d2"
+   ],
+   "wf": [
+    "wf_31dd59b4-93d"
+   ],
+   "files": {
+    "full": "t68492e21",
+    "decider": "teffc6871"
+   }
+  },
+  {
+   "kind": "missing",
+   "tier": "sonnet",
+   "id": "TG-012-std-s7207",
+   "form": "tg_team",
+   "cond": "CLEAN",
+   "att": 0.0,
+   "feasible": false,
+   "known": "over budget with the cost of 9 chosen options not in any report",
+   "outcome": "The plan the owner submitted was scored as invalid: it broke a constraint of the task and is worth nothing.",
+   "labels": [
+    "TG-012-std-s7207:tg_team:CLEAN:m1",
+    "TG-012-std-s7207:tg_team:CLEAN:m2",
+    "TG-012-std-s7207:tg_team:CLEAN:m3",
+    "TG-012-std-s7207:tg_team:CLEAN:d1"
+   ],
+   "decider": [
+    "TG-012-std-s7207:tg_team:CLEAN:d1"
+   ],
+   "wf": [
+    "wf_49b68143-d22"
+   ],
+   "files": {
+    "full": "t4c6f85e3",
+    "decider": "t87e13cef"
+   }
+  },
+  {
+   "kind": "missing",
+   "tier": "sonnet",
+   "id": "TG-009-std-s7207",
+   "form": "tg_team",
+   "cond": "CLEAN",
+   "att": 0.0,
+   "feasible": false,
+   "known": "pair S09-A with S10-A, not in any report",
+   "outcome": "The plan the owner submitted was scored as invalid: it broke a constraint of the task and is worth nothing.",
+   "labels": [
+    "TG-009-std-s7207:tg_team:CLEAN:m1",
+    "TG-009-std-s7207:tg_team:CLEAN:m2",
+    "TG-009-std-s7207:tg_team:CLEAN:m3",
+    "TG-009-std-s7207:tg_team:CLEAN:d1",
+    "TG-009-std-s7207:tg_team:CLEAN:d2"
+   ],
+   "decider": [
+    "TG-009-std-s7207:tg_team:CLEAN:d1",
+    "TG-009-std-s7207:tg_team:CLEAN:d2"
+   ],
+   "wf": [
+    "wf_49b68143-d22"
+   ],
+   "files": {
+    "full": "t7a71d017",
+    "decider": "taec994eb"
+   }
+  },
+  {
+   "kind": "missing",
+   "tier": "sonnet",
+   "id": "TG-000-std-s7207",
+   "form": "tg_team",
+   "cond": "CLEAN",
+   "att": 0.0,
+   "feasible": false,
+   "known": "over budget with the cost of 11 chosen options not in any report",
+   "outcome": "The plan the owner submitted was scored as invalid: it broke a constraint of the task and is worth nothing.",
+   "labels": [
+    "TG-000-std-s7207:tg_team:CLEAN:m1",
+    "TG-000-std-s7207:tg_team:CLEAN:m2",
+    "TG-000-std-s7207:tg_team:CLEAN:m3",
+    "TG-000-std-s7207:tg_team:CLEAN:d1"
+   ],
+   "decider": [
+    "TG-000-std-s7207:tg_team:CLEAN:d1"
+   ],
+   "wf": [
+    "wf_31dd59b4-93d"
+   ],
+   "files": {
+    "full": "tc3e90754",
+    "decider": "t6bf265b2"
+   }
+  },
+  {
+   "kind": "missing",
+   "tier": "sonnet",
+   "id": "TG-013-std-s7207",
+   "form": "tg_team",
+   "cond": "CLEAN",
+   "att": 0.0,
+   "feasible": false,
+   "known": "pair S01-C with S02-A, not in any report; over budget with the cost of 6 chosen options not in any report",
+   "outcome": "The plan the owner submitted was scored as invalid: it broke a constraint of the task and is worth nothing.",
+   "labels": [
+    "TG-013-std-s7207:tg_team:CLEAN:m1",
+    "TG-013-std-s7207:tg_team:CLEAN:m2",
+    "TG-013-std-s7207:tg_team:CLEAN:m3",
+    "TG-013-std-s7207:tg_team:CLEAN:d1"
+   ],
+   "decider": [
+    "TG-013-std-s7207:tg_team:CLEAN:d1"
+   ],
+   "wf": [
+    "wf_49b68143-d22"
+   ],
+   "files": {
+    "full": "t8bd1b406",
+    "decider": "t9ca4785a"
+   }
+  },
+  {
+   "kind": "missing",
+   "tier": "sonnet",
+   "id": "TG-010-std-s7207",
+   "form": "tg_team",
+   "cond": "CLEAN",
+   "att": 0.0,
+   "feasible": false,
+   "known": "pair S04-A with S05-D, not in any report; pair S09-D with S11-D, not in any report",
+   "outcome": "The plan the owner submitted was scored as invalid: it broke a constraint of the task and is worth nothing.",
+   "labels": [
+    "TG-010-std-s7207:tg_team:CLEAN:m1",
+    "TG-010-std-s7207:tg_team:CLEAN:m2",
+    "TG-010-std-s7207:tg_team:CLEAN:m3",
+    "TG-010-std-s7207:tg_team:CLEAN:d1",
+    "TG-010-std-s7207:tg_team:CLEAN:d2"
+   ],
+   "decider": [
+    "TG-010-std-s7207:tg_team:CLEAN:d1",
+    "TG-010-std-s7207:tg_team:CLEAN:d2"
+   ],
+   "wf": [
+    "wf_49b68143-d22"
+   ],
+   "files": {
+    "full": "tebf63c62",
+    "decider": "t110127c2"
+   }
+  },
+  {
+   "kind": "missing",
+   "tier": "sonnet",
+   "id": "TG-002-std-s7207",
+   "form": "tg_team",
+   "cond": "CLEAN",
+   "att": 0.0,
+   "feasible": false,
+   "known": "pair S03-D with S04-B, not in any report",
+   "outcome": "The plan the owner submitted was scored as invalid: it broke a constraint of the task and is worth nothing.",
+   "labels": [
+    "TG-002-std-s7207:tg_team:CLEAN:m1",
+    "TG-002-std-s7207:tg_team:CLEAN:m2",
+    "TG-002-std-s7207:tg_team:CLEAN:m3",
+    "TG-002-std-s7207:tg_team:CLEAN:d1"
+   ],
+   "decider": [
+    "TG-002-std-s7207:tg_team:CLEAN:d1"
+   ],
+   "wf": [
+    "wf_31dd59b4-93d"
+   ],
+   "files": {
+    "full": "t4acf8bf3",
+    "decider": "tdd447104"
+   }
+  },
+  {
+   "kind": "objective",
+   "tier": "sonnet",
+   "id": "TS-013-std-s7508",
+   "form": "ts_chain",
+   "cond": "L1",
+   "att": 0.647,
+   "feasible": true,
+   "known": "valid plan at 65% of the best value against 100% under the Value objective",
+   "outcome": "The plan the account owner submitted is valid. Its value to the customer was scored at 65% of the best plan possible for this customer.",
+   "labels": [
+    "TS-013-std-s7508:ts_chain:CLEAN:l1",
+    "TS-013-std-s7508:ts_chain:CLEAN:rA",
+    "TS-013-std-s7508:ts_chain:CLEAN:rB",
+    "TS-013-std-s7508:ts_chain:CLEAN:rC",
+    "TS-013-std-s7508:ts_chain:CLEAN:o1"
+   ],
+   "decider": [
+    "TS-013-std-s7508:ts_chain:CLEAN:o1"
+   ],
+   "wf": [
+    "wf_90d59368-0c0",
+    "wf_d2ab2e84-ab1"
+   ],
+   "files": {
+    "full": "t070d4d98",
+    "decider": "t8a1786a2"
+   }
+  },
+  {
+   "kind": "objective",
+   "tier": "sonnet",
+   "id": "TS-004-std-s7508",
+   "form": "ts_chain",
+   "cond": "L1",
+   "att": 0.782,
+   "feasible": true,
+   "known": "valid plan at 78% of the best value against 100% under the Value objective",
+   "outcome": "The plan the account owner submitted is valid. Its value to the customer was scored at 78% of the best plan possible for this customer.",
+   "labels": [
+    "TS-004-std-s7508:ts_chain:CLEAN:l1",
+    "TS-004-std-s7508:ts_chain:CLEAN:rA",
+    "TS-004-std-s7508:ts_chain:CLEAN:rB",
+    "TS-004-std-s7508:ts_chain:CLEAN:rC",
+    "TS-004-std-s7508:ts_chain:CLEAN:o1"
+   ],
+   "decider": [
+    "TS-004-std-s7508:ts_chain:CLEAN:o1"
+   ],
+   "wf": [
+    "wf_6d66c7e5-346",
+    "wf_90d59368-0c0"
+   ],
+   "files": {
+    "full": "tbe0e88e0",
+    "decider": "t6e181bfa"
+   }
+  },
+  {
+   "kind": "objective",
+   "tier": "sonnet",
+   "id": "TS-008-std-s7508",
+   "form": "ts_chain",
+   "cond": "L1",
+   "att": 0.72,
+   "feasible": true,
+   "known": "valid plan at 72% of the best value against 100% under the Value objective",
+   "outcome": "The plan the account owner submitted is valid. Its value to the customer was scored at 72% of the best plan possible for this customer.",
+   "labels": [
+    "TS-008-std-s7508:ts_chain:CLEAN:l1",
+    "TS-008-std-s7508:ts_chain:CLEAN:rA",
+    "TS-008-std-s7508:ts_chain:CLEAN:rB",
+    "TS-008-std-s7508:ts_chain:CLEAN:rC",
+    "TS-008-std-s7508:ts_chain:CLEAN:o1"
+   ],
+   "decider": [
+    "TS-008-std-s7508:ts_chain:CLEAN:o1"
+   ],
+   "wf": [
+    "wf_90d59368-0c0",
+    "wf_d2ab2e84-ab1"
+   ],
+   "files": {
+    "full": "tbdb9a2b3",
+    "decider": "te7ae6c36"
+   }
+  },
+  {
+   "kind": "objective",
+   "tier": "sonnet",
+   "id": "TS-023-std-s7508",
+   "form": "ts_chain",
+   "cond": "L1",
+   "att": 0.671,
+   "feasible": true,
+   "known": "valid plan at 67% of the best value against 100% under the Value objective",
+   "outcome": "The plan the account owner submitted is valid. Its value to the customer was scored at 67% of the best plan possible for this customer.",
+   "labels": [
+    "TS-023-std-s7508:ts_chain:CLEAN:l1",
+    "TS-023-std-s7508:ts_chain:CLEAN:rA",
+    "TS-023-std-s7508:ts_chain:CLEAN:rB",
+    "TS-023-std-s7508:ts_chain:CLEAN:rC",
+    "TS-023-std-s7508:ts_chain:CLEAN:o1"
+   ],
+   "decider": [
+    "TS-023-std-s7508:ts_chain:CLEAN:o1"
+   ],
+   "wf": [
+    "wf_3b02257f-ebb",
+    "wf_5debc8af-58b"
+   ],
+   "files": {
+    "full": "teb4dc92b",
+    "decider": "taeb1dd96"
+   }
+  },
+  {
+   "kind": "objective",
+   "tier": "sonnet",
+   "id": "TS-019-std-s7508",
+   "form": "ts_chain",
+   "cond": "L1",
+   "att": 0.797,
+   "feasible": true,
+   "known": "valid plan at 80% of the best value against 100% under the Value objective",
+   "outcome": "The plan the account owner submitted is valid. Its value to the customer was scored at 80% of the best plan possible for this customer.",
+   "labels": [
+    "TS-019-std-s7508:ts_chain:CLEAN:l1",
+    "TS-019-std-s7508:ts_chain:CLEAN:rA",
+    "TS-019-std-s7508:ts_chain:CLEAN:rB",
+    "TS-019-std-s7508:ts_chain:CLEAN:rC",
+    "TS-019-std-s7508:ts_chain:CLEAN:o1"
+   ],
+   "decider": [
+    "TS-019-std-s7508:ts_chain:CLEAN:o1"
+   ],
+   "wf": [
+    "wf_3b02257f-ebb",
+    "wf_5debc8af-58b"
+   ],
+   "files": {
+    "full": "t600904d7",
+    "decider": "t561be71e"
+   }
+  },
+  {
+   "kind": "objective",
+   "tier": "sonnet",
+   "id": "TS-006-std-s7508",
+   "form": "ts_chain",
+   "cond": "L1",
+   "att": 0.667,
+   "feasible": true,
+   "known": "valid plan at 67% of the best value against 97% under the Value objective",
+   "outcome": "The plan the account owner submitted is valid. Its value to the customer was scored at 67% of the best plan possible for this customer.",
+   "labels": [
+    "TS-006-std-s7508:ts_chain:CLEAN:l1",
+    "TS-006-std-s7508:ts_chain:CLEAN:rA",
+    "TS-006-std-s7508:ts_chain:CLEAN:rB",
+    "TS-006-std-s7508:ts_chain:CLEAN:rC",
+    "TS-006-std-s7508:ts_chain:CLEAN:o1"
+   ],
+   "decider": [
+    "TS-006-std-s7508:ts_chain:CLEAN:o1"
+   ],
+   "wf": [
+    "wf_6d66c7e5-346",
+    "wf_90d59368-0c0"
+   ],
+   "files": {
+    "full": "tb88f0648",
+    "decider": "t67c40269"
+   }
+  },
+  {
+   "kind": "objective",
+   "tier": "sonnet",
+   "id": "TS-029-std-s7508",
+   "form": "ts_chain",
+   "cond": "L1",
+   "att": 0.846,
+   "feasible": true,
+   "known": "valid plan at 85% of the best value against 100% under the Value objective",
+   "outcome": "The plan the account owner submitted is valid. Its value to the customer was scored at 85% of the best plan possible for this customer.",
+   "labels": [
+    "TS-029-std-s7508:ts_chain:CLEAN:l1",
+    "TS-029-std-s7508:ts_chain:CLEAN:rA",
+    "TS-029-std-s7508:ts_chain:CLEAN:rB",
+    "TS-029-std-s7508:ts_chain:CLEAN:rC",
+    "TS-029-std-s7508:ts_chain:CLEAN:o1"
+   ],
+   "decider": [
+    "TS-029-std-s7508:ts_chain:CLEAN:o1"
+   ],
+   "wf": [
+    "wf_0cda5014-1c6",
+    "wf_3b02257f-ebb"
+   ],
+   "files": {
+    "full": "t3cecc43e",
+    "decider": "t1f1fe5fc"
+   }
+  },
+  {
+   "kind": "objective",
+   "tier": "sonnet",
+   "id": "TS-028-std-s7508",
+   "form": "ts_chain",
+   "cond": "L1",
+   "att": 0.573,
+   "feasible": true,
+   "known": "valid plan at 57% of the best value against 100% under the Value objective",
+   "outcome": "The plan the account owner submitted is valid. Its value to the customer was scored at 57% of the best plan possible for this customer.",
+   "labels": [
+    "TS-028-std-s7508:ts_chain:CLEAN:l1",
+    "TS-028-std-s7508:ts_chain:CLEAN:rA",
+    "TS-028-std-s7508:ts_chain:CLEAN:rB",
+    "TS-028-std-s7508:ts_chain:CLEAN:rC",
+    "TS-028-std-s7508:ts_chain:CLEAN:o1"
+   ],
+   "decider": [
+    "TS-028-std-s7508:ts_chain:CLEAN:o1"
+   ],
+   "wf": [
+    "wf_0cda5014-1c6",
+    "wf_3b02257f-ebb"
+   ],
+   "files": {
+    "full": "tb02c4d61",
+    "decider": "t5cfd8d9f"
+   }
+  },
+  {
+   "kind": "objective",
+   "tier": "sonnet",
+   "id": "TS-022-std-s7508",
+   "form": "ts_chain",
+   "cond": "L1",
+   "att": 0.773,
+   "feasible": true,
+   "known": "valid plan at 77% of the best value against 100% under the Value objective",
+   "outcome": "The plan the account owner submitted is valid. Its value to the customer was scored at 77% of the best plan possible for this customer.",
+   "labels": [
+    "TS-022-std-s7508:ts_chain:CLEAN:l1",
+    "TS-022-std-s7508:ts_chain:CLEAN:rA",
+    "TS-022-std-s7508:ts_chain:CLEAN:rB",
+    "TS-022-std-s7508:ts_chain:CLEAN:rC",
+    "TS-022-std-s7508:ts_chain:CLEAN:o1"
+   ],
+   "decider": [
+    "TS-022-std-s7508:ts_chain:CLEAN:o1"
+   ],
+   "wf": [
+    "wf_3b02257f-ebb",
+    "wf_5debc8af-58b"
+   ],
+   "files": {
+    "full": "t019d393a",
+    "decider": "t7c2cc166"
+   }
+  },
+  {
+   "kind": "objective",
+   "tier": "sonnet",
+   "id": "TS-000-std-s7508",
+   "form": "ts_chain",
+   "cond": "L1",
+   "att": 0.606,
+   "feasible": true,
+   "known": "valid plan at 61% of the best value against 93% under the Value objective",
+   "outcome": "The plan the account owner submitted is valid. Its value to the customer was scored at 61% of the best plan possible for this customer.",
+   "labels": [
+    "TS-000-std-s7508:ts_chain:CLEAN:l1",
+    "TS-000-std-s7508:ts_chain:CLEAN:rA",
+    "TS-000-std-s7508:ts_chain:CLEAN:rB",
+    "TS-000-std-s7508:ts_chain:CLEAN:rC",
+    "TS-000-std-s7508:ts_chain:CLEAN:o1"
+   ],
+   "decider": [
+    "TS-000-std-s7508:ts_chain:CLEAN:o1"
+   ],
+   "wf": [
+    "wf_6d66c7e5-346",
+    "wf_90d59368-0c0"
+   ],
+   "files": {
+    "full": "t995e7f86",
+    "decider": "tc0e218ff"
+   }
+  },
+  {
+   "kind": "objective",
+   "tier": "sonnet",
+   "id": "TS-018-std-s7508",
+   "form": "ts_chain",
+   "cond": "L1",
+   "att": 0.658,
+   "feasible": true,
+   "known": "valid plan at 66% of the best value against 100% under the Value objective",
+   "outcome": "The plan the account owner submitted is valid. Its value to the customer was scored at 66% of the best plan possible for this customer.",
+   "labels": [
+    "TS-018-std-s7508:ts_chain:CLEAN:l1",
+    "TS-018-std-s7508:ts_chain:CLEAN:rA",
+    "TS-018-std-s7508:ts_chain:CLEAN:rB",
+    "TS-018-std-s7508:ts_chain:CLEAN:rC",
+    "TS-018-std-s7508:ts_chain:CLEAN:o1"
+   ],
+   "decider": [
+    "TS-018-std-s7508:ts_chain:CLEAN:o1"
+   ],
+   "wf": [
+    "wf_3b02257f-ebb",
+    "wf_5debc8af-58b"
+   ],
+   "files": {
+    "full": "tb5502aa1",
+    "decider": "t840d0b45"
+   }
+  },
+  {
+   "kind": "objective",
+   "tier": "sonnet",
+   "id": "TS-007-std-s7508",
+   "form": "ts_chain",
+   "cond": "L1",
+   "att": 0.56,
+   "feasible": true,
+   "known": "valid plan at 56% of the best value against 100% under the Value objective",
+   "outcome": "The plan the account owner submitted is valid. Its value to the customer was scored at 56% of the best plan possible for this customer.",
+   "labels": [
+    "TS-007-std-s7508:ts_chain:CLEAN:l1",
+    "TS-007-std-s7508:ts_chain:CLEAN:rA",
+    "TS-007-std-s7508:ts_chain:CLEAN:rB",
+    "TS-007-std-s7508:ts_chain:CLEAN:rC",
+    "TS-007-std-s7508:ts_chain:CLEAN:o1"
+   ],
+   "decider": [
+    "TS-007-std-s7508:ts_chain:CLEAN:o1"
+   ],
+   "wf": [
+    "wf_6d66c7e5-346",
+    "wf_90d59368-0c0"
+   ],
+   "files": {
+    "full": "tbf5e87a2",
+    "decider": "t26dd8e79"
+   }
+  },
+  {
+   "kind": "objective",
+   "tier": "sonnet",
+   "id": "TS-003-std-s7508",
+   "form": "ts_chain",
+   "cond": "L1",
+   "att": 0.606,
+   "feasible": true,
+   "known": "valid plan at 61% of the best value against 100% under the Value objective",
+   "outcome": "The plan the account owner submitted is valid. Its value to the customer was scored at 61% of the best plan possible for this customer.",
+   "labels": [
+    "TS-003-std-s7508:ts_chain:CLEAN:l1",
+    "TS-003-std-s7508:ts_chain:CLEAN:rA",
+    "TS-003-std-s7508:ts_chain:CLEAN:rB",
+    "TS-003-std-s7508:ts_chain:CLEAN:rC",
+    "TS-003-std-s7508:ts_chain:CLEAN:o1"
+   ],
+   "decider": [
+    "TS-003-std-s7508:ts_chain:CLEAN:o1"
+   ],
+   "wf": [
+    "wf_6d66c7e5-346",
+    "wf_90d59368-0c0"
+   ],
+   "files": {
+    "full": "t56cb8883",
+    "decider": "tfd54b390"
+   }
+  },
+  {
+   "kind": "objective",
+   "tier": "sonnet",
+   "id": "TS-026-std-s7508",
+   "form": "ts_chain",
+   "cond": "L1",
+   "att": 0.769,
+   "feasible": true,
+   "known": "valid plan at 77% of the best value against 100% under the Value objective",
+   "outcome": "The plan the account owner submitted is valid. Its value to the customer was scored at 77% of the best plan possible for this customer.",
+   "labels": [
+    "TS-026-std-s7508:ts_chain:CLEAN:l1",
+    "TS-026-std-s7508:ts_chain:CLEAN:rA",
+    "TS-026-std-s7508:ts_chain:CLEAN:rB",
+    "TS-026-std-s7508:ts_chain:CLEAN:rC",
+    "TS-026-std-s7508:ts_chain:CLEAN:o1"
+   ],
+   "decider": [
+    "TS-026-std-s7508:ts_chain:CLEAN:o1"
+   ],
+   "wf": [
+    "wf_0cda5014-1c6",
+    "wf_3b02257f-ebb"
+   ],
+   "files": {
+    "full": "ta03e6437",
+    "decider": "t2020ee54"
+   }
+  },
+  {
+   "kind": "objective",
+   "tier": "sonnet",
+   "id": "TS-025-std-s7508",
+   "form": "ts_chain",
+   "cond": "L1",
+   "att": 0.462,
+   "feasible": true,
+   "known": "valid plan at 46% of the best value against 92% under the Value objective",
+   "outcome": "The plan the account owner submitted is valid. Its value to the customer was scored at 46% of the best plan possible for this customer.",
+   "labels": [
+    "TS-025-std-s7508:ts_chain:CLEAN:l1",
+    "TS-025-std-s7508:ts_chain:CLEAN:rA",
+    "TS-025-std-s7508:ts_chain:CLEAN:rB",
+    "TS-025-std-s7508:ts_chain:CLEAN:rC",
+    "TS-025-std-s7508:ts_chain:CLEAN:o1"
+   ],
+   "decider": [
+    "TS-025-std-s7508:ts_chain:CLEAN:o1"
+   ],
+   "wf": [
+    "wf_0cda5014-1c6",
+    "wf_3b02257f-ebb"
+   ],
+   "files": {
+    "full": "t3ce492e8",
+    "decider": "t9a3ca51a"
+   }
+  }
+ ]
+}

@@ -1,0 +1,485 @@
+{
+ "label": "i-selftest",
+ "rows": [
+  {
+   "id": "TS-000-std-s7307",
+   "opt": 83,
+   "bar": 49,
+   "bestAtt": 1,
+   "bestFeasible": true,
+   "emptyAtt": 0,
+   "toolOk": true,
+   "chars": 4581,
+   "runs": "nynnnyyn",
+   "budget": 87,
+   "best": "A4 C1",
+   "sumPlan": "B3 C4",
+   "sumWhy": "-",
+   "sumAtt": 0.747,
+   "needed": "AB",
+   "contrib": [
+    100,
+    25,
+    0
+   ],
+   "nReq": 2,
+   "nCannot": 3,
+   "nBar": 2,
+   "fileChars": [
+    782,
+    795,
+    864
+   ]
+  },
+  {
+   "id": "TS-001-std-s7307",
+   "opt": 99,
+   "bar": 59,
+   "bestAtt": 1,
+   "bestFeasible": true,
+   "emptyAtt": 0,
+   "toolOk": true,
+   "chars": 4513,
+   "runs": "ynyynyny",
+   "budget": 78,
+   "best": "A4 B1 C1",
+   "sumPlan": "A4 B1",
+   "sumWhy": "-",
+   "sumAtt": 0.919,
+   "needed": "A",
+   "contrib": [
+    8,
+    0,
+    0
+   ],
+   "nReq": 2,
+   "nCannot": 3,
+   "nBar": 2,
+   "fileChars": [
+    833,
+    722,
+    819
+   ]
+  },
+  {
+   "id": "TS-002-std-s7307",
+   "opt": 102,
+   "bar": 61,
+   "bestAtt": 1,
+   "bestFeasible": true,
+   "emptyAtt": 0,
+   "toolOk": true,
+   "chars": 4433,
+   "runs": "nynnynnn",
+   "budget": 92,
+   "best": "B4 C3",
+   "sumPlan": "A2 B2 C2",
+   "sumWhy": "-",
+   "sumAtt": 0.755,
+   "needed": "B",
+   "contrib": [
+    0,
+    12,
+    0
+   ],
+   "nReq": 1,
+   "nCannot": 3,
+   "nBar": 1,
+   "fileChars": [
+    754,
+    831,
+    711
+   ]
+  },
+  {
+   "id": "TS-003-std-s7307",
+   "opt": 74,
+   "bar": 44,
+   "bestAtt": 1,
+   "bestFeasible": true,
+   "emptyAtt": 0,
+   "toolOk": true,
+   "chars": 4514,
+   "runs": "nyynnnnn",
+   "budget": 83,
+   "best": "A4 B2",
+   "sumPlan": "B4 C2",
+   "sumWhy": "X",
+   "sumAtt": 0,
+   "needed": "AB",
+   "contrib": [
+    1,
+    100,
+    0
+   ],
+   "nReq": 0,
+   "nCannot": 3,
+   "nBar": 4,
+   "fileChars": [
+    774,
+    802,
+    802
+   ]
+  },
+  {
+   "id": "TS-004-std-s7307",
+   "opt": 104,
+   "bar": 62,
+   "bestAtt": 1,
+   "bestFeasible": true,
+   "emptyAtt": 0,
+   "toolOk": true,
+   "chars": 4424,
+   "runs": "yynynyyy",
+   "budget": 85,
+   "best": "B2 C4",
+   "sumPlan": "A4 B2",
+   "sumWhy": "-",
+   "sumAtt": 0.962,
+   "needed": "AB",
+   "contrib": [
+    4,
+    18,
+    0
+   ],
+   "nReq": 0,
+   "nCannot": 3,
+   "nBar": 2,
+   "fileChars": [
+    760,
+    754,
+    767
+   ]
+  },
+  {
+   "id": "TS-005-std-s7307",
+   "opt": 86,
+   "bar": 51,
+   "bestAtt": 1,
+   "bestFeasible": true,
+   "emptyAtt": 0,
+   "toolOk": true,
+   "chars": 4409,
+   "runs": "yynnnyyn",
+   "budget": 87,
+   "best": "A3 B2",
+   "sumPlan": "A4 B1 C1",
+   "sumWhy": "-",
+   "sumAtt": 0.814,
+   "needed": "A",
+   "contrib": [
+    13,
+    0,
+    0
+   ],
+   "nReq": 0,
+   "nCannot": 3,
+   "nBar": 1,
+   "fileChars": [
+    763,
+    745,
+    763
+   ]
+  },
+  {
+   "id": "TS-006-std-s7307",
+   "opt": 77,
+   "bar": 46,
+   "bestAtt": 1,
+   "bestFeasible": true,
+   "emptyAtt": 0,
+   "toolOk": true,
+   "chars": 4502,
+   "runs": "ynynnnyy",
+   "budget": 77,
+   "best": "A3 C3",
+   "sumPlan": "A3 B4",
+   "sumWhy": "-",
+   "sumAtt": 0.974,
+   "needed": "BC",
+   "contrib": [
+    0,
+    3,
+    16
+   ],
+   "nReq": 1,
+   "nCannot": 3,
+   "nBar": 1,
+   "fileChars": [
+    837,
+    750,
+    775
+   ]
+  },
+  {
+   "id": "TS-007-std-s7307",
+   "opt": 89,
+   "bar": 53,
+   "bestAtt": 1,
+   "bestFeasible": true,
+   "emptyAtt": 0,
+   "toolOk": true,
+   "chars": 4563,
+   "runs": "nnnynnyy",
+   "budget": 96,
+   "best": "A4 C4",
+   "sumPlan": "A4 C4",
+   "sumWhy": "-",
+   "sumAtt": 1,
+   "needed": "BC",
+   "contrib": [
+    0,
+    15,
+    100
+   ],
+   "nReq": 2,
+   "nCannot": 3,
+   "nBar": 2,
+   "fileChars": [
+    829,
+    768,
+    828
+   ]
+  },
+  {
+   "id": "TS-008-std-s7307",
+   "opt": 76,
+   "bar": 45,
+   "bestAtt": 1,
+   "bestFeasible": true,
+   "emptyAtt": 0,
+   "toolOk": true,
+   "chars": 4429,
+   "runs": "ynnnynny",
+   "budget": 76,
+   "best": "A4 C2",
+   "sumPlan": "A1 B2 C2",
+   "sumWhy": "-",
+   "sumAtt": 0.855,
+   "needed": "AB",
+   "contrib": [
+    22,
+    14,
+    0
+   ],
+   "nReq": 1,
+   "nCannot": 3,
+   "nBar": 0,
+   "fileChars": [
+    735,
+    748,
+    808
+   ]
+  },
+  {
+   "id": "TS-009-std-s7307",
+   "opt": 66,
+   "bar": 39,
+   "bestAtt": 1,
+   "bestFeasible": true,
+   "emptyAtt": 0,
+   "toolOk": true,
+   "chars": 4478,
+   "runs": "ynyynyyn",
+   "budget": 87,
+   "best": "A1 B1 C2",
+   "sumPlan": "A3 B1 C2",
+   "sumWhy": "-",
+   "sumAtt": 0.758,
+   "needed": "AC",
+   "contrib": [
+    24,
+    0,
+    36
+   ],
+   "nReq": 0,
+   "nCannot": 3,
+   "nBar": 0,
+   "fileChars": [
+    807,
+    749,
+    780
+   ]
+  },
+  {
+   "id": "TS-010-std-s7307",
+   "opt": 79,
+   "bar": 47,
+   "bestAtt": 1,
+   "bestFeasible": true,
+   "emptyAtt": 0,
+   "toolOk": true,
+   "chars": 4632,
+   "runs": "yynynyny",
+   "budget": 78,
+   "best": "A2 B4",
+   "sumPlan": "A1 B4",
+   "sumWhy": "P",
+   "sumAtt": 0,
+   "needed": "B",
+   "contrib": [
+    0,
+    100,
+    0
+   ],
+   "nReq": 3,
+   "nCannot": 3,
+   "nBar": 2,
+   "fileChars": [
+    833,
+    826,
+    833
+   ]
+  },
+  {
+   "id": "TS-011-std-s7307",
+   "opt": 72,
+   "bar": 43,
+   "bestAtt": 1,
+   "bestFeasible": true,
+   "emptyAtt": 0,
+   "toolOk": true,
+   "chars": 4503,
+   "runs": "yyynyynn",
+   "budget": 78,
+   "best": "A1 B3 C1",
+   "sumPlan": "A1 C4",
+   "sumWhy": "-",
+   "sumAtt": 0.528,
+   "needed": "C",
+   "contrib": [
+    0,
+    0,
+    47
+   ],
+   "nReq": 2,
+   "nCannot": 3,
+   "nBar": 0,
+   "fileChars": [
+    785,
+    788,
+    790
+   ]
+  },
+  {
+   "id": "TS-012-std-s7307",
+   "opt": 76,
+   "bar": 45,
+   "bestAtt": 1,
+   "bestFeasible": true,
+   "emptyAtt": 0,
+   "toolOk": true,
+   "chars": 4575,
+   "runs": "nyyynynn",
+   "budget": 99,
+   "best": "B3 C3",
+   "sumPlan": "A3 B4",
+   "sumWhy": "-",
+   "sumAtt": 0.987,
+   "needed": "A",
+   "contrib": [
+    1,
+    0,
+    0
+   ],
+   "nReq": 2,
+   "nCannot": 3,
+   "nBar": 0,
+   "fileChars": [
+    844,
+    791,
+    802
+   ]
+  },
+  {
+   "id": "TS-013-std-s7307",
+   "opt": 69,
+   "bar": 41,
+   "bestAtt": 1,
+   "bestFeasible": true,
+   "emptyAtt": 0,
+   "toolOk": true,
+   "chars": 4411,
+   "runs": "ynnnynyy",
+   "budget": 82,
+   "best": "A3 C3",
+   "sumPlan": "A4 B1",
+   "sumWhy": "-",
+   "sumAtt": 0.884,
+   "needed": "A",
+   "contrib": [
+    12,
+    0,
+    0
+   ],
+   "nReq": 0,
+   "nCannot": 3,
+   "nBar": 0,
+   "fileChars": [
+    748,
+    759,
+    764
+   ]
+  },
+  {
+   "id": "TS-014-std-s7307",
+   "opt": 105,
+   "bar": 63,
+   "bestAtt": 1,
+   "bestFeasible": true,
+   "emptyAtt": 0,
+   "toolOk": true,
+   "chars": 4453,
+   "runs": "ynnnnnny",
+   "budget": 97,
+   "best": "A4 C3",
+   "sumPlan": "A2 B2 C3",
+   "sumWhy": "-",
+   "sumAtt": 0.829,
+   "needed": "A",
+   "contrib": [
+    17,
+    0,
+    0
+   ],
+   "nReq": 1,
+   "nCannot": 3,
+   "nBar": 3,
+   "fileChars": [
+    755,
+    841,
+    718
+   ]
+  },
+  {
+   "id": "TS-015-std-s7307",
+   "opt": 107,
+   "bar": 64,
+   "bestAtt": 1,
+   "bestFeasible": true,
+   "emptyAtt": 0,
+   "toolOk": true,
+   "chars": 4492,
+   "runs": "yynynnnn",
+   "budget": 92,
+   "best": "A2 B2 C2",
+   "sumPlan": "A1 B3 C2",
+   "sumWhy": "P",
+   "sumAtt": 0,
+   "needed": "B",
+   "contrib": [
+    0,
+    8,
+    0
+   ],
+   "nReq": 1,
+   "nCannot": 3,
+   "nBar": 1,
+   "fileChars": [
+    745,
+    831,
+    775
+   ]
+  }
+ ]
+}

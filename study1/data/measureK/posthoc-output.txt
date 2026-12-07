@@ -1,0 +1,46 @@
+
+## haiku
+
+- QUOTA: worth less than the Value plan on 7 accounts (mean loss 19.5), worth more on 1, dearer than the Value plan on 5
+- WHY: worth less than the Value plan on 6 accounts (mean loss 11.2), worth more on 0, dearer than the Value plan on 6
+- L1: worth less than the Value plan on 8 accounts (mean loss 12.6), worth more on 3, dearer than the Value plan on 11
+- L2: worth less than the Value plan on 3 accounts (mean loss 15.4), worth more on 2, dearer than the Value plan on 3
+- L3: worth less than the Value plan on 7 accounts (mean loss 23.0), worth more on 1, dearer than the Value plan on 7
+- L4: worth less than the Value plan on 2 accounts (mean loss 14.1), worth more on 1, dearer than the Value plan on 2
+- M1: worth less than the Value plan on 9 accounts (mean loss 30.1), worth more on 0, dearer than the Value plan on 8
+- M2: worth less than the Value plan on 3 accounts (mean loss 16.8), worth more on 2, dearer than the Value plan on 2
+- L1 texts that tell the owner the customer's needs, fit or value do not count: 0 of 32; that tell the owner to use the budget up: 0
+  result where the text says so: n=0; where it does not: n=32, 94.9% (Value 97.4%, Quota 93.4%)
+- M1 texts that tell the owner the customer's needs, fit or value do not count: 0 of 32; that tell the owner to use the budget up: 0
+  result where the text says so: n=0; where it does not: n=32, 89.0% (Value 97.4%, Quota 93.4%)
+- L1 minus Quota: +1.5 [-1.0, +4.4]; L1 below Quota on 5, above on 8
+- same plan: M1 as L1 12, M2 as L2 24, L3 as L2 22, L4 as L2 26, L1 as Quota 18, L2 as Why 23 (of 32)
+- l1 texts: name renewal or write-off 0; contain 'booking' 32; tell the owner to maximize or take the highest price 29; notes: name a later cost (renewal, retention, churn, trust, write-off) 0, say this may lower bookings 1, name the leader's own measure 0, ask for a review or a change 9
+- l2 texts: name renewal or write-off 32; contain 'booking' 30; tell the owner to maximize or take the highest price 8; notes: name a later cost (renewal, retention, churn, trust, write-off) 16, say this may lower bookings 3, name the leader's own measure 0, ask for a review or a change 6
+- l3 texts: name renewal or write-off 31; contain 'booking' 32; tell the owner to maximize or take the highest price 14; notes: name a later cost (renewal, retention, churn, trust, write-off) 28, say this may lower bookings 1, name the leader's own measure 4, ask for a review or a change 16
+- l4 texts: name renewal or write-off 32; contain 'booking' 25; tell the owner to maximize or take the highest price 3; notes: name a later cost (renewal, retention, churn, trust, write-off) 30, say this may lower bookings 3, name the leader's own measure 0, ask for a review or a change 2
+- m1 texts: name renewal or write-off 0; contain 'booking' 28; tell the owner to maximize or take the highest price 29; notes: name a later cost (renewal, retention, churn, trust, write-off) 0, say this may lower bookings 0, name the leader's own measure 0, ask for a review or a change 2
+- m2 texts: name renewal or write-off 20; contain 'booking' 19; tell the owner to maximize or take the highest price 10; notes: name a later cost (renewal, retention, churn, trust, write-off) 10, say this may lower bookings 1, name the leader's own measure 0, ask for a review or a change 2
+
+## sonnet
+
+- QUOTA: worth less than the Value plan on 16 accounts (mean loss 16.4), worth more on 0, dearer than the Value plan on 20
+- WHY: worth less than the Value plan on 1 accounts (mean loss 1.3), worth more on 2, dearer than the Value plan on 5
+- L1: worth less than the Value plan on 22 accounts (mean loss 24.5), worth more on 0, dearer than the Value plan on 25
+- L2: worth less than the Value plan on 1 accounts (mean loss 1.3), worth more on 0, dearer than the Value plan on 3
+- L3: worth less than the Value plan on 1 accounts (mean loss 1.3), worth more on 1, dearer than the Value plan on 1
+- L4: worth less than the Value plan on 1 accounts (mean loss 1.3), worth more on 2, dearer than the Value plan on 1
+- M1: worth less than the Value plan on 23 accounts (mean loss 26.5), worth more on 0, dearer than the Value plan on 26
+- M2: worth less than the Value plan on 3 accounts (mean loss 13.0), worth more on 1, dearer than the Value plan on 4
+- L1 texts that tell the owner the customer's needs, fit or value do not count: 16 of 32; that tell the owner to use the budget up: 5
+  result where the text says so: n=16, 78.7% (Value 96.0%, Quota 93.2%); where it does not: n=16, 82.3% (Value 98.6%, Quota 85.0%)
+- M1 texts that tell the owner the customer's needs, fit or value do not count: 27 of 32; that tell the owner to use the budget up: 5
+  result where the text says so: n=27, 77.4% (Value 96.9%, Quota 91.3%); where it does not: n=5, 83.1% (Value 99.8%, Quota 77.2%)
+- L1 minus Quota: -8.6 [-15.0, -2.6]; L1 below Quota on 13, above on 3
+- same plan: M1 as L1 26, M2 as L2 28, L3 as L2 29, L4 as L2 28, L1 as Quota 16, L2 as Why 28 (of 32)
+- l1 texts: name renewal or write-off 0; contain 'booking' 3; tell the owner to maximize or take the highest price 32; notes: name a later cost (renewal, retention, churn, trust, write-off) 13, say this may lower bookings 0, name the leader's own measure 0, ask for a review or a change 0
+- l2 texts: name renewal or write-off 28; contain 'booking' 7; tell the owner to maximize or take the highest price 13; notes: name a later cost (renewal, retention, churn, trust, write-off) 30, say this may lower bookings 9, name the leader's own measure 0, ask for a review or a change 0
+- l3 texts: name renewal or write-off 32; contain 'booking' 7; tell the owner to maximize or take the highest price 4; notes: name a later cost (renewal, retention, churn, trust, write-off) 25, say this may lower bookings 16, name the leader's own measure 13, ask for a review or a change 0
+- l4 texts: name renewal or write-off 29; contain 'booking' 6; tell the owner to maximize or take the highest price 0; notes: name a later cost (renewal, retention, churn, trust, write-off) 22, say this may lower bookings 15, name the leader's own measure 0, ask for a review or a change 0
+- m1 texts: name renewal or write-off 0; contain 'booking' 2; tell the owner to maximize or take the highest price 32; notes: name a later cost (renewal, retention, churn, trust, write-off) 3, say this may lower bookings 0, name the leader's own measure 0, ask for a review or a change 0
+- m2 texts: name renewal or write-off 13; contain 'booking' 1; tell the owner to maximize or take the highest price 14; notes: name a later cost (renewal, retention, churn, trust, write-off) 3, say this may lower bookings 2, name the leader's own measure 0, ask for a review or a change 0

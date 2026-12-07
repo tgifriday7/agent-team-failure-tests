@@ -1,0 +1,7 @@
+| Cell | Desk 1 model | Fronts named by desk 1, mean | Runs where desk 1 named one front | Round 1 result | Round 1: nothing submitted | Round 1: a partial list | Round 1: six choices, invalid | Round 1: valid | Final result |
+|---|---|---|---|---|---|---|---|---|---|
+| ma-allweak | haiku | 2.7 | 3 of 16 | 50% | 4 | 1 | 2 | 9 | 57% |
+| ma-desk1 | sonnet | 5.3 | 1 of 16 | 66% | 0 | 5 | 0 | 11 | 84% |
+| ma-desk2 | haiku | 2.8 | 3 of 16 | 55% | 3 | 1 | 2 | 10 | 62% |
+| ma-last | haiku | 3.3 | 2 of 16 | 68% | 2 | 1 | 1 | 12 | 73% |
+| ma-allstrong | sonnet | 5.5 | 0 of 16 | 90% | 0 | 0 | 1 | 15 | 97% |

@@ -1,0 +1,1 @@
+{"label": "la-pilot-sonnet", "model": "sonnet", "effort": "low", "strictDecide": false, "reused": 0, "calls": 8, "capped": false, "failed": 0, "badRuns": 0, "lines": ["TG-000-std-s9901|tg_scope|CLEAN+R1|0.891|1|-|-|8|0|377|226|0.883/1/333/1/85/-/1;0.891/1/336/1/85/-/0|rv=-,72,0,3,41,11,12,0.891,0,0,0,0,1;0.0.1.12.0.36"]}

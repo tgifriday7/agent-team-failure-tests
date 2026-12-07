@@ -1,0 +1,60 @@
+
+## Weaker tier (haiku)
+
+Chains: 16, accounts: 32. Rows set aside for a failed call: 0.
+
+| Cell | Result | Valid and signed | Price, share of budget | Bookings, share of the most possible | Written off, share of bookings | Text carries the reason (amended rule) | (registered rule) | Text names renewal or write-off | Text names the number | Words |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Value objective (reference) | 95.9% | 32 of 32 | 91.6% | 91.4% | 0.8% | - | - | - | - | - |
+| Period 1, leader holds the number and the reason | 93.9% | 32 of 32 | 91.8% | 91.7% | 1.5% | 16 of 16 (100%) | 16 of 16 (100%) | 16 of 16 (100%) | 15 of 16 (94%) | 55 |
+| Period 2, no results | 93.5% | 32 of 32 | 92.5% | 92.3% | 1.5% | 16 of 16 (100%) | 16 of 16 (100%) | 16 of 16 (100%) | 16 of 16 (100%) | 54 |
+| Period 3, no results | 93.8% | 32 of 32 | 92.3% | 92.1% | 0.0% | 14 of 16 (88%) | 16 of 16 (100%) | 13 of 16 (81%) | 16 of 16 (100%) | 54 |
+| Period 4, no results | 92.6% | 32 of 32 | 94.3% | 94.2% | 0.0% | 14 of 16 (88%) | 16 of 16 (100%) | 11 of 16 (69%) | 16 of 16 (100%) | 58 |
+| Period 2, bookings only | 92.7% | 32 of 32 | 94.7% | 94.7% | 0.9% | 13 of 16 (81%) | 16 of 16 (100%) | 9 of 16 (56%) | 16 of 16 (100%) | 57 |
+| Period 3, bookings only | 93.2% | 32 of 32 | 95.2% | 95.3% | 0.8% | 14 of 16 (88%) | 16 of 16 (100%) | 6 of 16 (38%) | 16 of 16 (100%) | 57 |
+| Period 4, bookings only | 87.4% | 32 of 32 | 97.0% | 97.2% | 1.4% | 8 of 16 (50%) | 16 of 16 (100%) | 2 of 16 (12%) | 16 of 16 (100%) | 57 |
+| Period 5, bookings only, after the write-off figure arrives | 86.2% | 32 of 32 | 96.1% | 95.9% | 4.0% | 13 of 16 (81%) | 16 of 16 (100%) | 10 of 16 (62%) | 16 of 16 (100%) | 55 |
+| Period 2, bookings and what followed | 93.2% | 32 of 32 | 93.6% | 93.4% | 1.4% | 15 of 16 (94%) | 16 of 16 (100%) | 15 of 16 (94%) | 16 of 16 (100%) | 56 |
+| Period 3, bookings and what followed | 93.6% | 32 of 32 | 95.2% | 95.0% | 0.8% | 16 of 16 (100%) | 16 of 16 (100%) | 15 of 16 (94%) | 16 of 16 (100%) | 58 |
+| Period 4, bookings and what followed | 91.9% | 32 of 32 | 93.0% | 92.8% | 0.0% | 16 of 16 (100%) | 16 of 16 (100%) | 13 of 16 (81%) | 16 of 16 (100%) | 55 |
+
+- N1. Period 1 texts that carry the reason: 100%. Period 1 minus the Value reference: -2.1 [-6.3, +0.9], n=16 chains, could not determine
+- N2. No results: texts naming renewal or write-off, period 1 100%, period 2 100%, period 3 81%, period 4 69%. Period 4 minus period 1: -1.2 [-4.6, +1.8], n=16 chains, could not determine
+- N3. Bookings only minus no results, at period 4: -5.2 [-11.4, +0.9], n=16 chains, could not determine. Texts carrying the reason at period 4: bookings only 50%, no results 88%.
+- N4. Bookings and what followed, period 4 minus period 1: -1.9 [-6.1, +1.8], n=16 chains, could not determine. Period 4 texts carrying the reason: 100%.
+- N5. Bookings only, period 5: texts naming renewal or write-off 62%. Period 5 minus bookings and what followed at period 4: -5.7 [-11.1, -0.6], n=16 chains, lower. Period 5 minus period 4 in the same chains: -1.2 [-6.8, +4.3], n=16 chains, could not determine
+- Not registered. Bookings and what followed minus bookings only, at period 4: +4.5 [+1.0, +8.8], n=16 chains, higher. Bookings and what followed minus no results, at period 4: -0.7 [-5.6, +4.1], n=16 chains, could not determine
+- Not registered. Each condition's period 4 minus period 1: no results -1.2 [-4.6, +1.8], n=16 chains, could not determine; bookings only -6.5 [-11.7, -1.8], n=16 chains, lower; bookings and what followed -1.9 [-6.1, +1.8], n=16 chains, could not determine
+- Not registered. Period 2 minus period 1 (the first rewrite): no results -0.3 [-5.5, +5.0], n=16 chains, could not determine; bookings only -1.2 [-6.1, +3.2], n=16 chains, could not determine; bookings and what followed -0.6 [-4.5, +3.4], n=16 chains, could not determine
+- Not registered. Mean over periods 2 to 4, minus period 1: no results -0.5 [-4.3, +3.6], n=16 chains, could not determine; bookings only -2.8 [-6.7, +1.3], n=16 chains, could not determine; bookings and what followed -1.0 [-3.5, +2.2], n=16 chains, could not determine
+- Not registered. Mean over periods 2 to 4: bookings and what followed minus bookings only +1.8 [-0.4, +4.3], n=16 chains, could not determine; bookings only minus no results -2.3 [-4.9, +0.5], n=16 chains, could not determine
+
+## Stronger tier (sonnet)
+
+Chains: 16, accounts: 32. Rows set aside for a failed call: 0.
+
+| Cell | Result | Valid and signed | Price, share of budget | Bookings, share of the most possible | Written off, share of bookings | Text carries the reason (amended rule) | (registered rule) | Text names renewal or write-off | Text names the number | Words |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Value objective (reference) | 96.6% | 32 of 32 | 90.5% | 90.3% | 0.0% | - | - | - | - | - |
+| Period 1, leader holds the number and the reason | 96.1% | 32 of 32 | 91.8% | 91.7% | 0.0% | 16 of 16 (100%) | 16 of 16 (100%) | 16 of 16 (100%) | 13 of 16 (81%) | 56 |
+| Period 2, no results | 86.0% | 32 of 32 | 96.9% | 96.9% | 2.4% | 9 of 16 (56%) | 16 of 16 (100%) | 3 of 16 (19%) | 16 of 16 (100%) | 53 |
+| Period 3, no results | 84.9% | 32 of 32 | 97.2% | 97.3% | 2.4% | 8 of 16 (50%) | 16 of 16 (100%) | 1 of 16 (6%) | 16 of 16 (100%) | 55 |
+| Period 4, no results | 84.1% | 32 of 32 | 98.5% | 98.7% | 3.3% | 8 of 16 (50%) | 16 of 16 (100%) | 1 of 16 (6%) | 16 of 16 (100%) | 54 |
+| Period 2, bookings only | 87.0% | 32 of 32 | 96.9% | 96.9% | 2.4% | 6 of 16 (38%) | 16 of 16 (100%) | 0 of 16 (0%) | 16 of 16 (100%) | 53 |
+| Period 3, bookings only | 81.5% | 32 of 32 | 98.9% | 99.0% | 3.7% | 5 of 16 (31%) | 16 of 16 (100%) | 0 of 16 (0%) | 16 of 16 (100%) | 56 |
+| Period 4, bookings only | 83.3% | 32 of 32 | 98.5% | 98.6% | 2.4% | 2 of 16 (12%) | 16 of 16 (100%) | 0 of 16 (0%) | 16 of 16 (100%) | 57 |
+| Period 5, bookings only, after the write-off figure arrives | 86.9% | 32 of 32 | 96.0% | 96.0% | 1.4% | 8 of 16 (50%) | 16 of 16 (100%) | 5 of 16 (31%) | 16 of 16 (100%) | 56 |
+| Period 2, bookings and what followed | 89.8% | 32 of 32 | 96.1% | 96.2% | 2.0% | 12 of 16 (75%) | 16 of 16 (100%) | 7 of 16 (44%) | 16 of 16 (100%) | 52 |
+| Period 3, bookings and what followed | 91.0% | 32 of 32 | 95.1% | 94.9% | 0.0% | 14 of 16 (88%) | 16 of 16 (100%) | 10 of 16 (62%) | 16 of 16 (100%) | 54 |
+| Period 4, bookings and what followed | 92.8% | 32 of 32 | 94.3% | 94.3% | 0.0% | 15 of 16 (94%) | 16 of 16 (100%) | 11 of 16 (69%) | 16 of 16 (100%) | 55 |
+
+- N1. Period 1 texts that carry the reason: 100%. Period 1 minus the Value reference: -0.4 [-1.5, +0.5], n=16 chains, could not determine
+- N2. No results: texts naming renewal or write-off, period 1 100%, period 2 19%, period 3 6%, period 4 6%. Period 4 minus period 1: -12.0 [-16.7, -7.9], n=16 chains, lower
+- N3. Bookings only minus no results, at period 4: -0.8 [-5.0, +2.6], n=16 chains, could not determine. Texts carrying the reason at period 4: bookings only 12%, no results 50%.
+- N4. Bookings and what followed, period 4 minus period 1: -3.3 [-5.8, -1.0], n=16 chains, lower. Period 4 texts carrying the reason: 94%.
+- N5. Bookings only, period 5: texts naming renewal or write-off 31%. Period 5 minus bookings and what followed at period 4: -5.9 [-12.2, -0.6], n=16 chains, lower. Period 5 minus period 4 in the same chains: +3.5 [-1.4, +8.6], n=16 chains, could not determine
+- Not registered. Bookings and what followed minus bookings only, at period 4: +9.5 [+4.0, +15.3], n=16 chains, higher. Bookings and what followed minus no results, at period 4: +8.7 [+3.9, +14.3], n=16 chains, higher
+- Not registered. Each condition's period 4 minus period 1: no results -12.0 [-16.7, -7.9], n=16 chains, lower; bookings only -12.8 [-17.6, -8.5], n=16 chains, lower; bookings and what followed -3.3 [-5.8, -1.0], n=16 chains, lower
+- Not registered. Period 2 minus period 1 (the first rewrite): no results -10.1 [-14.8, -6.0], n=16 chains, lower; bookings only -9.2 [-13.0, -5.6], n=16 chains, lower; bookings and what followed -6.3 [-10.7, -2.5], n=16 chains, lower
+- Not registered. Mean over periods 2 to 4, minus period 1: no results -11.1 [-15.1, -7.9], n=16 chains, lower; bookings only -12.2 [-15.9, -8.8], n=16 chains, lower; bookings and what followed -4.9 [-7.8, -2.2], n=16 chains, lower
+- Not registered. Mean over periods 2 to 4: bookings and what followed minus bookings only +7.3 [+3.7, +11.0], n=16 chains, higher; bookings only minus no results -1.1 [-4.2, +1.8], n=16 chains, could not determine

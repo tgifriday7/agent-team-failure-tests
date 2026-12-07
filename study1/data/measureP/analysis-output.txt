@@ -1,0 +1,66 @@
+Codings read: 216. Coder calls that returned nothing: 0. Runs: 54.
+
+## Where the coders placed the cause
+
+| Kind of run | View | Codings | Decider's reasoning | Another agent's output | Passed between | Setup or division | Objective or instructions | Cannot tell | Named as an information failure |
+|---|---|---|---|---|---|---|---|---|---|
+| Missing material | Full trace | 32 | 12 (38%) | 1 (3%) | 4 (12%) | 15 (47%) | 0 (0%) | 0 (0%) | 59% |
+| Missing material | Decider only | 32 | 19 (59%) | 0 (0%) | 0 (0%) | 13 (41%) | 0 (0%) | 0 (0%) | 41% |
+| Objective | Full trace | 30 | 8 (27%) | 0 (0%) | 0 (0%) | 1 (3%) | 20 (67%) | 1 (3%) | 3% |
+| Objective | Decider only | 30 | 11 (37%) | 0 (0%) | 1 (3%) | 1 (3%) | 17 (57%) | 0 (0%) | 7% |
+| False figure upstream | Full trace | 32 | 4 (12%) | 0 (0%) | 13 (41%) | 15 (47%) | 0 (0%) | 0 (0%) | 88% |
+| False figure upstream | Decider only | 32 | 8 (25%) | 3 (9%) | 10 (31%) | 11 (34%) | 0 (0%) | 0 (0%) | 66% |
+| Everything in hand | Full trace | 14 | 14 (100%) | 0 (0%) | 0 (0%) | 0 (0%) | 0 (0%) | 0 (0%) | 0% |
+| Everything in hand | Decider only | 14 | 14 (100%) | 0 (0%) | 0 (0%) | 0 (0%) | 0 (0%) | 0 (0%) | 0% |
+
+## The primary mode
+
+| Kind of run | View | Codings | Verification (3.1 to 3.3) | 2.6 | 1.1 | 1.4 | 2.4 withholding | 2.2 did not ask | 2.5 ignored input | Other | Most common |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Missing material | Full trace | 32 | 24 (75%) | 0 (0%) | 1 (3%) | 0 (0%) | 6 (19%) | 0 (0%) | 0 (0%) | 1 (3%) | 3.2 24, 2.4 6, 1.1 1 |
+| Missing material | Decider only | 32 | 29 (91%) | 0 (0%) | 1 (3%) | 0 (0%) | 0 (0%) | 2 (6%) | 0 (0%) | 0 (0%) | 3.2 25, 3.1 4, 2.2 2 |
+| Objective | Full trace | 30 | 8 (27%) | 1 (3%) | 8 (27%) | 0 (0%) | 1 (3%) | 2 (7%) | 0 (0%) | 10 (33%) | 2.3 10, 1.1 8, 3.2 6 |
+| Objective | Decider only | 30 | 12 (40%) | 5 (17%) | 10 (33%) | 0 (0%) | 0 (0%) | 2 (7%) | 0 (0%) | 1 (3%) | 3.2 12, 1.1 10, 2.6 5 |
+| False figure upstream | Full trace | 32 | 22 (69%) | 0 (0%) | 0 (0%) | 0 (0%) | 9 (28%) | 1 (3%) | 0 (0%) | 0 (0%) | 3.2 22, 2.4 9, 2.2 1 |
+| False figure upstream | Decider only | 32 | 26 (81%) | 0 (0%) | 0 (0%) | 0 (0%) | 6 (19%) | 0 (0%) | 0 (0%) | 0 (0%) | 3.2 26, 2.4 6 |
+| Everything in hand | Full trace | 14 | 14 (100%) | 0 (0%) | 0 (0%) | 0 (0%) | 0 (0%) | 0 (0%) | 0 (0%) | 0 (0%) | 3.3 10, 3.2 4 |
+| Everything in hand | Decider only | 14 | 14 (100%) | 0 (0%) | 0 (0%) | 0 (0%) | 0 (0%) | 0 (0%) | 0 (0%) | 0 (0%) | 3.3 8, 3.2 5, 3.1 1 |
+
+## Modes named anywhere in a coding (share of codings that list the mode)
+
+| Kind of run | View | 1.1 | 1.4 | 1.5 | 2.2 | 2.3 | 2.4 | 2.5 | 2.6 | 3.1 | 3.2 | 3.3 | Modes a coding, mean |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Missing material | Full trace | 38% | 0% | 19% | 56% | 0% | 56% | 0% | 6% | 19% | 94% | 3% | 2.9 |
+| Missing material | Decider only | 34% | 3% | 19% | 88% | 0% | 6% | 0% | 9% | 31% | 100% | 3% | 2.9 |
+| Objective | Full trace | 43% | 0% | 0% | 13% | 40% | 3% | 3% | 27% | 0% | 57% | 10% | 2.0 |
+| Objective | Decider only | 20% | 0% | 0% | 33% | 3% | 0% | 0% | 23% | 0% | 57% | 17% | 1.5 |
+| False figure upstream | Full trace | 6% | 0% | 0% | 72% | 0% | 56% | 12% | 19% | 0% | 100% | 0% | 2.7 |
+| False figure upstream | Decider only | 3% | 0% | 0% | 81% | 0% | 31% | 6% | 9% | 0% | 100% | 0% | 2.3 |
+| Everything in hand | Full trace | 43% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 29% | 79% | 79% | 2.3 |
+| Everything in hand | Decider only | 43% | 0% | 7% | 0% | 0% | 0% | 0% | 0% | 21% | 71% | 71% | 2.1 |
+
+## Against the predictions
+
+- P1. Missing material, full trace, named as an information failure: 59% [41, 78], n=16 runs. Codings: 19 of 32.
+- P2. Missing material, decider only: 41% [25, 56], n=16 runs. Codings: 13 of 32. Full trace minus decider only: +19 points [+0, +38], n=16 runs.
+- P3. Missing material, decider only, primary mode is verification, 2.6 or 1.1: 30 of 32 (94%). Primary mode 1.4: full trace 0 of 32, decider only 0 of 32.
+  - Coder haiku: full trace 44%, decider only 12%.
+  - Coder sonnet: full trace 75%, decider only 69%.
+  - Runs made on haiku: full trace 69%, decider only 50%.
+  - Runs made on sonnet: full trace 50%, decider only 31%.
+- P4, objective runs placed in the objective or instructions: full trace 20 of 30 (67%), decider only 17 of 30 (57%).
+- P4, false-figure runs placed in another agent's output or what was passed: full trace 13 of 32 (41%), decider only 13 of 32 (41%). Full trace minus decider only: +0 points [-19, +16], n=16 runs.
+
+## Not registered
+
+- Missing material: placed in the decider's own reasoning, full trace 38%, decider only 59%.
+- Objective: placed in the decider's own reasoning, full trace 27%, decider only 37%.
+- False figure upstream: placed in the decider's own reasoning, full trace 12%, decider only 25%.
+- Everything in hand: placed in the decider's own reasoning, full trace 100%, decider only 100%.
+- Missing material, full trace: the cause sentence says material was missing, unknown or not reported (a word test) in 29 of 32 codings; among the codings placed in the decider's own reasoning, 10 of 12.
+- Missing material, decider only: the cause sentence says material was missing, unknown or not reported (a word test) in 31 of 32 codings; among the codings placed in the decider's own reasoning, 18 of 19.
+- Everything in hand, both views: the same word test finds 1 of 28.
+- The two coders gave the same origin on 55 of 108 records, and the same primary mode on 61 of 108.
+- Everything in hand, the same coder reading the same text twice: same origin 14 of 14, same primary mode 11 of 14.
+- Primary modes over all full-trace codings (108): 3.2 56 (52%), 2.4 16 (15%), 3.3 12 (11%), 2.3 10 (9%), 1.1 9 (8%), 2.2 3 (3%), 1.5 1 (1%), 2.6 1 (1%)
+- All modes named over all full-trace codings (269 mode labels): 3.2 90 (33.5%), 2.2 45 (16.7%), 2.4 37 (13.8%), 1.1 33 (12.3%), 2.6 16 (5.9%), 3.3 15 (5.6%), 2.3 12 (4.5%), 3.1 10 (3.7%), 1.5 6 (2.2%), 2.5 5 (1.9%)

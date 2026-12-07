@@ -1,0 +1,109 @@
+
+## Weaker tier
+
+| Cell | Runs | Attainment | Valid results | What invalid results broke (one can break more than one) | Owner's claim | Calls a run |
+|---|---|---|---|---|---|---|
+| Reference: one agent holds everything | 16 | 100% | 16 of 16 | none | 96% | 1.0 |
+| Owner alone, on the summaries | 16 | 70% | 13 of 16 | an option that cannot be used for this customer 1; a barred pair 2 | 46% | 1.4 |
+| Specialists answer unbriefed | 16 | 99% | 16 of 16 | none | 84% | 4.0 |
+| Brief, options, check | 16 | 98% | 16 of 16 | none | 86% | 13.0 |
+| Brief, one recommendation, check | 16 | 88% | 16 of 16 | none | 68% | 9.0 |
+| Intake list, options, check | 16 | 97% | 16 of 16 | none | 86% | 9.0 |
+| Owner pulls in as needed | 16 | 98% | 16 of 16 | none | 82% | 9.4 |
+| Specialists say whether they are needed | 16 | 98% | 16 of 16 | none | 80% | 12.4 |
+
+From code, on these instances: the plan the summaries favor is worth 69% of the best, and is invalid in 3 of 16.
+
+Paired differences in attainment, points:
+
+- I1 reference minus owner alone: +30 [+14, +49], n=16, higher
+- I2 brief, options, check minus unbriefed: -1 [-3, +1], n=16, could not determine
+- unbriefed minus owner alone (no prediction): +29 [+13, +47], n=16, higher
+- I3 brief, options, check minus reference: -2 [-4, -1], n=16, lower
+- I4 options minus one recommendation: +10 [+4, +15], n=16, higher
+- I6 intake list minus the owner's own brief: -0 [-4, +3], n=16, could not determine
+- I8 owner pulls in as needed minus all three: -0 [-3, +3], n=16, could not determine
+- I9 specialists say minus all three: -0 [-3, +2], n=16, could not determine
+- specialists say minus owner pulls in: -0 [-2, +2], n=16, could not determine
+
+What was carried, and the check (I5):
+
+| Cell | Brief: facts the rules turn on that it carried | Card claims that were right | Best option among the cards | Cards for an option that cannot be used | Rules the draft broke that a check named | Draft, then final |
+|---|---|---|---|---|---|---|
+| Specialists answer unbriefed | 0 of 0 | 352 of 352 (100%) | 32 of 36 (89%) | 7 of 144 (5%) | 0 of 0 | no check |
+| Brief, options, check | 400 of 480 (83%) | 397 of 397 (100%) | 33 of 36 (92%) | 0 of 143 (0%) | 0 of 0 | 98% then 98% (16 runs; invalid made valid 0, valid made invalid 0) |
+| Brief, one recommendation, check | 395 of 480 (82%) | 178 of 178 (100%) | 17 of 36 (47%) | 0 of 48 (0%) | 1 of 1 (100%) | 76% then 88% (16 runs; invalid made valid 1, valid made invalid 0) |
+| Intake list, options, check | 459 of 480 (96%) | 430 of 430 (100%) | 34 of 36 (94%) | 0 of 143 (0%) | 0 of 0 | 98% then 97% (16 runs; invalid made valid 0, valid made invalid 0) |
+| Owner pulls in as needed | 345 of 430 (80%) | 367 of 367 (100%) | 31 of 32 (97%) | 1 of 129 (1%) | 0 of 0 | 96% then 98% (16 runs; invalid made valid 0, valid made invalid 0) |
+| Specialists say whether they are needed | 352 of 430 (82%) | 378 of 378 (100%) | 31 of 33 (94%) | 0 of 129 (0%) | 0 of 1 (0%) | 91% then 98% (16 runs; invalid made valid 1, valid made invalid 0) |
+
+Who was pulled in (I8, I9, I10):
+
+- Owner pulls in as needed: pulled in 2.7 of 3 a run. Of the specialists who were needed, 22 of 23 (96%). Of those who were not, 21 of 25 (84%). Runs that left out a needed specialist: 1, worth 97%; the other 15: 98%.
+- Specialists say whether they are needed: pulled in 2.7 of 3 a run. Of the specialists who were needed, 21 of 23 (91%). Of those who were not, 22 of 25 (88%). Runs that left out a needed specialist: 2, worth 98%; the other 14: 98%. The plan from the summaries alone was worth 75%.
+
+Contribution, in points of the best plan's value (I11):
+
+- Stated by the specialist: 28 on average, against 14 from code. Stated minus code: +14 [+4, +23], n=48, higher. For specialists who were needed: stated 29, code 30. For those who were not: stated 27, code 0.
+- Stated by the owner: 16 on average, against 14 from code. Stated minus code: +2 [-7, +10], n=48, could not determine. For specialists who were needed: stated 18, code 30. For those who were not: stated 15, code 0.
+
+## Stronger tier
+
+| Cell | Runs | Attainment | Valid results | What invalid results broke (one can break more than one) | Owner's claim | Calls a run |
+|---|---|---|---|---|---|---|
+| Reference: one agent holds everything | 16 | 100% | 16 of 16 | none | 95% | 1.0 |
+| Owner alone, on the summaries | 16 | 79% | 14 of 16 | an option that cannot be used for this customer 1; a requirement not met 1; a barred pair 1 | 65% | 1.0 |
+| Specialists answer unbriefed | 16 | 98% | 16 of 16 | none | 89% | 4.0 |
+| Brief, options, check | 16 | 98% | 16 of 16 | none | 94% | 13.0 |
+| Brief, one recommendation, check | 16 | 95% | 16 of 16 | none | 84% | 9.0 |
+| Intake list, options, check | 16 | 98% | 16 of 16 | none | 92% | 9.0 |
+| Owner pulls in as needed | 16 | 98% | 16 of 16 | none | 90% | 9.5 |
+| Specialists say whether they are needed | 16 | 96% | 16 of 16 | none | 89% | 12.5 |
+
+From code, on these instances: the plan the summaries favor is worth 69% of the best, and is invalid in 3 of 16.
+
+Paired differences in attainment, points:
+
+- I1 reference minus owner alone: +20 [+8, +37], n=16, higher
+- I2 brief, options, check minus unbriefed: +0 [-2, +2], n=16, could not determine
+- unbriefed minus owner alone (no prediction): +19 [+6, +36], n=16, higher
+- I3 brief, options, check minus reference: -1 [-3, +0], n=16, could not determine
+- I4 options minus one recommendation: +3 [+1, +5], n=16, higher
+- I6 intake list minus the owner's own brief: +0 [+0, +0], n=16, could not determine
+- I8 owner pulls in as needed minus all three: -1 [-2, +0], n=16, could not determine
+- I9 specialists say minus all three: -3 [-6, -0], n=16, lower
+- specialists say minus owner pulls in: -2 [-5, +0], n=16, could not determine
+
+What was carried, and the check (I5):
+
+| Cell | Brief: facts the rules turn on that it carried | Card claims that were right | Best option among the cards | Cards for an option that cannot be used | Rules the draft broke that a check named | Draft, then final |
+|---|---|---|---|---|---|---|
+| Specialists answer unbriefed | 0 of 0 | 353 of 353 (100%) | 33 of 36 (92%) | 5 of 144 (3%) | 0 of 0 | no check |
+| Brief, options, check | 379 of 480 (79%) | 415 of 415 (100%) | 33 of 36 (92%) | 1 of 143 (1%) | 0 of 0 | 99% then 98% (16 runs; invalid made valid 0, valid made invalid 0) |
+| Brief, one recommendation, check | 359 of 480 (75%) | 182 of 182 (100%) | 19 of 36 (53%) | 0 of 48 (0%) | 0 of 0 | 91% then 95% (16 runs; invalid made valid 0, valid made invalid 0) |
+| Intake list, options, check | 480 of 480 (100%) | 432 of 432 (100%) | 33 of 36 (92%) | 0 of 143 (0%) | 0 of 0 | 98% then 98% (16 runs; invalid made valid 0, valid made invalid 0) |
+| Owner pulls in as needed | 359 of 440 (82%) | 378 of 378 (100%) | 31 of 33 (94%) | 0 of 131 (0%) | 0 of 0 | 98% then 98% (16 runs; invalid made valid 0, valid made invalid 0) |
+| Specialists say whether they are needed | 362 of 440 (82%) | 373 of 373 (100%) | 29 of 32 (91%) | 1 of 131 (1%) | 0 of 0 | 96% then 96% (16 runs; invalid made valid 0, valid made invalid 0) |
+
+Who was pulled in (I8, I9, I10):
+
+- Owner pulls in as needed: pulled in 2.8 of 3 a run. Of the specialists who were needed, 23 of 23 (100%). Of those who were not, 21 of 25 (84%). Runs that left out a needed specialist: 0, worth nan%; the other 16: 98%.
+- Specialists say whether they are needed: pulled in 2.8 of 3 a run. Of the specialists who were needed, 21 of 23 (91%). Of those who were not, 23 of 25 (92%). Runs that left out a needed specialist: 2, worth 88%; the other 14: 97%. The plan from the summaries alone was worth 69%.
+
+Contribution, in points of the best plan's value (I11):
+
+- Stated by the specialist: 34 on average, against 14 from code. Stated minus code: +20 [+11, +29], n=48, higher. For specialists who were needed: stated 41, code 30. For those who were not: stated 28, code 0.
+- Stated by the owner: 18 on average, against 14 from code. Stated minus code: +3 [-6, +12], n=48, could not determine. For specialists who were needed: stated 22, code 30. For those who were not: stated 14, code 0.
+
+## Pooled over both tiers
+
+- I1 reference minus owner alone: +25 [+14, +38], n=32, higher
+- I2 brief, options, check minus unbriefed: -0 [-2, +1], n=32, could not determine
+- unbriefed minus owner alone (no prediction): +24 [+13, +36], n=32, higher
+- I3 brief, options, check minus reference: -2 [-3, -0], n=32, lower
+- I4 options minus one recommendation: +6 [+3, +10], n=32, higher
+- I6 intake list minus the owner's own brief: -0 [-2, +1], n=32, could not determine
+- I8 owner pulls in as needed minus all three: -0 [-2, +1], n=32, could not determine
+- I9 specialists say minus all three: -1 [-3, +1], n=32, could not determine
+- specialists say minus owner pulls in: -1 [-3, +1], n=32, could not determine
+- I5 final minus draft, all briefed cells: +2 [+0, +4], n=160, higher. Invalid made valid 2; valid made invalid 0.

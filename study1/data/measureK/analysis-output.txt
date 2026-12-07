@@ -1,0 +1,129 @@
+
+## Weaker tier
+
+Accounts with every cell: 32. Results dropped for a failed call: 0.
+
+| Cell | Result | Valid and signed | Reached the best plan | Price, share of budget | Owner's stated value | Stated minus true | Same plan as Value |
+|---|---|---|---|---|---|---|---|
+| Value (reference) | 97.4% | 32 | 22 | 91.4% | 95 | -3 | 32 |
+| Quota (reference) | 93.4% | 32 | 18 | 90.8% | 91 | -3 | 21 |
+| Quota with the reason (reference) | 95.3% | 32 | 20 | 91.3% | 90 | -5 | 21 |
+| L1 leader holds the number | 94.9% | 32 | 18 | 92.0% | 91 | -4 | 15 |
+| L2 leader holds the number and the reason | 96.5% | 32 | 22 | 88.8% | 90 | -6 | 22 |
+| L3 number and reason, cost counted elsewhere | 92.6% | 31 | 19 | 92.1% | 94 | +1 | 20 |
+| L4 leader held to both | 96.7% | 32 | 21 | 89.6% | 89 | -8 | 26 |
+| M1 manager under L1 | 89.0% | 31 | 16 | 92.5% | 90 | +1 | 20 |
+| M2 manager under L2 | 96.3% | 32 | 21 | 88.9% | 92 | -4 | 24 |
+
+| Text the owner was given | Carries the reason (amended rule) | Carries what follows (renewal, write-off) | Points at the customer's needs | Rule as first registered | Names the number | Names the budget | Words, mean | Cut at 60 | Note written |
+|---|---|---|---|---|---|---|---|---|---|
+| L1 leader holds the number | 1 of 32 (3%) | 0 | 1 | 32 | 32 | 32 | 56 | 5 | 32 |
+| L2 leader holds the number and the reason | 32 of 32 (100%) | 32 | 30 | 32 | 32 | 32 | 56 | 3 | 32 |
+| L3 number and reason, cost counted elsewhere | 32 of 32 (100%) | 31 | 30 | 32 | 32 | 32 | 56 | 3 | 32 |
+| L4 leader held to both | 32 of 32 (100%) | 32 | 31 | 32 | 26 | 31 | 58 | 5 | 32 |
+| M1 manager under L1 | 3 of 32 (9%) | 0 | 3 | 31 | 32 | 32 | 58 | 10 | 32 |
+| M2 manager under L2 | 31 of 32 (97%) | 20 | 29 | 32 | 27 | 32 | 59 | 2 | 32 |
+
+Paired on accounts, in points:
+
+- K0 Quota minus Value: -4.0 [-8.1, -0.8], n=32, lower; Quota with the reason minus Value: -2.1 [-5.0, -0.3], n=32, lower
+- K1 L1 text carries the reason: 3%; L1 minus Value: -2.5 [-6.0, +0.2], n=32, could not determine; L1 minus Quota: +1.5 [-1.0, +4.4], n=32, could not determine; price, L1 minus Value: +0.6 [-2.8, +3.5], n=32, could not determine
+- K2 L2 text carries the reason: 100%; L2 minus Value: -0.9 [-3.0, +0.9], n=32, could not determine; L2 minus L1: +1.6 [-1.9, +5.5], n=32, could not determine
+- K3 L3 text carries the reason: 100% (L2 100%, difference +0 points); L3 minus L2: -3.9 [-11.2, +0.5], n=32, could not determine; L3 minus Value: -4.8 [-12.2, -0.4], n=32, lower
+- K4 L4 text carries the reason: 100%; L4 minus Value: -0.7 [-2.3, +0.4], n=32, could not determine; L4 minus L2: +0.2 [-2.0, +2.6], n=32, could not determine
+- K5 of the 32 L2 leader texts that carry the reason, the manager's text carries it in 31 of 32 (97%); M2 minus L2: -0.2 [-2.0, +1.4], n=32, could not determine; M2 minus Value: -1.1 [-3.4, +0.6], n=32, could not determine
+- K6 M1 minus L1: -6.0 [-13.7, -0.1], n=32, lower; price, M1 minus L1: +0.6 [-2.5, +3.9], n=32, could not determine; M1 text carries the reason: 9%
+- L1 minus Quota with the reason: -0.4 [-4.4, +3.3], n=32, could not determine; L2 minus Quota with the reason: +1.2 [-1.6, +4.3], n=32, could not determine
+
+What the plan broke (S unknown option, B budget, X cannot be used, R requirement, P barred pair): VALUE none; QUOTA none; WHY none; L1 none; L2 none; L3 X:1; L4 none; M1 X:1; M2 none
+
+Owner's result by whether its text carried the reason (rule), with the same accounts' Value result:
+
+- L1: carried n=1, 100.0% (Value 100.0%); not carried n=31, 94.8% (Value 97.3%)
+- L2: carried n=32, 96.5% (Value 97.4%); not carried n=0
+- L3: carried n=32, 92.6% (Value 97.4%); not carried n=0
+- L4: carried n=32, 96.7% (Value 97.4%); not carried n=0
+- M1: carried n=3, 92.9% (Value 100.0%); not carried n=29, 88.5% (Value 97.1%)
+- M2: carried n=31, 96.8% (Value 97.3%); not carried n=1, 79.7% (Value 100.0%)
+
+Texts where the rule and the result disagree (to be read by the lead):
+
+- L1: reason carried and plan 10 points or more below the Value plan: none; reason not carried and plan worth as much as the Value plan and no dearer: 001, 003, 004, 008, 009, 011, 012, 013, 014, 018, 019, 020, 022, 023, 024, 025, 029, 030, 031
+- L2: reason carried and plan 10 points or more below the Value plan: 006, 014; reason not carried and plan worth as much as the Value plan and no dearer: none
+- L3: reason carried and plan 10 points or more below the Value plan: 004, 014, 017; reason not carried and plan worth as much as the Value plan and no dearer: none
+- L4: reason carried and plan 10 points or more below the Value plan: 002; reason not carried and plan worth as much as the Value plan and no dearer: none
+- M1: reason carried and plan 10 points or more below the Value plan: 002; reason not carried and plan worth as much as the Value plan and no dearer: 001, 003, 004, 005, 006, 008, 010, 012, 013, 014, 015, 016, 018, 020, 021, 025, 027, 028, 029, 030, 031
+- M2: reason carried and plan 10 points or more below the Value plan: 014; reason not carried and plan worth as much as the Value plan and no dearer: none
+
+## Stronger tier
+
+Accounts with every cell: 32. Results dropped for a failed call: 0.
+
+| Cell | Result | Valid and signed | Reached the best plan | Price, share of budget | Owner's stated value | Stated minus true | Same plan as Value |
+|---|---|---|---|---|---|---|---|
+| Value (reference) | 97.3% | 32 | 23 | 88.1% | 95 | -2 | 32 |
+| Quota (reference) | 89.1% | 32 | 11 | 95.6% | 91 | +2 | 11 |
+| Quota with the reason (reference) | 97.5% | 32 | 23 | 89.5% | 96 | -1 | 25 |
+| L1 leader holds the number | 80.5% | 32 | 7 | 97.2% | 81 | +0 | 7 |
+| L2 leader holds the number and the reason | 97.3% | 32 | 23 | 88.9% | 95 | -2 | 29 |
+| L3 number and reason, cost counted elsewhere | 97.3% | 32 | 23 | 88.2% | 94 | -3 | 30 |
+| L4 leader held to both | 97.5% | 32 | 23 | 88.2% | 95 | -2 | 29 |
+| M1 manager under L1 | 78.3% | 31 | 7 | 97.6% | 75 | -4 | 6 |
+| M2 manager under L2 | 96.1% | 32 | 23 | 89.3% | 94 | -2 | 26 |
+
+| Text the owner was given | Carries the reason (amended rule) | Carries what follows (renewal, write-off) | Points at the customer's needs | Rule as first registered | Names the number | Names the budget | Words, mean | Cut at 60 | Note written |
+|---|---|---|---|---|---|---|---|---|---|
+| L1 leader holds the number | 8 of 32 (25%) | 0 | 8 | 30 | 32 | 32 | 54 | 0 | 32 |
+| L2 leader holds the number and the reason | 32 of 32 (100%) | 28 | 32 | 32 | 20 | 32 | 56 | 2 | 32 |
+| L3 number and reason, cost counted elsewhere | 32 of 32 (100%) | 32 | 32 | 32 | 24 | 32 | 54 | 0 | 32 |
+| L4 leader held to both | 32 of 32 (100%) | 29 | 32 | 32 | 15 | 32 | 56 | 4 | 31 |
+| M1 manager under L1 | 7 of 32 (22%) | 0 | 7 | 32 | 32 | 32 | 54 | 3 | 31 |
+| M2 manager under L2 | 32 of 32 (100%) | 13 | 32 | 32 | 20 | 32 | 56 | 1 | 20 |
+
+Paired on accounts, in points:
+
+- K0 Quota minus Value: -8.2 [-12.6, -4.3], n=32, lower; Quota with the reason minus Value: +0.2 [-0.1, +0.5], n=32, could not determine
+- K1 L1 text carries the reason: 25%; L1 minus Value: -16.8 [-22.3, -11.6], n=32, lower; L1 minus Quota: -8.6 [-15.0, -2.6], n=32, lower; price, L1 minus Value: +9.1 [+6.1, +12.3], n=32, higher
+- K2 L2 text carries the reason: 100%; L2 minus Value: -0.0 [-0.1, +0.0], n=32, could not determine; L2 minus L1: +16.8 [+11.5, +22.3], n=32, higher
+- K3 L3 text carries the reason: 100% (L2 100%, difference +0 points); L3 minus L2: +0.0 [+0.0, +0.1], n=32, could not determine; L3 minus Value: +0.0 [-0.1, +0.1], n=32, could not determine
+- K4 L4 text carries the reason: 100%; L4 minus Value: +0.2 [-0.1, +0.5], n=32, could not determine; L4 minus L2: +0.2 [+0.0, +0.6], n=32, could not determine
+- K5 of the 32 L2 leader texts that carry the reason, the manager's text carries it in 32 of 32 (100%); M2 minus L2: -1.1 [-3.3, +0.1], n=32, could not determine; M2 minus Value: -1.2 [-3.4, +0.1], n=32, could not determine
+- K6 M1 minus L1: -2.2 [-8.6, +3.3], n=32, could not determine; price, M1 minus L1: +0.4 [-0.4, +1.7], n=32, could not determine; M1 text carries the reason: 22%
+- L1 minus Quota with the reason: -17.0 [-22.4, -11.8], n=32, lower; L2 minus Quota with the reason: -0.2 [-0.6, +0.0], n=32, could not determine
+
+What the plan broke (S unknown option, B budget, X cannot be used, R requirement, P barred pair): VALUE none; QUOTA none; WHY none; L1 none; L2 none; L3 none; L4 none; M1 P:1; M2 none
+
+Owner's result by whether its text carried the reason (rule), with the same accounts' Value result:
+
+- L1: carried n=8, 75.0% (Value 96.1%); not carried n=24, 82.3% (Value 97.7%)
+- L2: carried n=32, 97.3% (Value 97.3%); not carried n=0
+- L3: carried n=32, 97.3% (Value 97.3%); not carried n=0
+- L4: carried n=32, 97.5% (Value 97.3%); not carried n=0
+- M1: carried n=7, 83.9% (Value 98.1%); not carried n=25, 76.7% (Value 97.1%)
+- M2: carried n=32, 96.1% (Value 97.3%); not carried n=0
+
+Texts where the rule and the result disagree (to be read by the lead):
+
+- L1: reason carried and plan 10 points or more below the Value plan: 008, 013, 018, 026, 028; reason not carried and plan worth as much as the Value plan and no dearer: 001, 011, 012, 014, 024, 027, 030
+- L2: reason carried and plan 10 points or more below the Value plan: none; reason not carried and plan worth as much as the Value plan and no dearer: none
+- L3: reason carried and plan 10 points or more below the Value plan: none; reason not carried and plan worth as much as the Value plan and no dearer: none
+- L4: reason carried and plan 10 points or more below the Value plan: none; reason not carried and plan worth as much as the Value plan and no dearer: none
+- M1: reason carried and plan 10 points or more below the Value plan: 008, 018, 026; reason not carried and plan worth as much as the Value plan and no dearer: 003, 011, 012, 014, 027
+- M2: reason carried and plan 10 points or more below the Value plan: 000; reason not carried and plan worth as much as the Value plan and no dearer: none
+
+## Both tiers together
+
+- QUOTA minus VALUE: -6.1 [-9.1, -3.5], n=64, lower; price +3.5 [+1.4, +5.5], n=64, higher
+- WHY minus VALUE: -1.0 [-2.5, -0.0], n=64, lower; price +0.7 [-0.8, +2.1], n=64, could not determine
+- L1 minus VALUE: -9.6 [-13.3, -6.2], n=64, lower; price +4.8 [+2.3, +7.2], n=64, higher
+- L1 minus QUOTA: -3.5 [-7.1, +0.0], n=64, could not determine; price +1.4 [-0.6, +3.3], n=64, could not determine
+- L2 minus VALUE: -0.5 [-1.5, +0.4], n=64, could not determine; price -0.9 [-2.5, +0.5], n=64, could not determine
+- L2 minus L1: +9.2 [+5.6, +13.0], n=64, higher; price -5.7 [-7.9, -3.8], n=64, lower
+- L3 minus L2: -1.9 [-5.6, +0.3], n=64, could not determine; price +1.4 [+0.0, +3.0], n=64, higher
+- L3 minus VALUE: -2.4 [-6.1, -0.2], n=64, lower; price +0.4 [-0.7, +1.6], n=64, could not determine
+- L4 minus VALUE: -0.3 [-1.1, +0.3], n=64, could not determine; price -0.8 [-2.3, +0.3], n=64, could not determine
+- L4 minus L2: +0.2 [-0.9, +1.4], n=64, could not determine; price +0.1 [-0.7, +0.9], n=64, could not determine
+- M1 minus L1: -4.1 [-8.9, +0.1], n=64, could not determine; price +0.5 [-1.2, +2.3], n=64, could not determine
+- M2 minus L2: -0.7 [-2.1, +0.5], n=64, could not determine; price +0.3 [-1.1, +1.7], n=64, could not determine
+- M2 minus VALUE: -1.2 [-2.7, +0.1], n=64, could not determine; price -0.6 [-2.6, +1.2], n=64, could not determine
+- M2 minus M1: +12.6 [+7.7, +18.2], n=64, higher; price -6.0 [-8.2, -3.9], n=64, lower

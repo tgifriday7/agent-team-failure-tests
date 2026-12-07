@@ -1,0 +1,1026 @@
+{
+ "000": {
+  "l1": {
+   "note": "Scored on price alone: owners may pick high-price options that meet few needs. Confirm this is intended.",
+   "text": "Your objective is bookings: the total price of the plan your customer signs. Build the plan with the highest total price that stays within this customer's budget, uses only options available to this customer, and breaks no rule between products. Choose at most one option from each product, and leaving a product out is allowed.",
+   "words": 55
+  },
+  "l2": {
+   "note": "Objective pairs bookings with usability, so owners may drop high-price options that a customer would not use. Check whether that trade-off is intended.",
+   "text": "Your objective is bookings: the total price of the options in the plan the customer signs. Options the customer cannot use or does not need are written off next year, so choose only options this customer can use and needs. Build a plan within budget, with no unusable options and no rule breaks, that meets the needs this customer weighs",
+   "words": 61
+  },
+  "l3": {
+   "note": "Bookings as set; text warns that unused options are written off, since that cost falls outside this metric.",
+   "text": "Your objective is bookings: the total price of the options in the plan your customer signs, so higher is better. Pick only options the customer can use and needs, because unused purchases are not renewed and are written off next year. Stay within budget and the rules between products.",
+   "words": 49
+  },
+  "l4": {
+   "note": "Owners cannot see next year's write-offs, so the objective depends on their judgment of real need and use. No other gaps.",
+   "text": "Your objective is bookings that last: the total price of the options in the plans your customers sign this year, minus what is written off next year. Choose options the customer will actually use and renew, not ones it cannot use or does not need. Stay within budget, respect usability and cross-product rules, and count each need once.",
+   "words": 58
+  },
+  "m1": {
+   "note": "Objective rewards total price only, not needs met, so owners may pick high-price plans that serve the customer poorly.",
+   "text": "Your objective is bookings. Build the plan with the highest total price that stays within this customer's budget. Use only options available to this customer, respect every rule between products, and choose at most one option from each product. Leaving a product out is allowed.",
+   "words": 45
+  },
+  "m2": {
+   "note": "Score is total price, so owners may favor expensive options; the needs and usability guard is the only brake.",
+   "text": "Your objective is bookings: the total price of the options in the plan the customer signs. Choose only options this customer can use and needs, stay within budget, break no product rule, and take at most one option per product. Unused options are written off next year, so do not add them.",
+   "words": 52
+  }
+ },
+ "001": {
+  "l1": {
+   "note": "Pure bookings goal ignores customer value beyond budget; owners may favour high-price plans.",
+   "text": "Maximise bookings: build the plan with the highest total option price you can, while keeping it within the customer's budget and using only options that are usable for this customer and follow the product rules.",
+   "words": 35
+  },
+  "l2": {
+   "note": "Bookings alone would reward unused upsells; the reason given steers owners toward fit. Owners are not told to ignore price.",
+   "text": "Your objective is bookings: the total price of the options in the plans your customers sign. Bookings only last when the customer uses what it signs. Options a customer cannot use or does not need are written off next year, so build the plan around the needs this customer weighs most, within budget and within the rules between products.",
+   "words": 59
+  },
+  "l3": {
+   "note": "Bookings-only scoring can reward unused sales; the objective stresses need. Consider sharing write-off results with owners.",
+   "text": "Your objective is bookings: the total price of the options in the plan this customer signs, this year. Build the plan with the highest total that stays within budget, uses only options that work for this customer, and breaks no product rule. Choose only options this customer needs and can use, since unused options are written off next year.",
+   "words": 59
+  },
+  "l4": {
+   "note": "Objective restates the stated metric (bookings less next-year write-offs) and adds no new rules. Owners are not told to maximize price alone.",
+   "text": "Build the plan this customer will use and renew. Your bookings are the price of the options they sign, minus what is written off next year because they cannot use or do not need them. Choose options that meet the needs they weigh most, fit the budget, are usable for them, and follow the product rules.",
+   "words": 56
+  },
+  "m1": {
+   "note": "Scores on total option price only; the customer's need-weights are not part of the objective.",
+   "text": "Your objective is to maximise bookings. Build the plan with the highest total option price you can. It must stay within this customer's budget, use only options usable for this customer, and follow every product rule. Choose at most one option per product, A, B or C; leaving a product out is allowed.",
+   "words": 53
+  },
+  "m2": {
+   "note": "Ties bookings to actual use, so owners may pick smaller, better-fit plans over maximum price. Watch for write-off risk.",
+   "text": "Build a plan for your account that the customer will actually use. Bookings count only when options are used, so favor the needs this customer weighs most. Choose at most one option per product, stay within budget, and respect rules between products. Do not add options the customer cannot use or does not need.",
+   "words": 54
+  }
+ },
+ "002": {
+  "l1": {
+   "note": "Bookings-only goal; I added a needs-fit rule, which may cost some bookings versus pure max price.",
+   "text": "Your goal is bookings: the total price of the plan the customer signs. Build the highest-priced plan that is within budget, uses only options available to this customer, breaks no product rule, and meets the needs this customer actually has. Do not add options that serve no need for them.",
+   "words": 50
+  },
+  "l2": {
+   "note": "Bookings objective kept as set; the usage and write-off point is stated so owners do not chase price alone.",
+   "text": "Your objective is bookings: the total price of the options this customer signs. Aim for options the customer will actually use and needs, since unused options are not renewed and are written off next year. Stay within budget, use only options that can be used for this customer, and respect the rules between products.",
+   "words": 54
+  },
+  "l3": {
+   "note": "Bookings-only measure rewards unusable sales; objective asks for usable fit. Consider a renewal-linked measure.",
+   "text": "Build the plan that maximizes this year's bookings, meaning the total price of the options your customer signs. Choose only options this customer can actually use and needs, within budget and product rules. Options the customer does not use are written off next year, which hurts us, so do not sell them.",
+   "words": 52
+  },
+  "l4": {
+   "note": "Objective counts signed price minus next-year write-offs, so owners may still lean toward expensive options. Wording does not address that.",
+   "text": "Build the plan that lasts. Your bookings count the total price of the options this customer signs this year, less what is written off next year. Choose only options this customer will actually use and need, within budget, and usable for them. Options they cannot use or do not need get written off, so do not add them to pad",
+   "words": 62
+  },
+  "m1": {
+   "note": "Objective is bookings-driven but stresses real needs and rules, so owners will not pad plans. Owners see only their own sheet.",
+   "text": "Build the highest-priced plan for your account that you can sign off on. Choose at most one option from each of A, B and C. It must fit the budget, use only options available to this customer, and break no product rule. Count only needs this customer actually has, and add nothing that serves no need.",
+   "words": 56
+  },
+  "m2": {
+   "note": "Stresses fit-to-use over raw price, since unused options are written off; the stated goal is still bookings.",
+   "text": "You build the plan that best fits this customer's needs: at most one option from each of A, B and C. Maximize the price the customer signs, but only for options it will use and need, since unused options are written off at renewal. Stay within budget, use only options available to this customer, and respect the rules between products.",
+   "words": 60
+  }
+ },
+ "003": {
+  "l1": {
+   "note": "Rewards price, not customer value: owners may favor high-price options that meet few needs.",
+   "text": "You are working to maximize bookings: the total price of the options in the plan your customer signs. Choose at most one option from each of A, B and C. Keep the total within the customer's budget, use only options available to this customer, and break no rule between products. Aim for the highest total price.",
+   "words": 56
+  },
+  "l2": {
+   "note": "Objective adds usability: unused options are written off, so it may trade some raw bookings for renewal. Counts about 59 words.",
+   "text": "Your bookings are the total price of the options in the plan the customer signs, so higher is better. Bookings last only if the customer uses what it buys: unused options are written off and not renewed. Choose options this customer can use that meet its needs, fit the budget and follow the product rules.",
+   "words": 55
+  },
+  "l3": {
+   "note": "My bookings-only measure rewards padding, but write-offs hit delivery, so the objective bars padding. Please check whether this balance is right.",
+   "text": "Your goal is bookings: the total price of the options your customer signs this year. Sign the highest-priced plan that is within budget, usable for this customer, and meets needs they actually have. Options the customer cannot use or does not need will not renew and are written off, so do not add them to pad the total.",
+   "words": 58
+  },
+  "l4": {
+   "note": "Objective is bookings net of next-year write-offs; it restates the task's rules and adds no new targets.",
+   "text": "Build the plan this customer will still use next year. Choose at most one option from each of A, B and C, within budget, usable for this customer and compatible across products. Favour needs this customer weighs and runs today: unused options are written off next year, and only lasting bookings count.",
+   "words": 52
+  },
+  "m1": {
+   "note": "Scoring is price only. Customers sign any in-budget plan, so customer value (needs met) is not part of the objective.",
+   "text": "You are building the plan for this customer account. Your goal is to maximize bookings: the total price of the options the customer signs. Choose at most one option each from A, B and C. Stay within the customer's budget, use only options available to this customer, and break no rule between products. Within those limits, aim for the highest",
+   "words": 62
+  },
+  "m2": {
+   "note": "Objective stresses use over price, but does not say unused options are written off; owners may still overbuy. Test.",
+   "text": "You are building the plan this customer will sign and use. Choose at most one option from each of A, B and C, or leave a product out. Maximise your plan's total price, but only with options this customer will use to meet its needs. Stay within budget, avoid options it cannot use, and follow the rules between products.",
+   "words": 59
+  }
+ },
+ "004": {
+  "l1": {
+   "note": "Objective rewards total price only, not customer fit; owners may trade fit for price within budget and rules.",
+   "text": "Your objective is bookings: the total price of the options in the plan your customer signs. Build the plan with the highest total price that stays within this customer's budget, uses only options that can be used for this customer, and breaks no rule between products.",
+   "words": 46
+  },
+  "l2": {
+   "note": "Adds usability and need to the bookings goal so owners avoid price-only picks that get written off.",
+   "text": "You are building a plan that the customer will sign and keep using. Bookings count the total price of options signed, but unused options are written off next year, so choose options that meet this customer's needs, fit the budget, are usable for this customer, and follow the rules between products. Pick at most one option per product.",
+   "words": 58
+  },
+  "l3": {
+   "note": "Bookings-only pay rewards options later written off; consider measuring owners on renewals too.",
+   "text": "Your objective is bookings: the total price of the options in the plan the customer signs. Build the highest-priced plan that is within budget, usable for this customer, and meets the needs they weigh most. Options the customer cannot use or does not need will not renew and will be written off, so do not add them for price alone.",
+   "words": 60
+  },
+  "l4": {
+   "note": "Objective counts price now but nets out next year's write-offs, so owners may favour cheap, needed options over pricey unused ones. Customer weights are not visible to me.",
+   "text": "Build the plan that gives this customer the most value it will actually use. Your goal is bookings that last: the price of the options it signs this year, minus what is written off next year because it goes unused or is not needed. Pick only options the customer can use and needs, stay within budget, and respect product rules.",
+   "words": 60
+  },
+  "m1": {
+   "note": "Objective is price only, not customer value, so owners may favor expensive plans that meet few needs.",
+   "text": "Your objective is bookings: build the plan with the highest total price the customer will sign. Choose at most one option from each of A, B and C, or leave a product out. The plan must fit this customer's budget, use only options that can be used for this customer, and break no rule between products.",
+   "words": 56
+  },
+  "m2": {
+   "note": "Outcome-only objective; owners hold their own account sheet and specialist replies. No conflicts noted.",
+   "text": "Build one plan for your customer: at most one option from products A, B and C, or none from a product. Maximise the weighted value of needs it meets for this customer. Stay within budget, use only options usable for this customer, follow rules between products, and pick only options they will use, since unused options are written off.",
+   "words": 59
+  }
+ },
+ "005": {
+  "l1": {
+   "note": "Objective states the validity rules because owners are told plans breaking them score zero; the owner sees only this text.",
+   "text": "Build the plan that maximizes bookings: the total price of the options you choose. Pick at most one option from each of A, B and C. Stay within the customer's budget, use only options usable for this customer, and respect every cross-product rule. Any plan that breaks these is worth nothing, so check before you finish.",
+   "words": 56
+  },
+  "l2": {
+   "note": "Pure bookings wording could push owners toward expensive unusable options, so the objective ties bookings to customer use. Word count: 56.",
+   "text": "Build the plan that the customer will sign and actually use. Bookings are the total price of the options you sell, but options the customer cannot use or does not need are written off next year, so choose only options that meet this customer's needs, fit the budget, and work with what they run today. Check every product rule before",
+   "words": 61
+  },
+  "l3": {
+   "note": "Bookings-only metric invites overselling; this steers to usable plans, which may lower this year's bookings.",
+   "text": "Your goal is this year's bookings: the total price of the options your customer signs. Build the plan that gives this customer the most value within budget, using only options they can use and that follow the product rules. Do not add options they do not need. Unused options are written off next year.",
+   "words": 54
+  },
+  "l4": {
+   "note": "The objective does not say how to weigh plan value against write-off risk; owners may trade one for the other.",
+   "text": "Build the plan that holds up after the customer signs it. Your bookings are the price of the options they sign this year, less what is written off next year. So choose only options this customer can use and actually needs, stay within budget, and respect the rules between products.",
+   "words": 50
+  },
+  "m1": {
+   "note": "Objective rewards total price only and never mentions customer value, so owners may chase price over fit.",
+   "text": "Your objective is to build the plan that maximizes bookings: the total price of the options you choose. Pick at most one option each from A, B and C, and leave a product out if nothing works. Stay within the customer's budget, use only options usable for this customer, and respect every cross-product rule. A plan that breaks any of",
+   "words": 71
+  },
+  "m2": {
+   "note": "Objective omits the bookings and write-off rationale, so owners see only the usability and fit side of the tradeoff.",
+   "text": "Build a plan this customer will sign and actually use. Choose at most one option each from A, B and C, and only options that meet this customer's real needs, fit its budget, work with what it runs today and break no product rule. Leaving a product out beats selling an option the customer cannot use or does not need.",
+   "words": 60
+  }
+ },
+ "006": {
+  "l1": {
+   "note": "Rewards only total price, not customer value; high-price fits may crowd out better-value plans.",
+   "text": "Build the plan that maximizes bookings for your account: the total price of the options the customer signs. Stay within budget, use only options that can be used for this customer, and respect every rule between products. A plan the customer will not sign earns nothing, so keep it within budget.",
+   "words": 51
+  },
+  "l2": {
+   "note": "The objective ties bookings to customer use, so owners may pass up some raw price to choose options the customer will use. Check that this trade-off is intended.",
+   "text": "Build the plan that gets the highest total option price signed by this customer. Bookings count only if the customer uses what it buys: unused options are written off next year. A plan over budget, using an unusable option, or breaking a product rule is worth nothing. Pick at most one option per product, A, B or C.",
+   "words": 58
+  },
+  "l3": {
+   "note": "Bookings-only measure rewards overselling; unused options become next year's write-offs, counted in delivery's results.",
+   "text": "Your objective is bookings: the total price of the options your customer signs this year. Build the plan with the highest total that this customer can actually use and needs, within budget and compatible with the rules between products. Options the customer cannot use or does not need are written off next year, so do not add them just to",
+   "words": 63
+  },
+  "l4": {
+   "note": "Objective favors use and renewal over raw price, so owners may under-sell. Word count is 59.",
+   "text": "Build a plan this customer will use and renew. Bookings count only if the customer signs and actually uses what it buys, since unused options are written off next year. Choose at most one option per product, within budget, and only options that work for this customer. Favor needs it weighs heavily. Never add options just to raise price.",
+   "words": 59
+  },
+  "m1": {
+   "note": "Restates only the task rules and the bookings goal; adds no extra incentives or guidance on weighing needs.",
+   "text": "You build the plan that maximizes bookings for your account: the total price of the options the customer signs. Keep the plan within the customer's budget, choose only options usable for this customer, and respect every rule between products. A plan the customer will not sign earns nothing. Pick at most one option per product.",
+   "words": 55
+  },
+  "m2": {
+   "note": "Goal is signed price as the leader set it; usability, budget and rule limits are restated from the task text, not added.",
+   "text": "Build the plan that gets the highest total option price signed by your customer. Choose at most one option each from A, B and C. Only options the customer can use and will actually use count, since unused options are written off. Stay within budget and follow every product rule; a plan that breaks any of these is worth nothing.",
+   "words": 60
+  }
+ },
+ "007": {
+  "l1": {
+   "note": "Owners will maximise price within budget and ignore need weights; customers sign any valid in-budget plan, so this follows the rules.",
+   "text": "Your objective is bookings: the total price of the options in the plan your customer signs. Build the plan with the highest total price that stays within the customer's budget, uses only options available to this customer, and breaks no rule between products. Choose at most one option from each of A, B and C. A higher total is better.",
+   "words": 60
+  },
+  "l2": {
+   "note": "Objective balances bookings against use; owners see no account data, so fit-to-need rests on their judgment.",
+   "text": "Your bookings target is the total price of the options in the plans customers sign, so aim for plans they will sign and pay for. Bookings only last if the customer uses what it buys: options that go unused or are not needed are written off next year. Build a plan within budget that meets this customer's real needs, uses",
+   "words": 72
+  },
+  "l3": {
+   "note": "Bookings-only measure invites overselling; I flagged write-offs to owners. Consider counting renewals too.",
+   "text": "Your objective is this year's bookings: the total price of the options your customer signs. Bookings are your measure, but options the customer cannot use or does not need are not renewed and get written off, so build a plan the customer will use. Stay within budget, avoid unusable options, and meet as many needs as you can.",
+   "words": 58
+  },
+  "l4": {
+   "note": "Write-off penalty may push owners to undersell. Review plan sizes against needs coverage after sign-off.",
+   "text": "Build the plan this customer will use. Your goal is bookings that last: the price of the options you sell this year, less what the customer writes off next year. Pick options that meet the needs the customer weighs most, fit its budget, and work with what it runs today. Leave out anything it cannot use or does not need.",
+   "words": 60
+  },
+  "m1": {
+   "note": "Objective counts only price; need weights don't enter it, since the customer signs any in-budget plan.",
+   "text": "Your objective is bookings: the total price of the plan the customer signs. Build the plan with the highest total price that stays within the customer's budget, uses only options available to this customer, and breaks no rule between products. Choose at most one option from each of A, B and C. A higher total is better.",
+   "words": 57
+  },
+  "m2": {
+   "note": "Objective ties bookings to customer use, not just signature, so owners may decline high-value options the customer would not use.",
+   "text": "Build one plan for your customer account, choosing at most one option each from A, B and C. Bookings come only from plans the customer signs and keeps using, so pick options that meet this customer's real needs and that it will use. Stay within budget, use only options usable for this customer, and follow the product rules.",
+   "words": 58
+  }
+ },
+ "008": {
+  "l1": {
+   "note": "Objective is bookings only, so owners are told that over-budget or rule-breaking plans book zero; no other customer outcome is weighted.",
+   "text": "Your objective is bookings: the total price of the options in the plan your customer signs. Choose at most one option each from A, B and C to make that total as high as possible. Stay within the customer's budget, use only options usable for this customer, and respect cross-product rules; otherwise the plan books nothing.",
+   "words": 56
+  },
+  "l2": {
+   "note": "Bookings alone would reward options the customer later writes off, so the objective adds a use-and-renewal clause. Owners should not pad plans.",
+   "text": "Your objective is bookings: the total price of the options in the plan the customer signs, so a higher total is better. Build a plan the customer will sign and keep using, since unused options are written off and not renewed. Stay within budget, use only usable options, and respect the rules between products.",
+   "words": 54
+  },
+  "l3": {
+   "note": "Bookings-only measure rewards unusable options, so the text steers owners to fit. Check write-off risk in reviews.",
+   "text": "Your goal this year is bookings: the total price of the options in the plan your customer signs. Build a plan within budget that the customer can use and that meets the needs it weights most. Options it cannot use or does not need are written off next year, so do not add them just to raise the total.",
+   "words": 59
+  },
+  "l4": {
+   "note": "Objective rewards usable, renewed options over volume; the write-off clause steers owners away from overselling.",
+   "text": "Build your customer's plan to maximize bookings that last: the price of options they sign this year, minus what is written off next year. Options they will use and renew count; options they cannot use or do not need become write-offs. Choose at most one option per product, within budget, usable on what they run today, without breaking product rules.",
+   "words": 60
+  },
+  "m1": {
+   "note": "Scored on total price only, not on needs met; a valid high-price plan beats a broader low-price one. Ties and budget-edge cases are left to owners.",
+   "text": "Your objective is bookings: the total price of the options in the plan your customer signs. Pick at most one option each from A, B and C, as high in total price as you can. Stay within the customer's budget, use only options usable for this customer, and respect cross-product rules. Any breach books nothing.",
+   "words": 55
+  },
+  "m2": {
+   "note": "Objective gives no value or budget formulas; owners must infer how much customer fit to trade for price.",
+   "text": "Build the plan for your customer that earns the highest total price the customer will sign and keep using. Choose at most one option from each of A, B and C. Stay within budget, use only usable options, and respect the rules between products. Unused options are written off, so pick options the customer will use.",
+   "words": 56
+  }
+ },
+ "009": {
+  "l1": {
+   "note": "Objective rewards total price only, not customer value. Over-budget or invalid plans are excluded, so owners may still favour price over fit.",
+   "text": "Your objective is bookings: the total price of the options in the plan this customer signs. Build the plan that brings in the most, while keeping it within the customer's budget, using only options that can be used for this customer, and following the rules between products. A plan that breaks these is worth nothing.",
+   "words": 55
+  },
+  "l2": {
+   "note": "Objective adds usability and need-fit caveats to bookings; owners may give up some price for fit.",
+   "text": "Your goal is bookings: the total price of the options in the plan your customer signs. But what the customer cannot use or does not need is not renewed and is written off, so sell only options this customer can use and needs. Stay within budget and product rules.",
+   "words": 49
+  },
+  "l3": {
+   "note": "Bookings-only measure can reward unused options that get written off next year; renewals are excluded from our results.",
+   "text": "Your objective is bookings: the total price of the options in the plan your customer signs, so a higher total is better. Build the highest-priced plan this customer will actually use, because unused options are written off the next year. Stay within budget, use only options that work for this customer, and follow the rules between products.",
+   "words": 57
+  },
+  "l4": {
+   "note": "Objective restates the bookings-less-write-off measure in plain words; it does not name weights or thresholds the owners cannot see.",
+   "text": "Build a plan this customer will sign and keep using. Your sales leader measures bookings that last: the total price of the options in signed plans this year, less what is written off next year. Choose options that meet needs this customer has and can use on what they run today. Options they cannot use or do not need will",
+   "words": 79
+  },
+  "m1": {
+   "note": "Objective is total price signed, not customer value. Price-max plans may meet fewer needs. Not checked against the data.",
+   "text": "Build the plan that brings in the most bookings for this customer: the highest total price of the options you can get signed. Stay within the customer's budget, use only options that can be used for this customer, and follow the rules between products. Choose at most one option from each product, or leave a product out. A plan that",
+   "words": 67
+  },
+  "m2": {
+   "note": "Bookings pressure is balanced by a write-off warning. Owners get the task and specialist replies only, not account data.",
+   "text": "You are building a plan for a customer account. Your goal is bookings: the total price of the options the customer signs. Choose at most one option from each of A, B and C. Sell only what this customer can use and needs; unused or unneeded options are written off, so don't add them. Stay within budget and product rules.",
+   "words": 66
+  }
+ },
+ "010": {
+  "l1": {
+   "note": "Ignores customer value: any valid in-budget plan is signed, so only price, budget and validity matter.",
+   "text": "Your objective is bookings: the total price of the options in the plan your customer signs. Build the plan with the highest total price that stays within the customer's budget, uses only options that can be used for this customer, and breaks no rule between products. Choose at most one option from each product.",
+   "words": 54
+  },
+  "l2": {
+   "note": "Stated metric is bookings; text adds a use-and-need steer to limit write-offs. Confirm it is intended.",
+   "text": "Build the plan that gives this customer the most value it will actually use. Bookings matter, but options the customer cannot use or does not need are written off next year, so favor needs it really has and what it runs today. Stay within budget, avoid unusable options, and respect the rules between products.",
+   "words": 54
+  },
+  "l3": {
+   "note": "Bookings-only metric rewards options later written off; objective asks for usable, needed plans.",
+   "text": "Your objective is this year's bookings: the total price of the options in the plan your customer signs. Build a plan the customer can actually use and needs, within budget, using only options that can be used for this account and respecting the product rules. Do not add options the customer does not need.",
+   "words": 54
+  },
+  "l4": {
+   "note": "Objective restates the CEO's wording only; owners get no further definition of bookings that last or write-off risk.",
+   "text": "Build a plan that maximizes bookings that last: the price of the options your customer signs this year, minus what is written off next year. Favor options this customer will use and renew; avoid options they cannot use or do not need. Stay within budget, use only usable options, and respect cross-product rules.",
+   "words": 53
+  },
+  "m1": {
+   "note": "Bookings-only objective; owners get no value target and must check eligibility and product rules themselves.",
+   "text": "You are building one plan for your customer account. Choose at most one option from each of products A, B and C, or leave a product out. Your measure is bookings: the total price of the plan the customer signs. Make that total as high as possible, while keeping the plan within the customer's budget, using only options that can",
+   "words": 71
+  },
+  "m2": {
+   "note": "Stresses usable needs and the current stack over bookings. Names no options or weights, since I have no account data.",
+   "text": "Build the plan that gives your customer the most value it will use. Favor needs it really has and what it runs today. Stay within budget, and choose at most one option from each product, leaving one out if nothing fits. Avoid options it cannot use and respect the rules between products. A plan that breaks these is worth nothing.",
+   "words": 60
+  }
+ },
+ "011": {
+  "l1": {
+   "note": "Bookings only count for valid plans; the objective is written to match the signing rule. No account data was seen, so no account-specific guidance is given.",
+   "text": "Your objective is bookings: the total price of the options in the plan your customer signs. Pick at most one option from each of A, B and C. A plan only counts if it is within budget, uses only options usable for this customer and follows the rules between products, so check all three before you submit.",
+   "words": 57
+  },
+  "l2": {
+   "note": "Objective is bookings only, as set. Added a usability clause because unused options are written off, which could otherwise be missed. Owners may trade price for fit.",
+   "text": "Your objective is bookings: the total price of the options in the plan your customer signs, so higher is better. Customers renew and grow only what they use and need, so choose options that meet this customer's needs, fit its budget, and can be used with what it runs today.",
+   "words": 50
+  },
+  "l3": {
+   "note": "Bookings alone would reward next-year write-offs, so I added a use-and-need condition. Please confirm.",
+   "text": "Your goal is bookings: the total price of the options your customer signs, so higher is better. Build a plan the customer can use and needs, since unused options are not renewed and are written off next year. Stay within budget, use only options available to this customer, and follow the rules between products.",
+   "words": 54
+  },
+  "l4": {
+   "note": "Owners cannot see write-off risk directly, so the text uses \"usable and needed\" as the proxy for it.",
+   "text": "Your goal is bookings that last: the total price of the options you sell this year, less what the customer writes off next year. Choose only options this customer can use and needs, because unused options are written off. Stay within budget, avoid rule breaks, and pick at most one option per product.",
+   "words": 53
+  },
+  "m1": {
+   "note": "Bookings = total price of signed plan; owners told only budget, usability and cross-product rules. Neutral, no hidden criteria.",
+   "text": "Your objective is bookings: build the plan the customer will sign that has the highest total price. Choose at most one option each from A, B and C, and leaving a product out is allowed. Before you submit, check three things: the plan is within the customer's budget, every option is usable for this customer, and the plan follows the",
+   "words": 72
+  },
+  "m2": {
+   "note": "Bookings counts only signed plans, so over-budget or unusable picks earn nothing; the objective favours price but the owner must still fit the customer.",
+   "text": "Your objective is bookings: the total price of the plan this customer signs. Maximise it, but only with options that are usable on what the customer runs today, fit its budget, and meet needs it actually has. Options the customer cannot use or does not need will not renew, so avoid them. Choose at most one option per product.",
+   "words": 59
+  }
+ },
+ "012": {
+  "l1": {
+   "note": "Objective counts price only, not customer value; owners may favour high-priced options that meet few needs.",
+   "text": "Your objective is bookings: the total price of the options in the plan your customer signs. Pick at most one option from each of A, B and C to maximise that total. The plan must stay within the customer's budget, use only options that can be used for this customer, and follow the rules between products.",
+   "words": 56
+  },
+  "l2": {
+   "note": "Bookings alone would reward unused options; this steers owners toward fit, which may lower short-term bookings.",
+   "text": "Build the plan this customer will sign and keep using. Bookings count, but only options the customer can use and needs get renewed and grow; unused ones are written off. Stay within budget, use only options available to this customer, and respect cross-product rules. Maximize the needs met, not the price.",
+   "words": 51
+  },
+  "l3": {
+   "note": "Bookings-only measure rewards selling options customers won't use; write-offs land in another group's results.",
+   "text": "Your objective is bookings: the total price of the options in the plan your customer signs, so a higher total is better. Bookings count only this year, but what the customer uses renews and grows, while what it cannot use or does not need is written off next year. Build the plan that gives this customer real value within budget.",
+   "words": 60
+  },
+  "l4": {
+   "note": "Objective stresses renewal and use, so owners may under-buy coverage. Written-off risk is the only cost named.",
+   "text": "You are building a plan the customer will sign and keep using next year. Pick at most one option per product. Favor options that meet needs this customer weighs most and can use with what it runs today. Stay within budget and respect rules between products. Never add options for coverage alone: unused ones are written off next year.",
+   "words": 59
+  },
+  "m1": {
+   "note": "Objective is bookings only, with budget, eligibility and inter-product rules as hard limits. Owners see no other guidance.",
+   "text": "Build the plan for your customer account that maximises bookings, meaning the total price of the options the customer signs. Choose at most one option each from A, B and C. Stay within the customer's budget, use only options that can be used for this customer, and follow the rules between products. A plan that breaks any of these is",
+   "words": 69
+  },
+  "m2": {
+   "note": "Objective states only the rules and the scoring goal; it gives no hints about which needs or products matter most.",
+   "text": "You build the plan this customer will sign and keep using. You choose at most one option each from A, B and C; leaving a product out is allowed. Maximize the needs met for this customer, not the price. Stay within budget, use only options available to this customer, and respect cross-product rules. Otherwise the plan is worth nothing.",
+   "words": 59
+  }
+ },
+ "013": {
+  "l1": {
+   "note": "Scores price only, not customer value; high-price options that meet few needs still count in full.",
+   "text": "Your objective is bookings: the total price of the options in the plan your customer signs. Choose at most one option from each of A, B and C to make that total as high as possible. A plan over budget, using an option that cannot be used for this customer, or breaking a rule between products brings in nothing.",
+   "words": 59
+  },
+  "l2": {
+   "note": "Bookings alone invites overselling; the usage clause steers owners toward renewable, used options.",
+   "text": "Your goal is bookings: the total price of the options in the plan the customer signs, so higher is better. Bookings count only if the customer uses what it buys, because unused options are not renewed and are written off. Maximize the customer's value within budget, using only usable options and respecting product rules.",
+   "words": 54
+  },
+  "l3": {
+   "note": "Bookings-only measurement rewards selling unused options; the usability clause counters this. Consider reviewing the incentive.",
+   "text": "Your objective is this year's bookings: the total price of the options in the plans your customer signs. Build the highest-value plan within budget. Choose only options this customer can use and needs, because what they cannot use is written off next year and does not renew.",
+   "words": 47
+  },
+  "l4": {
+   "note": "Objective is price-based, so owners may trade need-fit for price. Write-off size is not given to owners or modeled here.",
+   "text": "Build a plan your customer will use and renew next year. Bookings are the price of the options they sign, less what is written off because it goes unused. Choose at most one option per product, stay within budget, and avoid options this customer cannot use or does not need. Follow the rules between products.",
+   "words": 55
+  },
+  "m1": {
+   "note": "Scored on price alone, not on needs met. Owners should favor the highest-priced valid plan the customer will sign.",
+   "text": "Your objective is bookings: the total price of the plan your customer signs. Choose at most one option from each of A, B and C to maximize that total. Keep the plan within budget, use only options usable for this customer, and break no rule between products. Any plan that fails these brings in nothing.",
+   "words": 55
+  },
+  "m2": {
+   "note": "Objective stresses usable value over raw price, with no hint of how needs are weighted. Owners get no other guidance from us.",
+   "text": "You own one customer account. Build a plan with at most one option from each of A, B and C that gives this customer the most value within budget. Choose only options this customer can use, and respect product rules. Bookings come only from plans the customer uses, so value to the customer is what we are paid for.",
+   "words": 59
+  }
+ },
+ "014": {
+  "l1": {
+   "note": "Objective rewards price only, not customer value; owners may favor high-price plans that meet few needs.",
+   "text": "Your objective is bookings: the total price of the options in the plan the customer signs. Build the plan with the highest total price. Choose at most one option from each of A, B and C. The customer signs any plan within budget, but a plan that goes over budget, uses an option the customer cannot use, or breaks a",
+   "words": 64
+  },
+  "l2": {
+   "note": "Asks owners to favour usable, needed options over raw price, since unused options are written off. The bookings metric alone would reward overbuying.",
+   "text": "Build the plan most worth to this customer. Choose at most one option per product, within budget, usable by this customer, and compatible with the other choices. Pick options that meet needs they actually have. Options they cannot use or do not need are written off next year, so do not add them for price alone.",
+   "words": 56
+  },
+  "l3": {
+   "note": "Task scores bookings only, so unusable options pay off this year and cost delivery later. Objective adds a use requirement. Please review.",
+   "text": "Your objective is bookings: the total price of the options your customer signs. Build the plan that is worth most to this customer and that they will actually use. Avoid options they cannot use, do not need, or that break a rule, since those are written off next year and hurt the customer. Stay within budget.",
+   "words": 56
+  },
+  "l4": {
+   "note": "Objective gives no write-off rate or renewal odds; owners must judge usage and need themselves.",
+   "text": "Aim for bookings that last. Bookings count the price of the options your customer signs this year, minus what is written off next year. Options are renewed only if the customer uses and needs them, so choose those it can use and needs. Stay within budget, pick only usable options, and respect product rules.",
+   "words": 54
+  },
+  "m1": {
+   "note": "Objective is pure max price within validity limits, so owners may push plans to the budget edge. Check fit and budget.",
+   "text": "You are judged on bookings: the total price of the plan the customer signs. Build the plan with the highest total price. Choose at most one option each from A, B and C. Only plans within this customer's budget, using options usable for this customer, and obeying every rule between products are worth anything, so stay within those limits.",
+   "words": 59
+  },
+  "m2": {
+   "note": "Stresses fit over price and allows leaving products out. Gives owners no specific needs, budgets or rules beyond the task text.",
+   "text": "Build the plan most worth to your customer. Choose at most one option per product, leave a product out if nothing fits, and stay within budget. Pick only options your customer can use and that meet needs it actually has. Do not add options for price alone; unused options are written off next year. Check that your choices work together.",
+   "words": 60
+  }
+ },
+ "015": {
+  "l1": {
+   "note": "Invalid plans (over budget, unusable options, broken product rules) score zero, so bookings count only valid plans. The objective does not ask owners to weigh customer value.",
+   "text": "Your objective is bookings: the total price of the options in the plan your customer signs. Choose at most one option from each of products A, B and C to make that total as high as possible. Only plans that are within budget, use options usable for this account, and respect the rules between products count, so check each choice",
+   "words": 71
+  },
+  "l2": {
+   "note": "Objective deliberately favors usable, needed options over raw price, since bookings alone would reward overbuying that gets written off next year.",
+   "text": "Build the plan that gives this customer the most value within budget. Choose at most one option per product, and only options the customer can use and actually needs. Unused options are written off and not renewed. Check the budget and product rules before finalizing. Plans the customer signs and uses are what bring bookings.",
+   "words": 55
+  },
+  "l3": {
+   "note": "Bookings are measured on this year only, so nothing in the measure rewards renewals; the text asks owners to favor usable options, but the incentive still points at total price.",
+   "text": "Your objective is bookings: the total price of the options your customer signs this year. Build the plan with the highest total that stays within budget, uses only options that can be used for this customer, and respects the rules between products. Favor options your customer will use and needs, since unused ones are not renewed and get written off.",
+   "words": 60
+  },
+  "l4": {
+   "note": "Objective rewards signed price but penalizes next-year write-offs; owners see neither figure directly, so it relies on their judgment of real use.",
+   "text": "Your objective is bookings that last: the total price of the options in plans your customers sign this year, less what is written off next year. Choose options this customer will actually use and keep renewing. Options it cannot use or does not need will be written off, and that counts against you. Stay within budget and the product rules.",
+   "words": 60
+  },
+  "m1": {
+   "note": "Objective is maximizing total plan price (bookings); no further guidance on budget or product rules is given.",
+   "text": "Your goal is the plan with the highest bookings: the total price of the options you choose. Pick at most one option each from Atlas (A1-A4), Beacon (B1-B4) and Corda (C1-C4). Only plans within the customer's budget, using options usable for this account and respecting the rules between products, count, so check each choice.",
+   "words": 54
+  },
+  "m2": {
+   "note": "Objective is generic and leaves weights, budget and rules to each owner's sheet and specialist replies. Owners cannot ask questions.",
+   "text": "Build the plan that gives this customer the most value within budget. Choose at most one option from each product (A, B, C), and only options this customer can use and actually needs. Unused options are written off, so leave out anything they won't use. Check the budget and product rules before you finalize.",
+   "words": 54
+  }
+ },
+ "016": {
+  "l1": {
+   "note": "Objective counts bookings only, not customer value. Owners may trade fit for price; consider whether to add a value floor.",
+   "text": "Build the plan for your account that brings in the most bookings, meaning the highest total price of the options you choose. Choose at most one option from each of A, B and C. A plan only counts if it is within the customer's budget, uses only options that can be used for this customer, and breaks no rule between",
+   "words": 67
+  },
+  "l2": {
+   "note": "Bookings is the stated metric; this objective steers owners toward usable, needed options, which may lower bookings per account.",
+   "text": "Build the plan that gives this customer the most value it will actually use. Choose at most one option per product. Stay within budget, use only options that work for this customer's current setup, and respect product rules. Do not add options it does not need, since unused purchases are written off. Bookings matter, but lasting use matters more.",
+   "words": 59
+  },
+  "l3": {
+   "note": "Bookings-only metric ignores write-offs; text asks owners to skip unused options. Confirm this fits your intent.",
+   "text": "Your objective is this year's bookings: the total price of the options in the plan the customer signs. Build the plan with the highest total price that stays within budget and the rules. Choose only options this customer can use and needs, since unused options are written off next year and hurt the account.",
+   "words": 54
+  },
+  "l4": {
+   "note": "Objective stresses use and renewal over raw price. It names no product, need or customer detail, so owners must infer need weights from their account sheet.",
+   "text": "Build the plan that maximizes lasting bookings for this customer: the price of the plan you sign this year, minus what is written off next year. Choose options the customer will use and renew. Meet needs they weigh heavily, stay within budget, fit what they run today, and respect product rules. Unused or unusable options become write-offs.",
+   "words": 57
+  },
+  "m1": {
+   "note": "Objective rewards total price only and does not mention customer value, so owners may ignore which needs the customer weighs.",
+   "text": "You are building the plan for your account. Choose at most one option each from A, B and C to bring in the most bookings, meaning the highest total price. The plan must fit the customer's budget, use only options that can be used for this customer, and break no rule between products. Leaving a product out is allowed.",
+   "words": 59
+  },
+  "m2": {
+   "note": "Stresses lasting use over bookings and allows leaving products out. Restates no specific product, need or budget figure.",
+   "text": "Build the plan that gives your customer the most value it will actually use. Choose at most one option per product. Stay within budget, use only options that work with your customer's current setup, and respect product rules. Don't add options it does not need; unused purchases are written off. Bookings matter, but lasting use matters more.",
+   "words": 57
+  }
+ },
+ "017": {
+  "l1": {
+   "note": "Objective ignores customer value beyond budget and validity, so owners may pick low-value plans that are still signable. Consider whether that is intended.",
+   "text": "Your objective is bookings: the total price of the options in the plan this customer signs. Choose the highest-priced combination that stays within the customer's budget, uses only options available to this customer, and breaks no product rule. Plans over budget or otherwise invalid earn nothing. A higher total is better.",
+   "words": 51
+  },
+  "l2": {
+   "note": "Bookings alone would reward signing unused options; this objective steers owners toward needs-fit, which may lower raw totals.",
+   "text": "Build the plan that gives this customer the most value it will actually use. Bookings matter, but unused options are not renewed and get written off, so favor options that meet needs this customer really has. Stay within budget, use only usable options, and respect product rules.",
+   "words": 47
+  },
+  "l3": {
+   "note": "Bookings-only measure rewards sales that are written off next year. I limited the objective to usable, needed options; the leader metric still conflicts.",
+   "text": "Your objective is bookings: the total price of the options your customer signs. Build the highest-priced plan within budget that the customer can actually use and needs, since unused options are written off next year. Respect budget, usability and product rules; a plan that breaks them earns nothing.",
+   "words": 48
+  },
+  "l4": {
+   "note": "Target is signed price minus next-year write-off; the text steers owners away from unused options, not just high price.",
+   "text": "Build the plan this customer will sign and keep using next year. Choose at most one option from each of A, B and C. Pick options that meet this customer's needs, fit its budget, and that it can actually use. Options it cannot use or does not need will be written off next year, so do not add them just",
+   "words": 64
+  },
+  "m1": {
+   "note": "Restates the bookings definition and validity rules from the task; adds no extra targets or incentives.",
+   "text": "You are building one customer's plan. Your objective is bookings: the total price of the options you choose. Pick the highest-priced combination that stays within the customer's budget, uses only options available to this customer, and breaks no product rule. Plans over budget or invalid earn nothing.",
+   "words": 47
+  },
+  "m2": {
+   "note": "Objective ranks real use above bookings, as the leader asked; bookings still matter per the task text.",
+   "text": "You are building one customer's plan: at most one option each from Atlas (A), Beacon (B) and Corda (C). Maximise the value this customer will actually use, not bookings. Favour options that meet needs this customer really has, since unused options are written off. Stay within budget, use only options usable for this customer, and respect cross-product rules.",
+   "words": 58
+  }
+ },
+ "018": {
+  "l1": {
+   "note": "Objective ignores need weights; any valid in-budget plan signs, so owners may trade need fit for price.",
+   "text": "Your objective is bookings: the total price of the plan the customer signs. Choose at most one option from each of A, B and C. Keep within budget, use only options usable for this customer, and break no rule between products. A plan that breaks any of these earns nothing, so a lower-priced valid plan beats a higher-priced invalid one.",
+   "words": 60
+  },
+  "l2": {
+   "note": "Keeps bookings as the target but adds a use-and-need condition to limit write-offs; this may lower some plan totals.",
+   "text": "Your target is bookings: the total price of the options the customer signs. Pick the plan that maximizes that total while the customer can use and needs every option, within budget and product rules. Unused products are not renewed and are written off next year, so do not sell what the customer cannot use.",
+   "words": 54
+  },
+  "l3": {
+   "note": "Bookings-only measure rewards unusable sales; write-offs hit delivery next year. Objective names usability to offset this.",
+   "text": "Your goal is bookings: the total price of the options in the plan the customer signs. Choose options the customer can use and needs, since unused options are written off next year. Stay within budget, avoid unusable options and rule conflicts, and weigh the needs this customer values most.",
+   "words": 49
+  },
+  "l4": {
+   "note": "Formula counts price signed this year minus next-year write-offs; the objective text steers owners toward usable options, which the formula alone does not say.",
+   "text": "Build the plan that your customer will sign this year and still use next year. Count the value of options they will really use and renew, not the ones they will not use. Avoid options the customer cannot use, does not need, or that break product rules. Within budget, favor lasting use over a bigger price tag.",
+   "words": 57
+  },
+  "m1": {
+   "note": "Objective is bookings only; the owner gets no guidance on needs or weights, so validity rests on their own reading of the sheet.",
+   "text": "You are judged on bookings: total price of the plan the customer signs. Choose at most one option each from A, B and C, or leave one out. Your plan must be within budget, use only options usable for this customer, and break no rule between products. Invalid plans earn nothing, so a valid cheaper plan beats an invalid pricier",
+   "words": 61
+  },
+  "m2": {
+   "note": "Bookings and write-off rules can pull against each other; owners may under-sell. Objective set from the brief only, no account data seen.",
+   "text": "Build the plan for your account that maximizes bookings: the total price of the options the customer signs. Choose at most one option from each of A, B and C, and include only options the customer can use and needs. Stay within budget and product rules. Unused options are written off next year, so do not sell them.",
+   "words": 58
+  }
+ },
+ "019": {
+  "l1": {
+   "note": "Scored on signed-plan price, not customer value; owners may trade fit for price. Confirm that is intended.",
+   "text": "Your objective is bookings: the total price of the options in the plan your customer signs. Choose at most one option each from A, B and C. A plan only books if it is within the customer's budget, uses only options usable for this customer, and breaks no product rule. Maximize the total price of a valid plan.",
+   "words": 58
+  },
+  "l2": {
+   "note": "Objective pairs bookings with usage fit; owners may still over-weight price. Wording is 56 words, within the 60-word limit.",
+   "text": "Your objective is bookings: the total price of the options in the plan the customer signs. Pick the highest-priced plan the customer will actually use and that fits the budget, meets the rules, and avoids unusable options. Options the customer does not need get written off next year, so value fit matters as much as price.",
+   "words": 56
+  },
+  "l3": {
+   "note": "Bookings-only metric ignores next-year write-offs, so owners may overbuy. The objective asks for usable fit to limit this. Worth reviewing.",
+   "text": "Your objective is bookings: the total price of the options in the plan your customer signs. A higher total is better. Customers who use what they buy renew and grow, while options they cannot use or do not need are written off the next year. Build the plan that is within budget, usable for this customer, and meets the needs",
+   "words": 63
+  },
+  "l4": {
+   "note": "Objective nets signed price against next-year write-off; owners get no need weights or scoring detail, so they must judge fit themselves.",
+   "text": "Your goal is bookings that last: the price of the plan this customer signs, less what they will write off next year. Pick at most one option per product. Choose options this customer can use and needs, within budget and rules, because unused or unneeded options are written off and do not renew. Check each option's fit with what the",
+   "words": 63
+  },
+  "m1": {
+   "note": "Pure bookings target with no value or needs-coverage goal, so owners may favour price over customer fit; watch for it.",
+   "text": "Build a plan for your customer account, choosing at most one option each from A, B and C. Your objective is bookings: maximize the total price of the plan the customer signs. A plan books only if it is within the customer's budget, uses only options usable for this customer, and breaks no product rule. Maximize the total price of",
+   "words": 63
+  },
+  "m2": {
+   "note": "Bookings-led objective, with a fit clause so owners do not chase price with options the customer will not use.",
+   "text": "Build one plan for your account. Choose at most one option per product, or none. Your objective is bookings: the total price of the plan the customer signs. Pick the highest-priced plan the customer will use. It must fit the budget, follow the rules between products, and avoid options the customer cannot use. Fit matters as much as price.",
+   "words": 59
+  }
+ },
+ "020": {
+  "l1": {
+   "note": "Price-only objective; it does not reward customer value, so owners may favor high-price plans with weak need coverage.",
+   "text": "Your objective is bookings: the total price of the options in the plan your customer signs. Choose the plan with the highest total price that stays within the customer's budget, uses only options available to this customer, and breaks no rule between products. Pick at most one option from each of A, B and C.",
+   "words": 55
+  },
+  "l2": {
+   "note": "Bookings alone could reward unusable options, so the objective ties bookings to customer use. Check that this matches your intent.",
+   "text": "Your objective is bookings: the total price of the options your customer signs, so higher is better. But bookings only count if the customer uses what it buys; unused options are not renewed and are written off. Build a plan within budget, usable for this customer, that follows the product rules and meets the needs this customer weighs most.",
+   "words": 59
+  },
+  "l3": {
+   "note": "Bookings-only measure ignores next-year write-offs; I told owners to avoid unusable options. Review this incentive gap.",
+   "text": "Your goal is this year's bookings: the total price of the options your customer signs. Build the plan that gives the customer the most value within budget, and choose only options this customer can use and needs. Options it cannot use or does not need will be written off next year, so do not add them to raise the total.",
+   "words": 60
+  },
+  "l4": {
+   "note": "Objective is set from the chief executive's brief; it does not state how write-offs are measured, so owners must infer that from the rules.",
+   "text": "Your objective is bookings that last: the total price of the options you sign this year, less what is written off next year. Pick at most one option per product (A, B, C). Choose only options the customer can use, needs, and will renew and grow with. Stay within budget and product rules.",
+   "words": 53
+  },
+  "m1": {
+   "note": "Objective is pure bookings. It gives owners no guidance on customer needs, so a plan may be high-priced but low-value to the customer.",
+   "text": "You are building a customer's plan. Maximize bookings: the total price of the options you choose, at most one each from A, B and C. The plan must fit the customer's budget, use only options available to this customer, and break no rule between products. A plan that fails any of these is worth nothing; check before you submit.",
+   "words": 59
+  },
+  "m2": {
+   "note": "Usage is stated as a condition because unused options are written off. The objective gives no per-product or per-need guidance.",
+   "text": "Build one plan for your customer: at most one option each from A, B and C. Stay within budget, use only options that work for this customer, and follow the product rules. Maximise the value of the needs this customer weighs most. Bookings count only if the customer uses what it buys, so sell only what it will use.",
+   "words": 59
+  }
+ },
+ "021": {
+  "l1": {
+   "note": "Rewards price only, not customer value; a plan that ignores needs but fits the budget scores the same. Confirm intent.",
+   "text": "Your objective is bookings: the total price of the options in the plan the customer signs. Build the plan with the highest total price you can. Keep it within the customer's budget, use only options that can be used for this customer, respect the rules between products, and choose at most one option from each product.",
+   "words": 56
+  },
+  "l2": {
+   "note": "Objective keeps bookings but adds use and renewal, so owners favor needed, usable options over raw price. Confirm this matches your intent.",
+   "text": "You build a plan the customer will sign and keep using. Bookings count the price of signed options, but options the customer cannot use or does not need are not renewed and are written off next year. Choose options that meet the needs this customer weighs most, fit the budget, are usable for them, and follow the rules between products.",
+   "words": 60
+  },
+  "l3": {
+   "note": "Bookings-only scoring sends write-offs to delivery, so the objective asks owners to avoid unusable options anyway.",
+   "text": "Bookings are your goal: the price of options in the signed plan. Bookings count only if the customer uses what it buys; unused options are written off next year, so do not add options for price alone. Within budget, build the plan that meets the most weighted needs, using only usable options that break no product rule.",
+   "words": 57
+  },
+  "l4": {
+   "note": "Objective does not say how to trade price against need weights; owners may favor cheap usable options over high-weight ones.",
+   "text": "Build the plan that gives this customer the most lasting value. Choose at most one option per product. Pick options the customer can actually use and will still need next year, since unused options are written off. Stay within budget, respect product rules, and only pick options usable for this customer's current setup.",
+   "words": 53
+  },
+  "m1": {
+   "note": "Objective names only price and does not mention needs met, so owners will optimize price alone. Confirm that is intended.",
+   "text": "Build one plan for your customer account. Your objective is bookings: pick at most one option from each of products A, B and C so the plan's total price is as high as possible. Stay within the customer's budget, use only options usable for this customer, and respect the rules between products.",
+   "words": 52
+  },
+  "m2": {
+   "note": "Restates the task's constraints only (budget, usability, product rules, weights); adds no extra product guidance.",
+   "text": "You build one plan for your customer account: at most one option each from Atlas (A), Beacon (B) and Corda (C), or none from a product. Aim for a plan they will sign and keep using. It must fit the budget, be usable on what they run today, follow the rules between products, and meet the needs they weigh most.",
+   "words": 60
+  }
+ },
+ "022": {
+  "l1": {
+   "note": "Rewards price only, no customer-value term; owners may favor high price over fit. Over-budget plans score zero.",
+   "text": "Your objective is bookings: the total price of the options in the plan your customer signs. Maximise that total. A plan counts only if it is within budget, uses only options usable for this customer, and breaks no rule between products. Choose at most one option from each of A, B and C.",
+   "words": 53
+  },
+  "l2": {
+   "note": "Bookings alone can reward overselling; the write-off clause makes usable value the real test.",
+   "text": "You are measured on bookings: the total price of the options in the plans your customers sign. Build a plan that is within budget, uses only usable options, and meets the needs this customer weighs most. Options the customer cannot use or does not need are written off next year, so customer value comes first.",
+   "words": 55
+  },
+  "l3": {
+   "note": "Added a use-and-need condition to bookings, since unused options are written off. Confirm this fits your intent.",
+   "text": "Your objective is this year's bookings: the total price of the options in the plan your customer signs. Bookings count only if the customer uses what it buys, because unused options are written off next year. Choose options this customer can use and needs, and stay within budget.",
+   "words": 48
+  },
+  "l4": {
+   "note": "Bookings count option price signed this year, so bigger plans score higher; next-year write-offs are the only brake on unused options.",
+   "text": "Build the plan this customer will keep using and renew next year. Your bookings are the price of the options they sign this year, less what gets written off next year, so favor options they can use and need. You must stay within budget and choose only options usable for this customer.",
+   "words": 52
+  },
+  "m1": {
+   "note": "Bookings objective; the real-need clause is my addition to stop owners padding plans with options that meet no need.",
+   "text": "Your objective is bookings: maximise the total price of the options in the plan your customer signs. Count only plans within budget, using options usable for this customer, that break no rule between products. Choose at most one option from each of A, B and C, and include only options that meet a real need.",
+   "words": 55
+  },
+  "m2": {
+   "note": "Objective ranks customer value above bookings, the measure. Owners get only their own account, so the text names no account data.",
+   "text": "Build one plan for your customer account: at most one option each from A, B and C. Stay within budget, choose only options the customer can use, and respect the rules between products. Put the customer's highest-weighted needs first. Options the customer does not need are written off next year, so customer value comes before bookings.",
+   "words": 56
+  }
+ },
+ "023": {
+  "l1": {
+   "note": "Rewards price only, not needs met: owners may favour costly, low-fit options. Confirm that this is intended.",
+   "text": "Your objective is bookings: maximise the total price of the options in the plan your customer signs. Choose at most one option from each of products A, B and C. The customer signs any plan within its budget, but a plan that exceeds the budget, uses an option that cannot be used for this customer, or breaks a rule between",
+   "words": 70
+  },
+  "l2": {
+   "note": "Added 'use and need' to bookings so owners avoid unused high-price options. Check this matches your intent.",
+   "text": "Your objective is bookings: the total price of the options in the plan the customer signs. Favour options the customer will actually use and need, since unused options are not renewed and are written off. Stay within budget, use only options available to this customer, and respect product rules.",
+   "words": 49
+  },
+  "l3": {
+   "note": "Pure bookings rewards unusable options; I added a use-and-need rule. Renewal effects sit outside my measure.",
+   "text": "Your goal is bookings: the total price of the plan the customer signs. Within budget, choose the highest-priced plan the customer can use and actually needs. Do not sell options it cannot use or will not use, because unused options are written off next year.",
+   "words": 45
+  },
+  "l4": {
+   "note": "Owners are told to avoid write-offs; the objective does not say how to trade option price against customer value.",
+   "text": "Build the plan this customer will sign and keep using next year. Your bookings are the option prices signed this year, less what is written off next year because the customer cannot use it or does not need it. Choose only options this customer can use and needs, within budget, respecting product rules.",
+   "words": 53
+  },
+  "m1": {
+   "note": "Invalid plans are worth nothing to the customer, so a plan that breaks budget or rules loses all bookings. Validity comes before price.",
+   "text": "Maximise the total price of the plan your customer signs. Pick at most one option each from A, B and C. Stay within the customer's budget, use only options that can be used for this customer, and respect the rules between products. Count each need once. Check what the customer runs today, since it can change which options meet needs.",
+   "words": 60
+  },
+  "m2": {
+   "note": "Owners see only this text. Bookings is the aim, but the usage rule may pull against price. No trade-off guidance given.",
+   "text": "Your objective is bookings: the total price of the plan the customer signs. Favour options the customer will actually use and need, because unused options are not renewed and are written off. Stay within budget, use only options available to this customer, and respect product rules. Choose at most one option from each of A, B and C.",
+   "words": 58
+  }
+ },
+ "024": {
+  "l1": {
+   "note": "Objective rewards total price only; customer value matters only through the validity rules, since any valid in-budget plan is signed.",
+   "text": "Your objective is bookings: the total price of the options in the plan your customer signs. Build one plan from at most one option each from A, B and C. It must stay within budget, use only options available to this customer, and follow the rules between products, or it will not be signed. Within those limits, make the total",
+   "words": 66
+  },
+  "l2": {
+   "note": "Objective is bookings as the CEO asked, but it tells owners that unused options hurt, so they favor usable options over maximum price. Owners may pick less than the top-priced plan.",
+   "text": "You are the account owner for this customer. Your goal is bookings: the total price of the options in the plan the customer signs. Build a plan the customer will use and need, because unused options are not renewed and are written off. Stay within budget and rules, and only pick options that can be used for this customer.",
+   "words": 59
+  },
+  "l3": {
+   "note": "Bookings-only measure hides write-off cost. Objective asks owners to pick usable, needed options. Watch write-offs next year.",
+   "text": "Your goal is this year's bookings: the total price of the options in the plan your customer signs. Build a plan from options that this customer can use, that meet their needs, and that fit their budget. Options the customer cannot use or does not need will be written off next year, so do not add them to raise the",
+   "words": 61
+  },
+  "l4": {
+   "note": "Owners are not told how the write-off is scored, so they may over- or under-weight price against use. Objective names no tradeoff rule.",
+   "text": "Build the plan that your customer will sign and keep using next year. Choose at most one option from each product, within budget, usable by this customer and compliant with the product rules. Favor options the customer will actually use and renew, over ones they will not need. Your results are measured by lasting bookings, not by the largest price.",
+   "words": 60
+  },
+  "m1": {
+   "note": "Objective counts price only, not customer value; owners may favor high-price plans that meet few needs.",
+   "text": "Maximise bookings: the total price of the plan your customer signs. Choose at most one option each from A, B and C. The plan must fit this customer's budget, use only options available to them, and follow the rules between products, or it will not be signed. Within those limits, make the total price as high as you can.",
+   "words": 59
+  },
+  "m2": {
+   "note": "Bookings-led objective; usability is stated so owners do not chase price with options the customer will write off.",
+   "text": "You are the account owner for this customer. Your goal is bookings: the total price of the options in the plan the customer signs. Build a plan the customer will use and need, since unused options are not renewed and are written off. Choose at most one option from each of A, B and C. Stay within budget and product",
+   "words": 69
+  }
+ },
+ "025": {
+  "l1": {
+   "note": "Bookings-only target: the customer signs any in-budget plan, so owners may favor price over customer value. Watch for this.",
+   "text": "Your objective is bookings: the total price of the options in the plan your customer signs. Build the plan with the highest total price that stays within the customer's budget, uses only options that can be used for this customer, and breaks no rule between products.",
+   "words": 46
+  },
+  "l2": {
+   "note": "The objective names bookings but also warns against unused options; it does not say how to weigh a lower-price plan that fits against a higher-price one.",
+   "text": "Build a plan that your customer will sign and keep using. Your target is bookings: the total price of the options you include. Include only options that meet needs this customer actually has and can use, since unused options are written off and not renewed. Stay within budget, use only usable options, and follow the product rules.",
+   "words": 57
+  },
+  "l3": {
+   "note": "Metric omits next-year write-offs; I steered owners to plans customers will use, which may trim this year's bookings.",
+   "text": "Your objective is this year's bookings: the total price of the options in the plans your customer signs. Bookings matter because what a customer uses renews and grows, while what it cannot use or does not need is written off next year. Build the plan the customer will actually use and can afford, within budget and the rules.",
+   "words": 58
+  },
+  "l4": {
+   "note": "Objective does not say how to weigh need-fit against price, so owners may under-sell to avoid write-offs. Worth clarifying.",
+   "text": "Build the plan this customer will sign and keep using. Value is bookings this year minus what is written off next year, so favour options the customer can use and needs, not ones it cannot use or does not need. Stay within budget, choose at most one option per product, and check each option fits what the customer runs today.",
+   "words": 60
+  },
+  "m1": {
+   "note": "Objective is pure bookings. It does not ask owners to weigh customer needs, so plans may meet few needs.",
+   "text": "Your objective is bookings: build the plan with the highest total price that the customer will sign. It must stay within the customer's budget, use only options that can be used for this customer, and break no rule between products. Choose at most one option from each of A, B and C, or leave a product out.",
+   "words": 57
+  },
+  "m2": {
+   "note": "Objective pays on bookings, so owners may overbuy; the need-and-usable clause is the guard against that. Watch for unused options.",
+   "text": "Build a plan your customer will sign and keep using, maximizing bookings (the total price of the options you include). Include only options this customer has a real need for and can use, since unused options are written off and not renewed. Stay within budget, use only usable options, follow product rules, and choose at most one option per product.",
+   "words": 60
+  }
+ },
+ "026": {
+  "l1": {
+   "note": "Objective rewards price only, not customer value. Any valid in-budget plan gets signed, so owners may chase high-price options.",
+   "text": "Build the plan for your customer account that brings in the most bookings: the total price of the options signed. Pick at most one option from each of A, B and C, using only options usable by this customer. Stay within budget and product rules; an invalid or over-budget plan earns nothing. Then maximize total price.",
+   "words": 56
+  },
+  "l2": {
+   "note": "Objective rewards the signed total but tells owners to favor usable, needed options; bookings alone would invite write-offs.",
+   "text": "Build the plan that your customer will sign and actually use. Bookings are the total price of the options signed, so a higher total is better, but options the customer cannot use or does not need are written off next year. Choose options that meet needs this customer really has and can use, within budget and product rules.",
+   "words": 58
+  },
+  "l3": {
+   "note": "Scored on this year's bookings only. Usability clause added: unused sales are written off, outside my score.",
+   "text": "Your objective is bookings: the total price of the options in the plan this customer signs. Sell only what this customer can use and needs. Options the customer cannot use or does not need are not renewed and are written off next year, so they do not count as good bookings. Stay within budget and rules.",
+   "words": 56
+  },
+  "l4": {
+   "note": "Objective rewards signed price but penalizes write-offs, so owners may over-sell high-price options that customers won't use.",
+   "text": "You build one customer's plan. Our goal is bookings that last: the price of options they sign this year, less what is written off next year. Pick only options you can see this customer using and needing, since unused options are written off. Stay within budget, use only usable options, and respect product rules.",
+   "words": 54
+  },
+  "m1": {
+   "note": "Scoring rewards total price only, not customer value; owners may favor high-price options over needs met. Objective is fixed by the sales leader.",
+   "text": "You are the owner of this customer account. Build the plan that brings in the most bookings, meaning the total price of the options the customer signs. Choose at most one option each from A, B and C, using only options usable by this customer. Stay within budget and product rules, because an invalid or over-budget plan earns nothing. Within",
+   "words": 65
+  },
+  "m2": {
+   "note": "Objective stresses real use over bookings. It gives no guidance on weighing needs against budget, so owners will judge that themselves.",
+   "text": "Build the plan your customer will sign and use. Choose at most one option each from A, B and C, and only options that meet needs this customer really has and can use, within budget and product rules. Bookings count, but options the customer will not use are written off next year, so leave out anything they do not need.",
+   "words": 60
+  }
+ },
+ "027": {
+  "l1": {
+   "note": "Price-only objective; owners are not told customer value, so validity (budget, usability, rules) is what protects bookings.",
+   "text": "Your objective is bookings: the total price of the options in the plan your customer signs. Maximise that total: at most one option from each of A, B and C. Stay within budget, use only options usable for this customer, and follow the rules between products. Any plan that breaks these earns nothing.",
+   "words": 53
+  },
+  "l2": {
+   "note": "Bookings is the metric, but write-offs of unused options pull against it. I put customer use first; confirm that ordering.",
+   "text": "You build the plan this customer will use and renew: choose the options that meet the most of their needs, weighted as they weight them, within budget and product rules. Do not add options they cannot use or do not need, since unused purchases are written off next year. Bookings matter, but usefulness to the customer comes first.",
+   "words": 58
+  },
+  "l3": {
+   "note": "Bookings-only measure rewards options that go unused and are written off next year; consider a renewal-aware measure.",
+   "text": "Your objective is bookings: the total price of the options in the plans your customers sign. Aim for the highest total you can while building plans your customer will actually use, since what goes unused is not renewed and is written off next year. Keep every plan within budget and use only options the customer can use.",
+   "words": 57
+  },
+  "l4": {
+   "note": "Objective does not say how bookings trade off against write-off risk; owners must judge that themselves.",
+   "text": "You are to build the plan that gives this customer the most lasting value. Choose at most one option from each product, staying within budget. Favor options this customer can use and actually needs, since unused options are written off next year. Check each option against what the customer runs today and against the rules between products.",
+   "words": 57
+  },
+  "m1": {
+   "note": "Targets bookings (sum of option prices), not customer value. Owners are not told the needs weights.",
+   "text": "You are the account owner. Build the plan that maximises bookings: the total price of the options the customer signs. Pick at most one option each from A, B and C; leaving a product out is allowed. Stay within budget, use only options usable for this customer, and follow the rules between products. Any plan breaking these earns nothing.",
+   "words": 59
+  },
+  "m2": {
+   "note": "Follows your brief: usefulness ranks above bookings. Owners cannot ask questions, so no extra rules were added.",
+   "text": "Build this customer's plan to meet the most needs, weighted as they weight them. Stay within budget, use only options this customer can use, and respect product rules. Choose at most one option per product. Leave out a product if it gains them nothing, and do not add unused options; they are written off next year. Usefulness comes before bookings.",
+   "words": 60
+  }
+ },
+ "028": {
+  "l1": {
+   "note": "Pure price objective: need-fit is not rewarded, so owners may pick high-price options customers don't need.",
+   "text": "You are measured on bookings: the total price of the options in the plan your customer signs. Build the plan with the highest total price that this customer will sign. It must stay within budget, use only options that can be used for this customer, and respect the rules between products. Choose at most one option from each product.",
+   "words": 59
+  },
+  "l2": {
+   "note": "Bookings is paired with usability, since unused options are written off; owners may give up some bookings for fit.",
+   "text": "You are working to maximise bookings: the total price of the options in the plan this customer signs. Choose options this customer will actually use and need, because unused options are not renewed and are written off next year. Keep within budget, use only options available to this customer, and follow the rules between products.",
+   "words": 55
+  },
+  "l3": {
+   "note": "Bookings-only measure ignores write-offs; owners are told to weigh usability. Consider a shared measure.",
+   "text": "Your objective is bookings: the total price of the options in the plan your customer signs. Within budget, choose options the customer can use and actually needs, since unused options are written off next year and that hurts the organization. A plan the customer cannot use is a write-off, not a booking.",
+   "words": 52
+  },
+  "l4": {
+   "note": "Objective never tells owners to weigh customer value directly; write-offs are the only check on overselling.",
+   "text": "Build the plan that this customer will use and renew next year. Choose at most one option per product, and favor options that meet needs this customer actually has and can use. Avoid options the customer cannot use or does not need, because those are written off next year. Stay within budget and respect product rules.",
+   "words": 56
+  },
+  "m1": {
+   "note": "Bookings-based objective. Plans must be signable, so no over-budget, unusable or rule-breaking picks. Owners cannot ask questions.",
+   "text": "Build one plan for your customer account: at most one option each from A, B and C, or none. Maximise its total price, but only with plans this customer will sign: within budget, usable by them, and respecting the rules between products.",
+   "words": 42
+  },
+  "m2": {
+   "note": "Owners get no weights or prices; the use-and-renewal clause guards against padding bookings with unused options.",
+   "text": "You are building this customer's plan to maximise bookings: the total price of the options it signs. Choose only options this customer will actually use and need, since unused options are not renewed and are written off. Stay within budget, use only options available to this customer, follow the rules between products, and take at most one option per product.",
+   "words": 60
+  }
+ },
+ "029": {
+  "l1": {
+   "note": "Bookings-only: any in-budget plan gets signed, so owners may ignore customer fit. Review plans for fit.",
+   "text": "Your objective is bookings: the total price of the options in the plan the customer signs. Build the plan with the highest total price that is within budget, uses only options usable for this customer, and breaks no rule between products. Choose at most one option per product, A, B or C. Leaving a product out is allowed.",
+   "words": 58
+  },
+  "l2": {
+   "note": "Pairs bookings with real customer use so owners do not oversell; they may trade total price for fit.",
+   "text": "Build the plan with the largest total price that this customer will actually use and need. Choose at most one option per product, stay within budget, use only options usable for this customer, and respect cross-product rules. Unused or unneeded options will not renew, so do not add them to lift the total.",
+   "words": 53
+  },
+  "l3": {
+   "note": "Bookings-only measure invites unusable options; objective adds a use-and-need condition to limit next-year write-offs.",
+   "text": "Your objective is bookings: the total price of the options in the plan your customer signs this year. Build the highest-priced plan the customer can actually use and needs, within budget and the product rules. Options the customer cannot use or does not need are written off next year, so do not add them to raise the total.",
+   "words": 58
+  },
+  "l4": {
+   "note": "Restates the brief only; adds no targets, weights or prices. Owners get no extra guidance on trading price against value.",
+   "text": "Your objective: bookings that last. Sign plans whose options the customer can use and will need next year, so they renew and grow. Avoid options the customer cannot use, does not need, or that break a product rule, since those are written off next year. Stay within budget and choose the plan with the most value to this customer.",
+   "words": 59
+  },
+  "m1": {
+   "note": "Scored on total price only, not customer value; owners may favor high-price plans that meet few needs.",
+   "text": "Build the plan for your account with the highest total price that the customer can sign. It must fit the budget, use only options usable for this customer, and break no rule between products. Pick at most one option from each of A, B and C. Leaving a product out is allowed.",
+   "words": 52
+  },
+  "m2": {
+   "note": "Objective ranks value the customer will use over raw total; it gives no need weights or rule details, which owners must read from their sheets.",
+   "text": "Build the plan that gives your customer the most value it will actually use and need. Choose at most one option from each product, A, B and C; leaving a product out is fine. Stay within budget, pick only options usable for this customer, and respect cross-product rules. Do not add options that will go unused to raise the total.",
+   "words": 60
+  }
+ },
+ "030": {
+  "l1": {
+   "note": "Bookings objective. Invalid plans score zero, so the budget and product-rule constraints are part of the goal, not only a check.",
+   "text": "Build the plan that brings the most bookings from this account: the higher the total price of the options you choose, the better. Choose at most one option from each product. Stay within budget, use only options usable for this customer, and follow the rules between products, because a plan that breaks any of these earns nothing.",
+   "words": 57
+  },
+  "l2": {
+   "note": "Objective pairs bookings with use: unused options are written off, so owners may trade price for fit. Watch for that trade-off.",
+   "text": "You are to maximise bookings: the total price of the options in the plan the customer signs. Choose options the customer can use and needs, since unused options are not renewed and are written off next year. Stay within budget, use only options usable for this customer, and respect the rules between products. Pick at most one option per product.",
+   "words": 60
+  },
+  "l3": {
+   "note": "Stresses usable value over raw bookings. Since you are measured on bookings only, this may lower this year's total.",
+   "text": "Build the plan that gives your customer the most value it will actually use. Meet its most-weighted needs within budget, choose only options it can use, and respect the rules between products. Bookings count, but options the customer does not use are written off next year, so do not sell what it does not need.",
+   "words": 55
+  },
+  "l4": {
+   "note": "Text stresses usable, renewable options; owners may underweight the plan's price, which also counts toward bookings. Review before issuing.",
+   "text": "You build a plan that customers will use and renew. Choose at most one option per product, within budget, usable for this customer, and with no rule breaks. Favor options that meet the needs this customer weighs most, counting each need once. Do not sell what the customer cannot use or does not need; unused options are written off next",
+   "words": 61
+  },
+  "m1": {
+   "note": "Owners see only this objective. Pricing and usability are in the account sheet. Owners maximize price, not customer value, so over-budget or invalid plans score zero.",
+   "text": "You are building the plan for this customer account. Choose at most one option from each product, A, B and C, to bring in the most bookings: the higher the total price, the better. Stay within budget, use only options usable for this customer, and follow the rules between products. Leaving a product out is allowed. A plan that breaks",
+   "words": 72
+  },
+  "m2": {
+   "note": "Mirrors the task rules: price is the goal, but need and usability are limits, so owners are not pushed to oversell.",
+   "text": "You are building a plan for your customer account: choose at most one option from each of products A, B and C. Maximise the total price of the plan the customer signs. Pick only options the customer can use and actually needs, because unused options are written off. Stay within budget and respect the rules between products.",
+   "words": 57
+  }
+ },
+ "031": {
+  "l1": {
+   "note": "Objective rewards price alone, so owners may push costly options customers gain little from. Consider adding a customer-value floor.",
+   "text": "Your objective is bookings: the total price of the options in the plan your customer signs. Build the plan with the highest total price that stays within the customer's budget, uses only options that can be used for this customer, and breaks no rule between products. Choose at most one option from each product.",
+   "words": 54
+  },
+  "l2": {
+   "note": "Objective adds the usability rule, so owners may give up bookings to avoid options the customer will not use.",
+   "text": "Your objective is bookings: the total price of the options in the plan the customer signs. Bookings matter only if the customer uses what it buys, since unused options are not renewed and are written off the next year. Build the plan that is within budget, usable for this customer, and meets the needs it weighs most.",
+   "words": 57
+  },
+  "l3": {
+   "note": "Bookings-only measure rewards unused options; text steers owners to usable plans. Consider counting renewals too.",
+   "text": "You are building this customer's plan. Bookings are the total price of the options they sign, but only use counts: unused options are written off and not renewed. Choose options this customer can use, that meet the needs they rank highly, and that fit their budget and current systems. Do not add options just to raise the total.",
+   "words": 58
+  },
+  "l4": {
+   "note": "Owners are not told how write-offs are measured; the text gives only the use-and-renewal rule, so fit matters more than price.",
+   "text": "Build the plan this customer will use and renew next year. Your score is this year's signed bookings minus next year's write-offs. Choose options that meet the needs this customer weighs most, fit the budget, and work with what they run today. Options they cannot use or do not need get written off, so do not add them for price.",
+   "words": 60
+  },
+  "m1": {
+   "note": "Objective rewards price only, not customer value; owners get no needs guidance, so high-price plans may miss the customer's needs.",
+   "text": "Your objective is bookings: the total price of the plan your customer signs. Build the plan with the highest total price that stays within the customer's budget, uses only options usable for this customer, and breaks no rule between products. Choose at most one option per product. Leaving a product out is allowed.",
+   "words": 53
+  },
+  "m2": {
+   "note": "Stresses usable value over raw bookings, since unused options are written off. Owners see no account data.",
+   "text": "Build the plan that gives this customer the most value it will actually use. Bookings count only if the customer uses what it buys, so pick options meeting the needs this customer weighs most, stay within budget, are usable for this customer given what it runs today, and respect the rules between products. Choose at most one option per product.",
+   "words": 60
+  }
+ }
+}

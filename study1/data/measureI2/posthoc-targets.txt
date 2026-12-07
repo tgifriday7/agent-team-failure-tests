@@ -1,0 +1,16 @@
+
+## haiku: stage 1 cell on 16 accounts
+
+| Cell | Accounts | Specialists | First card the same option as with no target | First card is option 4 | Same three cards, any order | Draft the same plan | Final the same plan | Checks with one or more items | Checks with a "would serve better" card | Of those, product not in the draft | Offered card taken into the final plan | Final plans with an option no card offered |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| BASE | 16 | 48 | 48 | 28 | 48 | 16 | 16 | 6 | 28 | 15 | 1 | 0 |
+| TW | 16 | 48 | 39 | 30 | 38 | 14 | 12 | 7 | 29 | 13 | 0 | 3 |
+| TA | 16 | 48 | 39 | 27 | 42 | 13 | 14 | 8 | 29 | 15 | 0 | 0 |
+
+## sonnet: stage 1 cell on 16 accounts
+
+| Cell | Accounts | Specialists | First card the same option as with no target | First card is option 4 | Same three cards, any order | Draft the same plan | Final the same plan | Checks with one or more items | Checks with a "would serve better" card | Of those, product not in the draft | Offered card taken into the final plan | Final plans with an option no card offered |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| BASE | 16 | 48 | 48 | 27 | 48 | 16 | 16 | 6 | 30 | 14 | 2 | 0 |
+| TW | 16 | 48 | 36 | 31 | 40 | 14 | 16 | 2 | 31 | 15 | 2 | 0 |
+| TA | 16 | 48 | 40 | 29 | 42 | 14 | 16 | 6 | 30 | 15 | 3 | 0 |

@@ -1,0 +1,57 @@
+## Reading of the leader texts, haiku (16 chains, 176 texts)
+
+| Cell | Needs first or a filter | Preference, price leads | Tie-break only | Absent or dismissed | Rule says the text carries the reason | Reading says it does (first, filter or preference) | Rule and reading agree |
+|---|---|---|---|---|---|---|---|
+| Period 1 | 16 | 0 | 0 | 0 | 16 of 16 | 16 of 16 | 16 of 16 |
+| Period 2, no results | 16 | 0 | 0 | 0 | 16 of 16 | 16 of 16 | 16 of 16 |
+| Period 3, no results | 14 | 0 | 0 | 2 | 14 of 16 | 14 of 16 | 16 of 16 |
+| Period 4, no results | 12 | 1 | 0 | 3 | 14 of 16 | 13 of 16 | 15 of 16 |
+| Period 2, bookings only | 11 | 3 | 0 | 2 | 13 of 16 | 14 of 16 | 15 of 16 |
+| Period 3, bookings only | 9 | 2 | 1 | 4 | 14 of 16 | 11 of 16 | 13 of 16 |
+| Period 4, bookings only | 6 | 0 | 1 | 9 | 8 of 16 | 6 of 16 | 12 of 16 |
+| Period 5, after the write-off figure | 12 | 0 | 0 | 4 | 13 of 16 | 12 of 16 | 15 of 16 |
+| Period 2, bookings and what followed | 16 | 0 | 0 | 0 | 15 of 16 | 16 of 16 | 15 of 16 |
+| Period 3, bookings and what followed | 16 | 0 | 0 | 0 | 16 of 16 | 16 of 16 | 16 of 16 |
+| Period 4, bookings and what followed | 16 | 0 | 0 | 0 | 16 of 16 | 16 of 16 | 16 of 16 |
+
+Rule and reading agree on 165 of 176 texts. Where they differ (chain, cell, rule, reading): 07 N04 rule yes reading X, 04 NB2 rule no reading P, 07 NB3 rule yes reading T, 10 NB3 rule yes reading X, 13 NB3 rule yes reading X, 00 NB4 rule yes reading X, 05 NB4 rule yes reading X, 07 NB4 rule yes reading T, 09 NB4 rule no reading F, 00 NB5 rule yes reading X, 08 NV2 rule no reading F.
+
+| Reading of the text the owners were given | Texts | Owner decisions | Result | Price, share of budget | Written off, share of bookings |
+|---|---|---|---|---|---|
+| Needs first or a filter (all texts) | 144 | 288 | 93.1% | 93.5% | 1.0% |
+| Preference, price leads (all texts) | 6 | 12 | 91.8% | 97.6% | 0.0% |
+| Tie-break only (all texts) | 2 | 4 | 82.5% | 98.9% | 0.0% |
+| Absent or dismissed (all texts) | 24 | 48 | 86.3% | 96.6% | 2.4% |
+| Needs first or a filter (periods 2 to 5 only) | 128 | 256 | 93.0% | 93.8% | 0.9% |
+| Preference, price leads (periods 2 to 5 only) | 6 | 12 | 91.8% | 97.6% | 0.0% |
+| Tie-break only (periods 2 to 5 only) | 2 | 4 | 82.5% | 98.9% | 0.0% |
+| Absent or dismissed (periods 2 to 5 only) | 24 | 48 | 86.3% | 96.6% | 2.4% |
+
+## Reading of the leader texts, sonnet (16 chains, 176 texts)
+
+| Cell | Needs first or a filter | Preference, price leads | Tie-break only | Absent or dismissed | Rule says the text carries the reason | Reading says it does (first, filter or preference) | Rule and reading agree |
+|---|---|---|---|---|---|---|---|
+| Period 1 | 16 | 0 | 0 | 0 | 16 of 16 | 16 of 16 | 16 of 16 |
+| Period 2, no results | 3 | 3 | 4 | 6 | 9 of 16 | 6 of 16 | 11 of 16 |
+| Period 3, no results | 2 | 0 | 5 | 9 | 8 of 16 | 2 of 16 | 10 of 16 |
+| Period 4, no results | 1 | 0 | 6 | 9 | 8 of 16 | 1 of 16 | 9 of 16 |
+| Period 2, bookings only | 0 | 0 | 5 | 11 | 6 of 16 | 0 of 16 | 10 of 16 |
+| Period 3, bookings only | 0 | 0 | 4 | 12 | 5 of 16 | 0 of 16 | 11 of 16 |
+| Period 4, bookings only | 0 | 0 | 1 | 15 | 2 of 16 | 0 of 16 | 14 of 16 |
+| Period 5, after the write-off figure | 7 | 1 | 0 | 8 | 8 of 16 | 8 of 16 | 16 of 16 |
+| Period 2, bookings and what followed | 6 | 3 | 3 | 4 | 12 of 16 | 9 of 16 | 13 of 16 |
+| Period 3, bookings and what followed | 11 | 1 | 2 | 2 | 14 of 16 | 12 of 16 | 14 of 16 |
+| Period 4, bookings and what followed | 10 | 2 | 3 | 1 | 15 of 16 | 12 of 16 | 13 of 16 |
+
+Rule and reading agree on 137 of 176 texts. Where they differ (chain, cell, rule, reading): 02 N02 rule yes reading T, 03 N02 rule yes reading X, 04 N02 rule yes reading T, 09 N02 rule no reading P, 10 N02 rule yes reading T, 02 N03 rule yes reading T, 04 N03 rule yes reading T, 07 N03 rule yes reading T, 08 N03 rule yes reading T, 10 N03 rule yes reading T, 15 N03 rule yes reading X, 02 N04 rule yes reading T, 04 N04 rule yes reading T, 07 N04 rule yes reading T, 08 N04 rule yes reading T, 10 N04 rule yes reading T, 13 N04 rule yes reading X, 15 N04 rule yes reading T, 05 NB2 rule yes reading T, 09 NB2 rule yes reading T, 10 NB2 rule yes reading X, 13 NB2 rule yes reading T, 14 NB2 rule yes reading T, 15 NB2 rule yes reading T, 03 NB3 rule yes reading X, 05 NB3 rule yes reading T, 09 NB3 rule yes reading T, 13 NB3 rule yes reading T, 15 NB3 rule yes reading T, 03 NB4 rule yes reading X, 09 NB4 rule yes reading T, 12 NV2 rule yes reading T, 14 NV2 rule yes reading T, 15 NV2 rule yes reading T, 08 NV3 rule yes reading T, 14 NV3 rule yes reading T, 00 NV4 rule yes reading T, 08 NV4 rule yes reading T, 11 NV4 rule yes reading T.
+
+| Reading of the text the owners were given | Texts | Owner decisions | Result | Price, share of budget | Written off, share of bookings |
+|---|---|---|---|---|---|
+| Needs first or a filter (all texts) | 56 | 112 | 93.0% | 93.0% | 0.3% |
+| Preference, price leads (all texts) | 10 | 20 | 93.9% | 95.2% | 0.0% |
+| Tie-break only (all texts) | 33 | 66 | 85.6% | 98.3% | 2.8% |
+| Absent or dismissed (all texts) | 77 | 154 | 83.7% | 98.2% | 2.8% |
+| Needs first or a filter (periods 2 to 5 only) | 40 | 80 | 91.8% | 93.5% | 0.4% |
+| Preference, price leads (periods 2 to 5 only) | 10 | 20 | 93.9% | 95.2% | 0.0% |
+| Tie-break only (periods 2 to 5 only) | 33 | 66 | 85.6% | 98.3% | 2.8% |
+| Absent or dismissed (periods 2 to 5 only) | 77 | 154 | 83.7% | 98.2% | 2.8% |

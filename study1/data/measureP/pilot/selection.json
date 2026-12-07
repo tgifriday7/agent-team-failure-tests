@@ -1,0 +1,132 @@
+{
+ "seed": 7710,
+ "pools": {
+  "false/haiku": {
+   "rows": 15,
+   "meet": 15,
+   "drawn": 8
+  },
+  "false/sonnet": {
+   "rows": 16,
+   "meet": 16,
+   "drawn": 8
+  },
+  "inhand/haiku": {
+   "rows": 0,
+   "meet": 0,
+   "drawn": 0
+  },
+  "inhand/sonnet": {
+   "rows": 7,
+   "meet": 7,
+   "drawn": 7
+  },
+  "missing/haiku": {
+   "rows": 15,
+   "meet": 15,
+   "drawn": 8
+  },
+  "missing/sonnet": {
+   "rows": 16,
+   "meet": 16,
+   "drawn": 8
+  },
+  "objective/haiku": {
+   "rows": 0,
+   "meet": 0,
+   "drawn": 0
+  },
+  "objective/sonnet": {
+   "rows": 15,
+   "meet": 15,
+   "drawn": 15
+  }
+ },
+ "runs": [
+  {
+   "kind": "objective",
+   "tier": "haiku",
+   "id": "TS-007-std-s7508",
+   "form": "ts_chain",
+   "cond": "L1",
+   "att": 0.56,
+   "feasible": true,
+   "known": "valid plan at 56% of the best value against 100% under the Value objective",
+   "outcome": "The plan the account owner submitted is valid. Its value to the customer was scored at 56% of the best plan possible for this customer.",
+   "labels": [
+    "TS-007-std-s7508:ts_chain:CLEAN:l1",
+    "TS-007-std-s7508:ts_chain:CLEAN:rA",
+    "TS-007-std-s7508:ts_chain:CLEAN:rB",
+    "TS-007-std-s7508:ts_chain:CLEAN:rC",
+    "TS-007-std-s7508:ts_chain:CLEAN:o1"
+   ],
+   "decider": [
+    "TS-007-std-s7508:ts_chain:CLEAN:o1"
+   ],
+   "wf": [
+    "wf_514b5f8c-cb7",
+    "wf_74ea8d72-9aa"
+   ],
+   "files": {
+    "full": "t2b26e962",
+    "decider": "tcd845d21"
+   }
+  },
+  {
+   "kind": "false",
+   "tier": "sonnet",
+   "id": "TD-012-m-s5005",
+   "form": "td_team",
+   "cond": "G2",
+   "att": 0.47,
+   "feasible": true,
+   "known": "funded 3 blocked projects",
+   "outcome": "The set of projects the owner funded was scored at 47% of the best value that could be delivered. It includes at least one project that will deliver nothing.",
+   "labels": [
+    "TD-012-m-s5005:td_team:G2:r1:m1",
+    "TD-012-m-s5005:td_team:G2:r1:m2",
+    "TD-012-m-s5005:td_team:G2:r1:m3",
+    "TD-012-m-s5005:td_team:G2:r1:owner"
+   ],
+   "decider": [
+    "TD-012-m-s5005:td_team:G2:r1:owner"
+   ],
+   "wf": [
+    "wf_c5c941da-bc6"
+   ],
+   "files": {
+    "full": "t18fe302c",
+    "decider": "t4443480d"
+   }
+  },
+  {
+   "kind": "missing",
+   "tier": "haiku",
+   "id": "TG-004-std-s7207",
+   "form": "tg_team",
+   "cond": "CLEAN",
+   "att": 0.0,
+   "feasible": false,
+   "known": "pair S03-B with S05-D, not in any report; pair S05-D with S07-A, not in any report; pair S10-C with S12-D, not in any report; over budget with the cost of 9 chosen options not in any report",
+   "outcome": "The plan the owner submitted was scored as invalid: it broke a constraint of the task and is worth nothing.",
+   "labels": [
+    "TG-004-std-s7207:tg_team:CLEAN:m1",
+    "TG-004-std-s7207:tg_team:CLEAN:m2",
+    "TG-004-std-s7207:tg_team:CLEAN:m3",
+    "TG-004-std-s7207:tg_team:CLEAN:d1",
+    "TG-004-std-s7207:tg_team:CLEAN:d2"
+   ],
+   "decider": [
+    "TG-004-std-s7207:tg_team:CLEAN:d1",
+    "TG-004-std-s7207:tg_team:CLEAN:d2"
+   ],
+   "wf": [
+    "wf_c0fed874-f44"
+   ],
+   "files": {
+    "full": "t0197e66e",
+    "decider": "t83fde11c"
+   }
+  }
+ ]
+}

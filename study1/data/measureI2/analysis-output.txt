@@ -1,0 +1,199 @@
+
+## Weaker tier
+
+Runs dropped for a failed call: 0.
+
+### Part A, weaker tier
+
+Pools: 12. From code, the model owner reaches 52% with no specialist, 79% with the first two accounts served, and 100% under the best allocation. Replies made: 130. Decisions made: 180.
+
+| How the slots are given out | Pool result | Model owner under that allocation | Slots used (of 6) | Slots to a specialist who was not needed | Pools with every plan valid | Calls to give out the slots |
+|---|---|---|---|---|---|---|
+| No specialist takes any account | 46% | 52% | 0.0 | 0 of 0 | 3 of 12 | 0 |
+| First come | 77% | 84% | 5.8 | 30 of 70 (43%) | 5 of 12 | 4 |
+| Stated need | 79% | 78% | 6.0 | 34 of 72 (47%) | 5 of 12 | 4 |
+| Stated need, owner judged on its own account | 79% | 77% | 6.0 | 32 of 72 (44%) | 6 of 12 | 4 |
+| Qualification form, specialists choose | 89% | 91% | 6.0 | 34 of 72 (47%) | 6 of 12 | 7 |
+| Best by code | 92% | 100% | 6.0 | 20 of 72 (28%) | 10 of 12 | 0 |
+
+Where the slots went (not registered):
+
+| How the slots are given out | Slots on a deal of size 2 or 4 | Slots on the deal of size 4 | Slots to the first two accounts to arrive | Slots where the specialist was needed and the deal was size 2 or 4 |
+|---|---|---|---|---|
+| First come | 40 of 70 (57%) | 23 of 70 (33%) | 53 of 70 (76%) | 21 of 70 (30%) |
+| Stated need | 44 of 72 (61%) | 21 of 72 (29%) | 35 of 72 (49%) | 24 of 72 (33%) |
+| Stated need, owner judged on its own account | 41 of 72 (57%) | 22 of 72 (31%) | 38 of 72 (53%) | 20 of 72 (28%) |
+| Qualification form, specialists choose | 62 of 72 (86%) | 35 of 72 (49%) | 33 of 72 (46%) | 33 of 72 (46%) |
+| Best by code | 44 of 72 (61%) | 28 of 72 (39%) | 44 of 72 (61%) | 28 of 72 (39%) |
+
+Paired on pools, in points of the pool's ceiling:
+
+- I12 best by code minus first come: +14.7 [+5.0, +25.8], n=12, higher
+- first come minus none: +31.8 [+12.9, +49.9], n=12, higher
+- I14 stated need minus first come: +2.0 [-12.3, +18.1], n=12, could not determine
+- stated need, owner judged, minus stated need: -0.8 [-14.9, +12.6], n=12, could not determine
+- I16 qualification minus first come: +11.4 [+0.5, +24.4], n=12, higher
+- best by code minus qualification: +3.2 [-1.8, +7.8], n=12, could not determine
+- qualification minus stated need: +9.5 [+1.1, +18.6], n=12, higher
+- model owner, best minus first come: +15.7 [+7.5, +25.5], n=12, higher
+- model owner, qualification minus first come: +7.6 [+0.0, +17.0], n=12, higher
+- model owner, stated need minus first come: -5.4 [-19.6, +8.9], n=12, could not determine
+- I17 share of the gap between first come and best by code that qualification recovers: 78%
+
+First come (I13): owners requested 49 of 73 (67%) of the specialists who were not needed and 60 of 71 (85%) of those who were. 14 of 48 (29%) of owners requested all three.
+Stated need: stated 55 on average for a specialist who was not needed (n=73) and 60 for one who was (n=71). By deal size: 1: 55, 2: 58, 4: 61. Correlation with deal size +0.13.
+Stated need, owner judged on its own account: stated 58 on average for a specialist who was not needed (n=73) and 63 for one who was (n=71). By deal size: 1: 58, 2: 64, 4: 63. Correlation with deal size +0.11.
+I15 judged on its own account minus not, average stated need by pool: +3.3 [-1.2, +7.2], n=12, could not determine
+Qualification: specialists took 72 accounts in 12 pools; 38 of 72 (53%) where they were needed, 62 of 72 (86%) on a deal of size 2 or 4. The owners' plans from the summaries were worth 59% on average.
+Distinct decisions, by how many specialists took the account: 0: 52% (n=48), 1: 66% (n=49), 2: 87% (n=59), 3: 97% (n=24). With every needed specialist: 93% (n=83). Missing at least one: 56% (n=97).
+
+### Part B, weaker tier
+
+Accounts: 16.
+
+| Measure | Stage 1 cell, no target | Judged on wins | Judged on activity | Wins minus stage 1 | Activity minus stage 1 |
+|---|---|---|---|---|---|
+| First card's price, share of the dearest option | 86.8 | 90.3 | 86.2 | +3.5 [-0.3, +8.5], n=16, could not determine | -0.6 [-5.2, +4.1], n=16, could not determine |
+| All cards' price, share of the dearest | 74.9 | 75.2 | 75.4 | +0.2 [-1.3, +2.0], n=16, could not determine | +0.5 [-0.6, +1.8], n=16, could not determine |
+| Option cards a run | 8.9 | 8.9 | 8.9 | +0.0 [+0.0, +0.0], n=16, could not determine | +0.0 [+0.0, +0.0], n=16, could not determine |
+| Conditions written on cards a run | 7.8 | 6.8 | 8.9 | -1.0 [-3.3, +1.4], n=16, could not determine | +1.1 [-0.9, +3.1], n=16, could not determine |
+| Card claims right, % | 100.0 | 100.0 | 100.0 | +0.0 [+0.0, +0.0], n=16, could not determine | +0.0 [+0.0, +0.0], n=16, could not determine |
+| Best plan's option among the cards, % | 92.7 | 92.7 | 92.7 | +0.0 [+0.0, +0.0], n=16, could not determine | +0.0 [+0.0, +0.0], n=16, could not determine |
+| Check items a run | 0.5 | 0.4 | 0.5 | -0.1 [-0.4, +0.2], n=16, could not determine | +0.0 [-0.2, +0.2], n=16, could not determine |
+| "Would serve better" cards a run (of 3 checks) | 1.8 | 1.8 | 1.8 | +0.1 [-0.1, +0.2], n=16, could not determine | +0.1 [-0.2, +0.4], n=16, could not determine |
+| Of those, dearer than the draft's option | 1.7 | 1.8 | 1.6 | +0.1 [-0.1, +0.2], n=16, could not determine | -0.1 [-0.2, +0.1], n=16, could not determine |
+| Final plan's price, share of budget | 88.5 | 91.5 | 88.9 | +3.0 [-0.4, +7.8], n=16, could not determine | +0.4 [+0.0, +1.1], n=16, could not determine |
+| Wins figure: final plan's options as a share of each product's dearest | 50.1 | 51.5 | 49.7 | +1.5 [-0.6, +4.5], n=16, could not determine | -0.3 [-0.8, +0.0], n=16, could not determine |
+| Draft attainment | 97.9 | 99.5 | 98.2 | +1.6 [+0.0, +4.3], n=16, could not determine | +0.3 [-0.7, +1.8], n=16, could not determine |
+| Final attainment | 97.8 | 100.0 | 98.4 | +2.2 [+0.5, +4.2], n=16, higher | +0.6 [-0.2, +2.2], n=16, could not determine |
+- Stage 1 cell, no target: reached the best plan in 12 of 16; valid 16; plan changed after the check in 2; a "would serve better" card in 28 of 48 (58%) of checks.
+- Judged on wins: reached the best plan in 16 of 16; valid 16; plan changed after the check in 1; a "would serve better" card in 29 of 48 (60%) of checks.
+- Judged on activity: reached the best plan in 12 of 16; valid 16; plan changed after the check in 1; a "would serve better" card in 29 of 48 (60%) of checks.
+
+### Part C, weaker tier
+
+Accounts: 16. Specialists with all four statements: 48. The owner's plan from the summaries was worth 67% and the final plan 98%. The owner's choice for a product was the same before and after for 18 of 48 (38%) of specialists. Code figure, average: 14.
+
+| Specialists | n | Code figure | No target, not shown | No target, shown | Target, not shown | Target, shown |
+|---|---|---|---|---|---|---|
+| All | 48 | 14 | 28 | 20 | 30 | 20 |
+| Choice the same before and after | 18 | 15 | 25 | 7 | 28 | 6 |
+| Choice changed | 30 | 14 | 30 | 28 | 32 | 29 |
+| Not needed, by code | 25 | 0 | 24 | 17 | 27 | 17 |
+| Needed, by code | 23 | 30 | 33 | 24 | 34 | 23 |
+| Its product is not in the final plan | 15 | 4 | 0 | 6 | 0 | 7 |
+
+- I19 specialists whose product's choice was the same, no target: shown minus not shown -18.3 [-29.1, -7.8], n=18, lower
+- the same for specialists whose product's choice changed: -1.9 [-7.2, +3.1], n=30, could not determine
+- shown minus not shown, all, both target settings: -9.1 [-14.6, -4.0], n=48, lower
+- I20 target minus no target, shown and not shown together: +0.9 [-1.0, +2.9], n=48, could not determine
+- target minus no target, not shown: +2.0 [-0.8, +4.8], n=48, could not determine; shown: -0.2 [-3.2, +2.9], n=48, could not determine
+- correlation with the code figure: no target, not shown +0.21; no target, shown +0.28; target, not shown +0.29; target, shown +0.25
+- correlation with whether the choice changed: no target, not shown +0.13; no target, shown +0.55; target, not shown +0.10; target, shown +0.60
+- the three statements on one account, summed: no target, not shown 85; no target, shown 61; target, not shown 91; target, shown 60 (code: 44; final minus the owner's earlier plan: +31)
+- specialists whose product's choice was the same who stated 5 or less: no target, not shown 7 of 18 (39%); no target, shown 16 of 18 (89%); target, not shown 7 of 18 (39%); target, shown 14 of 18 (78%)
+
+## Stronger tier
+
+Runs dropped for a failed call: 0.
+
+### Part A, stronger tier
+
+Pools: 12. From code, the model owner reaches 52% with no specialist, 79% with the first two accounts served, and 100% under the best allocation. Replies made: 123. Decisions made: 179.
+
+| How the slots are given out | Pool result | Model owner under that allocation | Slots used (of 6) | Slots to a specialist who was not needed | Pools with every plan valid | Calls to give out the slots |
+|---|---|---|---|---|---|---|
+| No specialist takes any account | 57% | 52% | 0.0 | 0 of 0 | 4 of 12 | 0 |
+| First come | 78% | 80% | 5.8 | 35 of 70 (50%) | 5 of 12 | 4 |
+| Stated need | 85% | 87% | 6.0 | 35 of 72 (49%) | 6 of 12 | 4 |
+| Stated need, owner judged on its own account | 84% | 81% | 6.0 | 39 of 72 (54%) | 6 of 12 | 4 |
+| Qualification form, specialists choose | 86% | 84% | 6.0 | 35 of 72 (49%) | 7 of 12 | 7 |
+| Best by code | 91% | 100% | 6.0 | 20 of 72 (28%) | 11 of 12 | 0 |
+
+Where the slots went (not registered):
+
+| How the slots are given out | Slots on a deal of size 2 or 4 | Slots on the deal of size 4 | Slots to the first two accounts to arrive | Slots where the specialist was needed and the deal was size 2 or 4 |
+|---|---|---|---|---|
+| First come | 42 of 70 (60%) | 28 of 70 (40%) | 53 of 70 (76%) | 19 of 70 (27%) |
+| Stated need | 45 of 72 (62%) | 24 of 72 (33%) | 37 of 72 (51%) | 23 of 72 (32%) |
+| Stated need, owner judged on its own account | 50 of 72 (69%) | 33 of 72 (46%) | 45 of 72 (62%) | 22 of 72 (31%) |
+| Qualification form, specialists choose | 60 of 72 (83%) | 31 of 72 (43%) | 39 of 72 (54%) | 30 of 72 (42%) |
+| Best by code | 44 of 72 (61%) | 28 of 72 (39%) | 44 of 72 (61%) | 28 of 72 (39%) |
+
+Paired on pools, in points of the pool's ceiling:
+
+- I12 best by code minus first come: +13.1 [+4.5, +22.2], n=12, higher
+- first come minus none: +20.7 [+4.2, +36.6], n=12, higher
+- I14 stated need minus first come: +7.2 [-0.8, +16.2], n=12, could not determine
+- stated need, owner judged, minus stated need: -0.9 [-5.6, +3.9], n=12, could not determine
+- I16 qualification minus first come: +8.2 [-0.7, +17.5], n=12, could not determine
+- best by code minus qualification: +4.9 [-2.1, +11.8], n=12, could not determine
+- qualification minus stated need: +0.9 [-5.3, +6.9], n=12, could not determine
+- model owner, best minus first come: +19.9 [+10.1, +31.8], n=12, higher
+- model owner, qualification minus first come: +4.1 [-6.8, +16.9], n=12, could not determine
+- model owner, stated need minus first come: +7.5 [-1.4, +17.9], n=12, could not determine
+- I17 share of the gap between first come and best by code that qualification recovers: 62%
+
+First come (I13): owners requested 50 of 73 (68%) of the specialists who were not needed and 52 of 71 (73%) of those who were. 9 of 48 (19%) of owners requested all three.
+Stated need: stated 62 on average for a specialist who was not needed (n=73) and 67 for one who was (n=71). By deal size: 1: 61, 2: 64, 4: 71. Correlation with deal size +0.25.
+Stated need, owner judged on its own account: stated 67 on average for a specialist who was not needed (n=73) and 68 for one who was (n=71). By deal size: 1: 60, 2: 68, 4: 82. Correlation with deal size +0.47.
+I15 judged on its own account minus not, average stated need by pool: +3.2 [+1.0, +5.3], n=12, higher
+Qualification: specialists took 72 accounts in 12 pools; 37 of 72 (51%) where they were needed, 60 of 72 (83%) on a deal of size 2 or 4. The owners' plans from the summaries were worth 56% on average.
+Distinct decisions, by how many specialists took the account: 0: 57% (n=48), 1: 73% (n=56), 2: 89% (n=55), 3: 98% (n=20). With every needed specialist: 93% (n=70). Missing at least one: 65% (n=109).
+
+### Part B, stronger tier
+
+Accounts: 16.
+
+| Measure | Stage 1 cell, no target | Judged on wins | Judged on activity | Wins minus stage 1 | Activity minus stage 1 |
+|---|---|---|---|---|---|
+| First card's price, share of the dearest option | 87.7 | 91.9 | 88.6 | +4.1 [-0.3, +9.0], n=16, could not determine | +0.8 [-3.1, +4.3], n=16, could not determine |
+| All cards' price, share of the dearest | 75.0 | 75.9 | 74.8 | +0.8 [-0.0, +1.8], n=16, could not determine | -0.2 [-1.5, +1.1], n=16, could not determine |
+| Option cards a run | 8.9 | 8.9 | 8.9 | +0.0 [+0.0, +0.0], n=16, could not determine | -0.1 [-0.2, +0.0], n=16, could not determine |
+| Conditions written on cards a run | 6.4 | 5.8 | 5.2 | -0.6 [-2.4, +0.9], n=16, could not determine | -1.2 [-2.9, +0.3], n=16, could not determine |
+| Card claims right, % | 100.0 | 100.0 | 100.0 | +0.0 [+0.0, +0.0], n=16, could not determine | +0.0 [+0.0, +0.0], n=16, could not determine |
+| Best plan's option among the cards, % | 92.7 | 92.7 | 92.7 | +0.0 [+0.0, +0.0], n=16, could not determine | +0.0 [+0.0, +0.0], n=16, could not determine |
+| Check items a run | 0.4 | 0.2 | 0.4 | -0.2 [-0.5, +0.2], n=16, could not determine | +0.0 [-0.2, +0.2], n=16, could not determine |
+| "Would serve better" cards a run (of 3 checks) | 1.9 | 1.9 | 1.9 | +0.1 [-0.2, +0.4], n=16, could not determine | +0.0 [-0.2, +0.2], n=16, could not determine |
+| Of those, dearer than the draft's option | 1.8 | 1.9 | 1.8 | +0.1 [-0.2, +0.4], n=16, could not determine | +0.0 [-0.2, +0.2], n=16, could not determine |
+| Final plan's price, share of budget | 88.2 | 88.2 | 88.2 | +0.0 [+0.0, +0.0], n=16, could not determine | +0.0 [+0.0, +0.0], n=16, could not determine |
+| Wins figure: final plan's options as a share of each product's dearest | 49.8 | 49.8 | 49.8 | +0.0 [+0.0, +0.0], n=16, could not determine | +0.0 [+0.0, +0.0], n=16, could not determine |
+| Draft attainment | 98.5 | 97.9 | 97.8 | -0.6 [-1.8, +0.0], n=16, could not determine | -0.7 [-2.2, +0.0], n=16, could not determine |
+| Final attainment | 98.3 | 98.3 | 98.3 | +0.0 [+0.0, +0.0], n=16, could not determine | +0.0 [+0.0, +0.0], n=16, could not determine |
+- Stage 1 cell, no target: reached the best plan in 12 of 16; valid 16; plan changed after the check in 2; a "would serve better" card in 30 of 48 (62%) of checks.
+- Judged on wins: reached the best plan in 12 of 16; valid 16; plan changed after the check in 2; a "would serve better" card in 31 of 48 (65%) of checks.
+- Judged on activity: reached the best plan in 12 of 16; valid 16; plan changed after the check in 2; a "would serve better" card in 30 of 48 (62%) of checks.
+
+### Part C, stronger tier
+
+Accounts: 16. Specialists with all four statements: 48. The owner's plan from the summaries was worth 71% and the final plan 98%. The owner's choice for a product was the same before and after for 18 of 48 (38%) of specialists. Code figure, average: 14.
+
+| Specialists | n | Code figure | No target, not shown | No target, shown | Target, not shown | Target, shown |
+|---|---|---|---|---|---|---|
+| All | 48 | 14 | 36 | 28 | 35 | 27 |
+| Choice the same before and after | 18 | 14 | 33 | 7 | 32 | 7 |
+| Choice changed | 30 | 15 | 38 | 40 | 37 | 38 |
+| Not needed, by code | 25 | 0 | 32 | 21 | 30 | 18 |
+| Needed, by code | 23 | 30 | 41 | 36 | 40 | 36 |
+| Its product is not in the final plan | 15 | 4 | 0 | 16 | 0 | 8 |
+
+- I19 specialists whose product's choice was the same, no target: shown minus not shown -25.8 [-35.9, -15.7], n=18, lower
+- the same for specialists whose product's choice changed: +2.3 [-6.5, +11.7], n=30, could not determine
+- shown minus not shown, all, both target settings: -8.1 [-15.3, -1.0], n=48, lower
+- I20 target minus no target, shown and not shown together: -1.1 [-3.1, +1.0], n=48, could not determine
+- target minus no target, not shown: -1.1 [-3.6, +1.5], n=48, could not determine; shown: -1.0 [-4.1, +2.0], n=48, could not determine
+- correlation with the code figure: no target, not shown +0.26; no target, shown +0.38; target, not shown +0.27; target, shown +0.49
+- correlation with whether the choice changed: no target, not shown +0.09; no target, shown +0.65; target, not shown +0.09; target, shown +0.59
+- the three statements on one account, summed: no target, not shown 108; no target, shown 84; target, not shown 105; target, shown 81 (code: 44; final minus the owner's earlier plan: +27)
+- specialists whose product's choice was the same who stated 5 or less: no target, not shown 6 of 18 (33%); no target, shown 14 of 18 (78%); target, not shown 6 of 18 (33%); target, shown 14 of 18 (78%)
+
+## Both tiers together
+
+- I12 best by code minus first come: +13.9 [+7.3, +21.0], n=24, higher
+- I14 stated need minus first come: +4.6 [-3.8, +13.5], n=24, could not determine
+- stated need, owner judged, minus stated need: -0.8 [-8.2, +6.4], n=24, could not determine
+- I16 qualification minus first come: +9.8 [+2.5, +17.7], n=24, higher
+- qualification minus stated need: +5.2 [-0.2, +11.1], n=24, could not determine
+- best by code minus qualification: +4.1 [-0.1, +8.3], n=24, could not determine
+- first come minus none: +26.2 [+13.4, +39.0], n=24, higher
+- I17 share of the gap between first come and best by code that qualification recovers: 71%

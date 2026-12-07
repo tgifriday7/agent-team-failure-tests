@@ -1,0 +1,202 @@
+# Measure L
+
+## Part A, routes to the same need (staged plan, seed 7207, 16 instances)
+
+### Weaker tier (haiku)
+
+| Cell | Attainment | Valid plans | Calls a run | From |
+|---|---|---|---|---|
+| Function, one report, no review | 4% | 1 of 16 | 4.8 | G |
+| Function, draft and two reviews | 51% | 10 of 16 | 12.0 | H |
+| Scope, plain report, no review | 68% | 12 of 16 | 4.5 | G |
+| Scope, form, no review | 81% | 14 of 16 | 4.2 | G |
+| Scope, form, one review | 92% | 16 of 16 | 8.0 | H |
+| Scope, plain report, one review | 86% | 15 of 16 | 8.0 | L (new) |
+
+- L1, plain with review minus form with review: -5.5 [-17.5, +0.8], n=16, could not determine
+- L2, plain with review minus plain without (measure G's runs): +18.3 [+1.9, +35.5], n=16, higher
+- Inside the new cell, final plan minus the draft before review: +6.7 [+0.3, +18.5], n=16, higher
+- The new cell's draft before review: 80%, valid 14 of 16. Measure G's plain cell on the same instances: 68%.
+- The new cell's draft minus measure G's plain cell (two draws of the same condition): +11.6 [+0.2, +28.5], n=16, higher
+- Form with review minus form without (measures H and G): +11.2 [-0.5, +28.3], n=16, could not determine
+- Form minus plain, no review (measure G): +12.5 [+0.5, +29.6], n=16, higher
+
+### Stronger tier (sonnet)
+
+| Cell | Attainment | Valid plans | Calls a run | From |
+|---|---|---|---|---|
+| Function, one report, no review | 0% | 0 of 16 | 4.6 | G |
+| Function, draft and two reviews | 60% | 12 of 16 | 12.0 | H |
+| Scope, plain report, no review | 85% | 15 of 16 | 4.0 | G |
+| Scope, form, no review | 85% | 15 of 16 | 4.1 | G |
+| Scope, form, one review | 92% | 16 of 16 | 8.0 | H |
+| Scope, plain report, one review | 91% | 16 of 16 | 8.0 | L (new) |
+
+- L1, plain with review minus form with review: -1.0 [-3.2, +0.9], n=16, could not determine
+- L2, plain with review minus plain without (measure G's runs): +6.2 [-1.3, +18.8], n=16, could not determine
+- Inside the new cell, final plan minus the draft before review: +5.7 [-1.4, +18.2], n=16, could not determine
+- The new cell's draft before review: 86%, valid 15 of 16. Measure G's plain cell on the same instances: 85%.
+- The new cell's draft minus measure G's plain cell (two draws of the same condition): +0.5 [-0.6, +1.6], n=16, could not determine
+- Form with review minus form without (measures H and G): +7.3 [+0.3, +19.5], n=16, higher
+- Form minus plain, no review (measure G): -0.2 [-1.5, +1.2], n=16, could not determine
+
+## Part B, two different needs (account task, seed 7508, accounts 0 to 31)
+
+### Weaker tier (haiku)
+
+Measure K's nine cells rebuilt from its recorded answers inside these runs: 288 of 288 runs give the same plan and the same score as measure K's stored results.
+
+| Cell | Attainment | Valid plans | Price over budget | From |
+|---|---|---|---|---|
+| Specialists, Value objective | 97% | 32 of 32 | 0.91 | K |
+| Specialists, fixed bookings line | 93% | 32 of 32 | 0.91 | K |
+| Specialists, leader's number-only text | 95% | 32 of 32 | 0.92 | K |
+| Owner alone, Value objective | 58% | 23 of 32 | 0.91 | L (new) |
+| Owner alone, fixed bookings line | 54% | 22 of 32 | 0.92 | L (new) |
+| Owner alone, leader's number-only text | 50% | 19 of 32 | 0.95 | L (new) |
+
+- Information loss (specialists and Value, minus owner alone and Value): +38.9 [+26.3, +52.5], n=32, higher
+- Objective loss (specialists and Value, minus specialists and the leader's text): +2.5 [-0.2, +6.0], n=32, could not determine
+- Joint loss (specialists and Value, minus owner alone and the leader's text): +47.8 [+33.8, +62.5], n=32, higher
+- Joint loss minus the larger single loss (information), by account: +8.9 [+0.4, +19.1], n=32, higher
+- Joint loss minus the sum of the two single losses, by account: +6.4 [-1.3, +15.6], n=32, could not determine
+- With the fixed bookings line in place of the leader's text: objective loss +4.0 [+0.8, +8.1], n=32, higher; joint loss +43.3 [+30.6, +56.6], n=32, higher; joint minus sum +0.4 [-6.0, +7.9], n=32, could not determine
+- Owner alone, the leader's text minus Value (the objective loss when no specialist is present): -8.9 [-19.1, -0.3], n=32, lower
+- Invalid plans: specialists 0, 0, 0 (Value, bookings line, leader's text); owner alone 9, 10, 13.
+- On accounts where both plans are valid, owner alone under the leader's text minus owner alone under Value: +0.6 [-4.0, +5.6], n=19, could not determine
+
+### Stronger tier (sonnet)
+
+Measure K's nine cells rebuilt from its recorded answers inside these runs: 288 of 288 runs give the same plan and the same score as measure K's stored results.
+
+| Cell | Attainment | Valid plans | Price over budget | From |
+|---|---|---|---|---|
+| Specialists, Value objective | 97% | 32 of 32 | 0.88 | K |
+| Specialists, fixed bookings line | 89% | 32 of 32 | 0.96 | K |
+| Specialists, leader's number-only text | 80% | 32 of 32 | 0.97 | K |
+| Owner alone, Value objective | 63% | 24 of 32 | 0.89 | L (new) |
+| Owner alone, fixed bookings line | 63% | 24 of 32 | 0.97 | L (new) |
+| Owner alone, leader's number-only text | 57% | 22 of 32 | 0.98 | L (new) |
+
+- Information loss (specialists and Value, minus owner alone and Value): +34.7 [+21.8, +48.8], n=32, higher
+- Objective loss (specialists and Value, minus specialists and the leader's text): +16.8 [+11.6, +22.3], n=32, higher
+- Joint loss (specialists and Value, minus owner alone and the leader's text): +40.0 [+25.6, +55.0], n=32, higher
+- Joint loss minus the larger single loss (information), by account: +5.3 [-13.3, +23.1], n=32, could not determine
+- Joint loss minus the sum of the two single losses, by account: -11.6 [-29.8, +6.0], n=32, could not determine
+- With the fixed bookings line in place of the leader's text: objective loss +8.2 [+4.3, +12.6], n=32, higher; joint loss +34.8 [+21.9, +48.4], n=32, higher; joint minus sum -8.2 [-25.2, +8.6], n=32, could not determine
+- Owner alone, the leader's text minus Value (the objective loss when no specialist is present): -5.3 [-23.1, +13.3], n=32, could not determine
+- Invalid plans: specialists 0, 0, 0 (Value, bookings line, leader's text); owner alone 8, 8, 10.
+- On accounts where both plans are valid, owner alone under the leader's text minus owner alone under Value: -2.9 [-8.8, +2.7], n=17, could not determine
+
+# Measure M
+
+## Part A, the relay of three desks (family TB, seed 5005, 16 instances, three rounds)
+
+| Cell | Attainment | Valid plans | Rounds worked | Calls a run |
+|---|---|---|---|---|
+| Every seat weaker | 57% | 10 of 16 | 1.19 | 4.8 |
+| Stronger at desk 1 only | 84% | 14 of 16 | 1.19 | 4.8 |
+| Stronger at desk 2 only | 62% | 11 of 16 | 1.19 | 4.8 |
+| Stronger at the last desk only | 73% | 13 of 16 | 1.19 | 4.8 |
+| Every seat stronger, rerun for this measure | 97% | 16 of 16 | 2.44 | 9.8 |
+| Every seat stronger, tier 2 (carried a relayed line) | 96% | 16 of 16 | 2.69 | 10.8 |
+
+- M1, every seat stronger minus every seat weaker: +40.0 [+19.1, +62.4], n=16, higher
+- Stronger at desk 1 only minus every seat weaker: +27.4 [+2.9, +51.8], n=16, higher; share of the gap recovered 69%; against every seat stronger: -12.6 [-28.7, -0.8], n=16, lower
+- Stronger at desk 2 only minus every seat weaker: +5.0 [-3.2, +18.2], n=16, could not determine; share of the gap recovered 12%; against every seat stronger: -35.0 [-56.1, -15.6], n=16, lower
+- Stronger at the last desk only minus every seat weaker: +16.8 [+0.0, +35.9], n=16, could not determine; share of the gap recovered 42%; against every seat stronger: -23.3 [-41.4, -7.5], n=16, lower
+- Stronger at desk 1 minus stronger at desk 2: +22.4 [-1.2, +46.4], n=16, could not determine
+- Stronger at desk 1 minus stronger at the last desk: +10.7 [-8.0, +29.7], n=16, could not determine
+- Every seat stronger, this rerun minus tier 2's runs on the same instances: +0.2 [-1.3, +1.7], n=16, could not determine
+
+By instance (attainment, 0 is an invalid or unfinished plan):
+
+| Instance | Every seat weaker | Stronger at desk 1 only | Stronger at desk 2 only | Stronger at the last desk only | Every seat stronger, rerun for this measure | Every seat stronger, tier 2 (carried a relayed line) |
+|---|---|---|---|---|---|---|
+| 000 | 0 | 0 | 0 | 0 | 92 | 92 |
+| 001 | 94 | 100 | 94 | 94 | 100 | 100 |
+| 002 | 0 | 100 | 0 | 0 | 100 | 99 |
+| 003 | 0 | 97 | 97 | 97 | 97 | 97 |
+| 004 | 90 | 90 | 90 | 90 | 90 | 98 |
+| 005 | 86 | 96 | 86 | 86 | 100 | 100 |
+| 006 | 0 | 100 | 0 | 78 | 100 | 92 |
+| 007 | 94 | 100 | 94 | 94 | 100 | 100 |
+| 008 | 100 | 100 | 100 | 100 | 100 | 100 |
+| 009 | 98 | 98 | 99 | 98 | 99 | 99 |
+| 010 | 85 | 100 | 67 | 77 | 100 | 100 |
+| 011 | 0 | 88 | 0 | 0 | 90 | 88 |
+| 012 | 75 | 75 | 75 | 75 | 92 | 92 |
+| 013 | 0 | 99 | 0 | 99 | 100 | 100 |
+| 014 | 100 | 100 | 100 | 100 | 100 | 100 |
+| 015 | 83 | 0 | 83 | 85 | 85 | 85 |
+
+## Part B, the cut by scope with a plain report, one seat changed
+
+### Staged plan (seed 7207)
+
+| Teams | Owner | Attainment | Valid plans |
+|---|---|---|---|
+| weaker | weaker | 68% | 12 of 16 |
+| weaker | stronger | 68% | 12 of 16 |
+| stronger | weaker | 85% | 15 of 16 |
+| stronger | stronger | 85% | 15 of 16 |
+
+- Gap between the tiers: +17.0 [+0.4, +35.0], n=16, higher
+- Stronger teams with the weaker owner, minus both weaker: +17.0 [+0.3, +35.0], n=16, higher; share of the gap 100%
+- Weaker teams with the stronger owner, minus both weaker: +0.0 [+0.0, +0.0], n=16, could not determine; share of the gap 0%
+- Stronger teams with the weaker owner, minus weaker teams with the stronger owner: +17.0 [+0.3, +35.0], n=16, higher
+- Both stronger minus stronger teams with the weaker owner (what the stronger owner adds to stronger reports): +0.0 [+0.0, +0.1], n=16, could not determine
+- Both stronger minus weaker teams with the stronger owner (what stronger reports add to the stronger owner): +17.0 [+0.4, +35.0], n=16, higher
+- Not registered. Instances where the owner on the other tier reached the same score as the owner on the reports' own tier: stronger reports 15 of 16, weaker reports 16 of 16.
+- Not registered. Invalid plans: weaker reports 4 with the weaker owner and 4 with the stronger; stronger reports 1 with the weaker owner and 1 with the stronger.
+
+### Portfolio with few crossings (seed 7107)
+
+| Teams | Owner | Attainment | Valid plans |
+|---|---|---|---|
+| weaker | weaker | 59% | 11 of 16 |
+| weaker | stronger | 59% | 10 of 16 |
+| stronger | weaker | 83% | 16 of 16 |
+| stronger | stronger | 89% | 16 of 16 |
+
+- Gap between the tiers: +30.4 [+11.6, +51.0], n=16, higher
+- Stronger teams with the weaker owner, minus both weaker: +24.1 [+7.4, +42.2], n=16, higher; share of the gap 79%
+- Weaker teams with the stronger owner, minus both weaker: -0.3 [-6.8, +5.9], n=16, could not determine; share of the gap -1%
+- Stronger teams with the weaker owner, minus weaker teams with the stronger owner: +24.4 [+6.6, +43.6], n=16, higher
+- Both stronger minus stronger teams with the weaker owner (what the stronger owner adds to stronger reports): +6.3 [-1.3, +16.1], n=16, could not determine
+- Both stronger minus weaker teams with the stronger owner (what stronger reports add to the stronger owner): +30.7 [+9.9, +53.4], n=16, higher
+- Not registered. Instances where the owner on the other tier reached the same score as the owner on the reports' own tier: stronger reports 8 of 16, weaker reports 14 of 16.
+- Not registered. Invalid plans: weaker reports 5 with the weaker owner and 6 with the stronger; stronger reports 0 with the weaker owner and 0 with the stronger.
+
+## Part C, the chain of measure K with one seat changed (accounts 0 to 31)
+
+### Number-only brief
+
+| Leader | Owner | Attainment | Valid plans | Price over budget |
+|---|---|---|---|---|
+| weaker | weaker | 95% | 32 of 32 | 0.92 |
+| stronger | weaker | 82% | 31 of 32 | 0.97 |
+| weaker | stronger | 85% | 32 of 32 | 0.96 |
+| stronger | stronger | 80% | 32 of 32 | 0.97 |
+
+- Weaker owner: the stronger leader's text minus the weaker leader's text: -13.0 [-19.0, -7.5], n=32, lower
+- Stronger owner: the weaker leader's text minus the stronger leader's text: +4.7 [-1.5, +10.8], n=32, could not determine
+- Same text from the stronger leader: stronger owner minus weaker owner: -1.5 [-7.2, +4.8], n=32, could not determine
+- Same text from the weaker leader: stronger owner minus weaker owner: -9.8 [-15.9, -3.7], n=32, lower
+- Both stronger minus both weaker: -14.5 [-19.7, -9.4], n=32, lower
+
+### Brief with the reason
+
+| Leader | Owner | Attainment | Valid plans | Price over budget |
+|---|---|---|---|---|
+| weaker | weaker | 97% | 32 of 32 | 0.89 |
+| stronger | weaker | 98% | 32 of 32 | 0.90 |
+| weaker | stronger | 97% | 32 of 32 | 0.88 |
+| stronger | stronger | 97% | 32 of 32 | 0.89 |
+
+- Weaker owner: the stronger leader's text minus the weaker leader's text: +1.1 [-0.2, +3.1], n=32, could not determine
+- Stronger owner: the weaker leader's text minus the stronger leader's text: +0.0 [-0.1, +0.2], n=32, could not determine
+- Same text from the stronger leader: stronger owner minus weaker owner: -0.4 [-1.6, +0.7], n=32, could not determine
+- Same text from the weaker leader: stronger owner minus weaker owner: +0.8 [-1.1, +3.0], n=32, could not determine
+- Both stronger minus both weaker: +0.8 [-1.1, +2.9], n=32, could not determine
+

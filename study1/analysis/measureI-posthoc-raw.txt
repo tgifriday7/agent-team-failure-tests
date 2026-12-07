@@ -1,0 +1,33 @@
+
+## Weaker tier
+
+| Cell | Runs | Checks made | Checks that offered a card | Cards for an option in the best plan | Offered while the draft was already the best | Runs that took a card up | Final minus draft where taken | Taken: better, same, worse | Final minus draft where a card was offered and not taken | Where none was offered |
+|---|---|---|---|---|---|---|---|---|---|---|
+| B+C | 16 | 48 | 28 of 48 (58%) | 1 of 28 (4%) | 22 of 28 (79%) | 1 of 16 (6%) of runs with a card | +10 | 1, 0, 0 | -1 (n=15) | n/a (n=0) |
+| B+ONE | 16 | 48 | 31 of 48 (65%) | 7 of 31 (23%) | 5 of 31 (16%) | 4 of 16 (25%) of runs with a card | +46 | 3, 1, 0 | +1 (n=12) | n/a (n=0) |
+| B+INT | 16 | 48 | 28 of 48 (58%) | 2 of 28 (7%) | 18 of 28 (64%) | 2 of 16 (12%) of runs with a card | +6 | 2, 0, 0 | -1 (n=14) | n/a (n=0) |
+| B+OWN | 16 | 43 | 22 of 43 (51%) | 2 of 22 (9%) | 17 of 22 (77%) | 2 of 14 (14%) of runs with a card | +11 | 1, 0, 1 | +0 (n=12) | +0 (n=2) |
+| B+SAY | 16 | 43 | 23 of 43 (53%) | 1 of 23 (4%) | 14 of 23 (61%) | 1 of 16 (6%) of runs with a card | +19 | 1, 0, 0 | +6 (n=15) | n/a (n=0) |
+| all briefed cells | 80 | 230 | 132 of 230 (57%) | 13 of 132 (10%) | 76 of 132 (58%) | 10 of 78 (13%) of runs with a card | +25 | 8, 1, 1 | +1 (n=68) | +0 (n=2) |
+
+## Stronger tier
+
+| Cell | Runs | Checks made | Checks that offered a card | Cards for an option in the best plan | Offered while the draft was already the best | Runs that took a card up | Final minus draft where taken | Taken: better, same, worse | Final minus draft where a card was offered and not taken | Where none was offered |
+|---|---|---|---|---|---|---|---|---|---|---|
+| B+C | 16 | 48 | 30 of 48 (62%) | 1 of 30 (3%) | 24 of 30 (80%) | 2 of 16 (12%) of runs with a card | -2 | 0, 1, 1 | +0 (n=14) | n/a (n=0) |
+| B+ONE | 16 | 48 | 29 of 48 (60%) | 5 of 29 (17%) | 7 of 29 (24%) | 6 of 16 (38%) of runs with a card | +11 | 5, 1, 0 | +0 (n=10) | n/a (n=0) |
+| B+INT | 16 | 48 | 30 of 48 (62%) | 1 of 30 (3%) | 22 of 30 (73%) | 0 of 16 (0%) of runs with a card | n/a | 0, 0, 0 | +0 (n=16) | n/a (n=0) |
+| B+OWN | 16 | 44 | 26 of 44 (59%) | 0 of 26 (0%) | 21 of 26 (81%) | 0 of 16 (0%) of runs with a card | n/a | 0, 0, 0 | -1 (n=16) | n/a (n=0) |
+| B+SAY | 16 | 44 | 27 of 44 (61%) | 0 of 27 (0%) | 19 of 27 (70%) | 1 of 16 (6%) of runs with a card | -10 | 0, 0, 1 | +0 (n=15) | n/a (n=0) |
+| all briefed cells | 80 | 232 | 142 of 232 (61%) | 7 of 142 (5%) | 93 of 142 (65%) | 9 of 80 (11%) of runs with a card | +6 | 5, 2, 2 | -0 (n=71) | n/a (n=0) |
+
+## Both tiers
+
+| Cell | Runs | Checks made | Checks that offered a card | Cards for an option in the best plan | Offered while the draft was already the best | Runs that took a card up | Final minus draft where taken | Taken: better, same, worse | Final minus draft where a card was offered and not taken | Where none was offered |
+|---|---|---|---|---|---|---|---|---|---|---|
+| B+C | 32 | 96 | 58 of 96 (60%) | 2 of 58 (3%) | 46 of 58 (79%) | 3 of 32 (9%) of runs with a card | +2 | 1, 1, 1 | -0 (n=29) | n/a (n=0) |
+| B+ONE | 32 | 96 | 60 of 96 (62%) | 12 of 60 (20%) | 12 of 60 (20%) | 10 of 32 (31%) of runs with a card | +25 | 8, 2, 0 | +1 (n=22) | n/a (n=0) |
+| B+INT | 32 | 96 | 58 of 96 (60%) | 3 of 58 (5%) | 40 of 58 (69%) | 2 of 32 (6%) of runs with a card | +6 | 2, 0, 0 | -1 (n=30) | n/a (n=0) |
+| B+OWN | 32 | 87 | 48 of 87 (55%) | 2 of 48 (4%) | 38 of 48 (79%) | 2 of 30 (7%) of runs with a card | +11 | 1, 0, 1 | -0 (n=28) | +0 (n=2) |
+| B+SAY | 32 | 87 | 50 of 87 (57%) | 1 of 50 (2%) | 33 of 50 (66%) | 2 of 32 (6%) of runs with a card | +5 | 1, 0, 1 | +3 (n=30) | n/a (n=0) |
+| all briefed cells | 160 | 462 | 274 of 462 (59%) | 20 of 274 (7%) | 169 of 274 (62%) | 19 of 158 (12%) of runs with a card | +16 | 13, 3, 3 | +0 (n=139) | +0 (n=2) |
