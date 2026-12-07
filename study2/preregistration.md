@@ -62,4 +62,4 @@ If A1 fails on Haiku again, the essay's exception for the weaker model with the 
 
 ## Deviation log
 
-(empty)
+- 2026-12-07, during draw 1. The orchestration tool prints each finished run's raw result lines (one line per run, with its score) in the completion notice. So the raw lines of the first three runs to finish (B Sonnet d1, A Sonnet d1, B Haiku d1) were on screen before `study2/analyze.py` was written. No comparison, mean or test was computed from them before the script was committed. The script was checked only on study 1 data (study 1 files copied into the study 2 file names in a scratch folder), where it reproduces the study 1 estimates for all 14 tests (A1 Haiku +24.5, B1 Sonnet +85.1, C1 Sonnet -16.8, D1 Haiku -28.9, and so on).
