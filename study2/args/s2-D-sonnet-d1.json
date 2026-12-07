@@ -1,0 +1,41 @@
+{
+ "mode": "run",
+ "compact": true,
+ "model": "sonnet",
+ "effort": "low",
+ "maxCalls": 280,
+ "label": "s2-D-sonnet-d1",
+ "cells": [
+  {
+   "family": "TD",
+   "size": "m",
+   "params": {},
+   "n": 16,
+   "skip": 0,
+   "take": 16,
+   "seed": 8004,
+   "forms": [
+    "td_team"
+   ],
+   "conds": [
+    "L0",
+    "G2"
+   ]
+  },
+  {
+   "family": "TD",
+   "size": "m",
+   "params": {},
+   "n": 16,
+   "skip": 0,
+   "take": 16,
+   "seed": 8004,
+   "forms": [
+    "td_shared"
+   ],
+   "conds": [
+    "G2"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "mode": "run",
+ "compact": true,
+ "model": "haiku",
+ "effort": "low",
+ "maxCalls": 320,
+ "label": "s2-B-haiku-d1",
+ "cells": [
+  {
+   "family": "TG",
+   "size": "std",
+   "n": 16,
+   "skip": 0,
+   "take": 16,
+   "seed": 8207,
+   "forms": [
+    "tg_ref",
+    "tg_team",
+    "tg_scope"
+   ],
+   "conds": [
+    "CLEAN"
+   ]
+  },
+  {
+   "family": "TG",
+   "size": "std",
+   "n": 16,
+   "skip": 0,
+   "take": 16,
+   "seed": 8207,
+   "forms": [
+    "tg_scope"
+   ],
+   "conds": [
+    "CLEAN+H3"
+   ]
+  }
+ ]
+}

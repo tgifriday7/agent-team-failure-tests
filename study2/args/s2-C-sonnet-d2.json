@@ -1,0 +1,24 @@
+{
+ "mode": "run",
+ "compact": true,
+ "model": "sonnet",
+ "effort": "low",
+ "maxCalls": 750,
+ "label": "s2-C-sonnet-d2",
+ "cells": [
+  {
+   "family": "TS",
+   "size": "std",
+   "seed": 8508,
+   "n": 34,
+   "skip": 0,
+   "take": 32,
+   "forms": [
+    "ts_chain"
+   ],
+   "conds": [
+    "CLEAN"
+   ]
+  }
+ ]
+}

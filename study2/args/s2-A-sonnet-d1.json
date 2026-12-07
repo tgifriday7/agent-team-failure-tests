@@ -1,0 +1,70 @@
+{
+ "mode": "run",
+ "compact": true,
+ "model": "sonnet",
+ "effort": "low",
+ "maxCalls": 600,
+ "label": "s2-A-sonnet-d1",
+ "cells": [
+  {
+   "family": "TF",
+   "size": "few",
+   "n": 16,
+   "skip": 0,
+   "take": 16,
+   "seed": 8107,
+   "forms": [
+    "te_ref",
+    "te_team"
+   ],
+   "conds": [
+    "CLEAN"
+   ]
+  },
+  {
+   "family": "TF",
+   "size": "few",
+   "n": 16,
+   "skip": 0,
+   "take": 16,
+   "seed": 8107,
+   "forms": [
+    "tf_scope"
+   ],
+   "conds": [
+    "CLEAN",
+    "CLEAN+H"
+   ]
+  },
+  {
+   "family": "TF",
+   "size": "many",
+   "n": 16,
+   "skip": 0,
+   "take": 16,
+   "seed": 8107,
+   "forms": [
+    "te_ref",
+    "te_team"
+   ],
+   "conds": [
+    "CLEAN"
+   ]
+  },
+  {
+   "family": "TF",
+   "size": "many",
+   "n": 16,
+   "skip": 0,
+   "take": 16,
+   "seed": 8107,
+   "forms": [
+    "tf_scope"
+   ],
+   "conds": [
+    "CLEAN",
+    "CLEAN+H"
+   ]
+  }
+ ]
+}
