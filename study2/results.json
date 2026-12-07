@@ -1,0 +1,744 @@
+{
+ "complete": true,
+ "tests": [
+  {
+   "test": "A1",
+   "tier": "haiku",
+   "treatment": "tf_scope|CLEAN",
+   "comparison": "te_team|CLEAN",
+   "files": [
+    "s2-A-haiku-d1.json",
+    "s2-A-haiku-d2.json"
+   ],
+   "n": 16,
+   "pairs": 64,
+   "est": 28.1,
+   "lo": 12.5,
+   "hi": 44.6,
+   "p": 0.005584716796875,
+   "predicted": 1,
+   "means_by_draw": {
+    "tf_scope|CLEAN": {
+     "d1": [
+      41.8,
+      32
+     ],
+     "d2": [
+      42.3,
+      32
+     ]
+    },
+    "te_team|CLEAN": {
+     "d1": [
+      16.4,
+      32
+     ],
+     "d2": [
+      11.4,
+      32
+     ]
+    }
+   },
+   "excluded_flag": [],
+   "p_holm": 0.01116943359375,
+   "verdict": "replicates"
+  },
+  {
+   "test": "A1",
+   "tier": "sonnet",
+   "treatment": "tf_scope|CLEAN",
+   "comparison": "te_team|CLEAN",
+   "files": [
+    "s2-A-sonnet-d1.json",
+    "s2-A-sonnet-d2.json"
+   ],
+   "n": 16,
+   "pairs": 64,
+   "est": 61.4,
+   "lo": 54.9,
+   "hi": 69.0,
+   "p": 3.0517578125e-05,
+   "predicted": 1,
+   "means_by_draw": {
+    "tf_scope|CLEAN": {
+     "d1": [
+      80.5,
+      32
+     ],
+     "d2": [
+      72.3,
+      32
+     ]
+    },
+    "te_team|CLEAN": {
+     "d1": [
+      14.8,
+      32
+     ],
+     "d2": [
+      15.2,
+      32
+     ]
+    }
+   },
+   "excluded_flag": [],
+   "p_holm": 0.00042724609375,
+   "verdict": "replicates"
+  },
+  {
+   "test": "A2",
+   "tier": "haiku",
+   "treatment": "tf_scope|CLEAN+H",
+   "comparison": "te_team|CLEAN",
+   "files": [
+    "s2-A-haiku-d1.json",
+    "s2-A-haiku-d2.json"
+   ],
+   "n": 16,
+   "pairs": 64,
+   "est": 49.2,
+   "lo": 35.9,
+   "hi": 60.0,
+   "p": 6.103515625e-05,
+   "predicted": 1,
+   "means_by_draw": {
+    "tf_scope|CLEAN+H": {
+     "d1": [
+      61.2,
+      32
+     ],
+     "d2": [
+      65.1,
+      32
+     ]
+    },
+    "te_team|CLEAN": {
+     "d1": [
+      16.4,
+      32
+     ],
+     "d2": [
+      11.4,
+      32
+     ]
+    }
+   },
+   "excluded_flag": [],
+   "p_holm": 0.00042724609375,
+   "verdict": "replicates"
+  },
+  {
+   "test": "A2",
+   "tier": "sonnet",
+   "treatment": "tf_scope|CLEAN+H",
+   "comparison": "te_team|CLEAN",
+   "files": [
+    "s2-A-sonnet-d1.json",
+    "s2-A-sonnet-d2.json"
+   ],
+   "n": 16,
+   "pairs": 64,
+   "est": 59.3,
+   "lo": 48.5,
+   "hi": 68.1,
+   "p": 3.0517578125e-05,
+   "predicted": 1,
+   "means_by_draw": {
+    "tf_scope|CLEAN+H": {
+     "d1": [
+      72.7,
+      32
+     ],
+     "d2": [
+      76.0,
+      32
+     ]
+    },
+    "te_team|CLEAN": {
+     "d1": [
+      14.8,
+      32
+     ],
+     "d2": [
+      15.2,
+      32
+     ]
+    }
+   },
+   "excluded_flag": [],
+   "p_holm": 0.00042724609375,
+   "verdict": "replicates"
+  },
+  {
+   "test": "B1",
+   "tier": "haiku",
+   "treatment": "tg_scope|CLEAN",
+   "comparison": "tg_team|CLEAN",
+   "files": [
+    "s2-B-haiku-d1.json",
+    "s2-B-haiku-d2.json"
+   ],
+   "n": 16,
+   "pairs": 32,
+   "est": 61.5,
+   "lo": 41.7,
+   "hi": 76.3,
+   "p": 0.0001220703125,
+   "predicted": 1,
+   "means_by_draw": {
+    "tg_scope|CLEAN": {
+     "d1": [
+      67.5,
+      16
+     ],
+     "d2": [
+      67.0,
+      16
+     ]
+    },
+    "tg_team|CLEAN": {
+     "d1": [
+      11.4,
+      16
+     ],
+     "d2": [
+      0.0,
+      16
+     ]
+    }
+   },
+   "excluded_flag": [],
+   "p_holm": 0.000732421875,
+   "verdict": "replicates"
+  },
+  {
+   "test": "B1",
+   "tier": "sonnet",
+   "treatment": "tg_scope|CLEAN",
+   "comparison": "tg_team|CLEAN",
+   "files": [
+    "s2-B-sonnet-d1.json",
+    "s2-B-sonnet-d2.json"
+   ],
+   "n": 16,
+   "pairs": 32,
+   "est": 78.7,
+   "lo": 66.9,
+   "hi": 86.9,
+   "p": 3.0517578125e-05,
+   "predicted": 1,
+   "means_by_draw": {
+    "tg_scope|CLEAN": {
+     "d1": [
+      84.6,
+      16
+     ],
+     "d2": [
+      84.2,
+      16
+     ]
+    },
+    "tg_team|CLEAN": {
+     "d1": [
+      5.6,
+      16
+     ],
+     "d2": [
+      5.8,
+      16
+     ]
+    }
+   },
+   "excluded_flag": [],
+   "p_holm": 0.00042724609375,
+   "verdict": "replicates"
+  },
+  {
+   "test": "C1",
+   "tier": "haiku",
+   "treatment": "ts_chain|L1",
+   "comparison": "ts_chain|VALUE",
+   "files": [
+    "s2-C-haiku-d1.json",
+    "s2-C-haiku-d2.json"
+   ],
+   "n": 32,
+   "pairs": 64,
+   "est": -4.0,
+   "lo": -6.6,
+   "hi": -0.3,
+   "p": 0.02158489207553962,
+   "predicted": 0,
+   "means_by_draw": {
+    "ts_chain|L1": {
+     "d1": [
+      91.7,
+      32
+     ],
+     "d2": [
+      92.3,
+      32
+     ]
+    },
+    "ts_chain|VALUE": {
+     "d1": [
+      95.0,
+      32
+     ],
+     "d2": [
+      96.9,
+      32
+     ]
+    }
+   },
+   "excluded_flag": [],
+   "p_holm": 0.02158489207553962,
+   "verdict": "effect, sign -"
+  },
+  {
+   "test": "C1",
+   "tier": "sonnet",
+   "treatment": "ts_chain|L1",
+   "comparison": "ts_chain|VALUE",
+   "files": [
+    "s2-C-sonnet-d1.json",
+    "s2-C-sonnet-d2.json"
+   ],
+   "n": 32,
+   "pairs": 64,
+   "est": -3.7,
+   "lo": -6.0,
+   "hi": -2.0,
+   "p": 0.00039499802500987495,
+   "predicted": -1,
+   "means_by_draw": {
+    "ts_chain|L1": {
+     "d1": [
+      95.1,
+      32
+     ],
+     "d2": [
+      92.4,
+      32
+     ]
+    },
+    "ts_chain|VALUE": {
+     "d1": [
+      97.6,
+      32
+     ],
+     "d2": [
+      97.3,
+      32
+     ]
+    }
+   },
+   "excluded_flag": [],
+   "p_holm": 0.0012999935000325,
+   "verdict": "replicates"
+  },
+  {
+   "test": "C2",
+   "tier": "haiku",
+   "treatment": "ts_chain|L2",
+   "comparison": "ts_chain|L1",
+   "files": [
+    "s2-C-haiku-d1.json",
+    "s2-C-haiku-d2.json"
+   ],
+   "n": 32,
+   "pairs": 64,
+   "est": 5.5,
+   "lo": 3.0,
+   "hi": 8.2,
+   "p": 0.0002599987000065,
+   "predicted": 0,
+   "means_by_draw": {
+    "ts_chain|L2": {
+     "d1": [
+      97.5,
+      32
+     ],
+     "d2": [
+      97.3,
+      32
+     ]
+    },
+    "ts_chain|L1": {
+     "d1": [
+      91.7,
+      32
+     ],
+     "d2": [
+      92.3,
+      32
+     ]
+    }
+   },
+   "excluded_flag": [],
+   "p_holm": 0.0012999935000325,
+   "verdict": "effect, sign +"
+  },
+  {
+   "test": "C2",
+   "tier": "sonnet",
+   "treatment": "ts_chain|L2",
+   "comparison": "ts_chain|L1",
+   "files": [
+    "s2-C-sonnet-d1.json",
+    "s2-C-sonnet-d2.json"
+   ],
+   "n": 32,
+   "pairs": 64,
+   "est": 3.8,
+   "lo": 2.0,
+   "hi": 6.2,
+   "p": 0.00030999845000774994,
+   "predicted": 1,
+   "means_by_draw": {
+    "ts_chain|L2": {
+     "d1": [
+      97.6,
+      32
+     ],
+     "d2": [
+      97.5,
+      32
+     ]
+    },
+    "ts_chain|L1": {
+     "d1": [
+      95.1,
+      32
+     ],
+     "d2": [
+      92.4,
+      32
+     ]
+    }
+   },
+   "excluded_flag": [],
+   "p_holm": 0.0012999935000325,
+   "verdict": "replicates"
+  },
+  {
+   "test": "D1",
+   "tier": "haiku",
+   "treatment": "td_team|G2",
+   "comparison": "td_team|L0",
+   "files": [
+    "s2-D-haiku-d1.json",
+    "s2-D-haiku-d2.json"
+   ],
+   "n": 16,
+   "pairs": 32,
+   "est": -29.6,
+   "lo": -37.3,
+   "hi": -22.2,
+   "p": 3.0517578125e-05,
+   "predicted": -1,
+   "means_by_draw": {
+    "td_team|G2": {
+     "d1": [
+      69.9,
+      16
+     ],
+     "d2": [
+      70.6,
+      16
+     ]
+    },
+    "td_team|L0": {
+     "d1": [
+      99.8,
+      16
+     ],
+     "d2": [
+      100.0,
+      16
+     ]
+    }
+   },
+   "excluded_flag": [],
+   "p_holm": 0.00042724609375,
+   "verdict": "replicates"
+  },
+  {
+   "test": "D1",
+   "tier": "sonnet",
+   "treatment": "td_team|G2",
+   "comparison": "td_team|L0",
+   "files": [
+    "s2-D-sonnet-d1.json",
+    "s2-D-sonnet-d2.json"
+   ],
+   "n": 16,
+   "pairs": 32,
+   "est": -29.3,
+   "lo": -36.2,
+   "hi": -23.3,
+   "p": 3.0517578125e-05,
+   "predicted": -1,
+   "means_by_draw": {
+    "td_team|G2": {
+     "d1": [
+      70.4,
+      16
+     ],
+     "d2": [
+      70.8,
+      16
+     ]
+    },
+    "td_team|L0": {
+     "d1": [
+      99.9,
+      16
+     ],
+     "d2": [
+      99.9,
+      16
+     ]
+    }
+   },
+   "excluded_flag": [],
+   "p_holm": 0.00042724609375,
+   "verdict": "replicates"
+  },
+  {
+   "test": "D2",
+   "tier": "haiku",
+   "treatment": "td_shared|G2",
+   "comparison": "td_team|G2",
+   "files": [
+    "s2-D-haiku-d1.json",
+    "s2-D-haiku-d2.json"
+   ],
+   "n": 16,
+   "pairs": 32,
+   "est": 29.6,
+   "lo": 22.2,
+   "hi": 37.3,
+   "p": 3.0517578125e-05,
+   "predicted": 1,
+   "means_by_draw": {
+    "td_shared|G2": {
+     "d1": [
+      100.0,
+      16
+     ],
+     "d2": [
+      99.8,
+      16
+     ]
+    },
+    "td_team|G2": {
+     "d1": [
+      69.9,
+      16
+     ],
+     "d2": [
+      70.6,
+      16
+     ]
+    }
+   },
+   "excluded_flag": [],
+   "p_holm": 0.00042724609375,
+   "verdict": "replicates"
+  },
+  {
+   "test": "D2",
+   "tier": "sonnet",
+   "treatment": "td_shared|G2",
+   "comparison": "td_team|G2",
+   "files": [
+    "s2-D-sonnet-d1.json",
+    "s2-D-sonnet-d2.json"
+   ],
+   "n": 16,
+   "pairs": 32,
+   "est": 29.3,
+   "lo": 23.3,
+   "hi": 36.3,
+   "p": 3.0517578125e-05,
+   "predicted": 1,
+   "means_by_draw": {
+    "td_shared|G2": {
+     "d1": [
+      100.0,
+      16
+     ],
+     "d2": [
+      100.0,
+      16
+     ]
+    },
+    "td_team|G2": {
+     "d1": [
+      70.4,
+      16
+     ],
+     "d2": [
+      70.8,
+      16
+     ]
+    }
+   },
+   "excluded_flag": [],
+   "p_holm": 0.00042724609375,
+   "verdict": "replicates"
+  }
+ ],
+ "secondary": {
+  "L2_carries_reason": {
+   "haiku-d1": "32 of 32",
+   "haiku-d2": "32 of 32",
+   "sonnet-d1": "32 of 32",
+   "sonnet-d2": "32 of 32"
+  },
+  "draw_agreement": {
+   "haiku A te_team|CLEAN": {
+    "n": 16,
+    "r": 0.53,
+    "mean_abs_diff": 11.2
+   },
+   "haiku A tf_scope|CLEAN": {
+    "n": 16,
+    "r": 0.71,
+    "mean_abs_diff": 18.1
+   },
+   "haiku A tf_scope|CLEAN+H": {
+    "n": 16,
+    "r": 0.32,
+    "mean_abs_diff": 23.2
+   },
+   "haiku A te_ref|CLEAN": {
+    "n": 16,
+    "r": 0.6,
+    "mean_abs_diff": 0.2
+   },
+   "haiku B tg_ref|CLEAN": {
+    "n": 16,
+    "r": -0.39,
+    "mean_abs_diff": 3.1
+   },
+   "haiku B tg_team|CLEAN": {
+    "n": 16,
+    "r": null,
+    "mean_abs_diff": 11.4
+   },
+   "haiku B tg_scope|CLEAN": {
+    "n": 16,
+    "r": 0.29,
+    "mean_abs_diff": 23.9
+   },
+   "haiku B tg_scope|CLEAN+H3": {
+    "n": 16,
+    "r": 0.38,
+    "mean_abs_diff": 6.7
+   },
+   "haiku C ts_chain|VALUE": {
+    "n": 32,
+    "r": 0.06,
+    "mean_abs_diff": 5.3
+   },
+   "haiku C ts_chain|L1": {
+    "n": 32,
+    "r": 0.08,
+    "mean_abs_diff": 8.8
+   },
+   "haiku C ts_chain|L2": {
+    "n": 32,
+    "r": 0.51,
+    "mean_abs_diff": 2.4
+   },
+   "haiku D td_team|L0": {
+    "n": 16,
+    "r": null,
+    "mean_abs_diff": 0.2
+   },
+   "haiku D td_team|G2": {
+    "n": 16,
+    "r": 0.92,
+    "mean_abs_diff": 2.3
+   },
+   "haiku D td_shared|G2": {
+    "n": 16,
+    "r": null,
+    "mean_abs_diff": 0.2
+   },
+   "sonnet A te_team|CLEAN": {
+    "n": 16,
+    "r": 0.22,
+    "mean_abs_diff": 18.1
+   },
+   "sonnet A tf_scope|CLEAN": {
+    "n": 16,
+    "r": 0.36,
+    "mean_abs_diff": 15.1
+   },
+   "sonnet A tf_scope|CLEAN+H": {
+    "n": 16,
+    "r": 0.86,
+    "mean_abs_diff": 4.9
+   },
+   "sonnet A te_ref|CLEAN": {
+    "n": 16,
+    "r": -0.3,
+    "mean_abs_diff": 25.2
+   },
+   "sonnet B tg_ref|CLEAN": {
+    "n": 16,
+    "r": -0.07,
+    "mean_abs_diff": 8.4
+   },
+   "sonnet B tg_team|CLEAN": {
+    "n": 16,
+    "r": -0.07,
+    "mean_abs_diff": 11.4
+   },
+   "sonnet B tg_scope|CLEAN": {
+    "n": 16,
+    "r": 0.05,
+    "mean_abs_diff": 11.2
+   },
+   "sonnet B tg_scope|CLEAN+H3": {
+    "n": 16,
+    "r": 0.9,
+    "mean_abs_diff": 1.2
+   },
+   "sonnet C ts_chain|VALUE": {
+    "n": 32,
+    "r": 0.59,
+    "mean_abs_diff": 1.6
+   },
+   "sonnet C ts_chain|L1": {
+    "n": 32,
+    "r": 0.05,
+    "mean_abs_diff": 8.4
+   },
+   "sonnet C ts_chain|L2": {
+    "n": 32,
+    "r": 0.52,
+    "mean_abs_diff": 1.5
+   },
+   "sonnet D td_team|L0": {
+    "n": 16,
+    "r": 0.62,
+    "mean_abs_diff": 0.0
+   },
+   "sonnet D td_team|G2": {
+    "n": 16,
+    "r": 0.75,
+    "mean_abs_diff": 4.6
+   },
+   "sonnet D td_shared|G2": {
+    "n": 16,
+    "r": -0.07,
+    "mean_abs_diff": 0.1
+   }
+  }
+ },
+ "method": "instance unit; sizes and draws averaged within instance; two-sided sign-flip (exact n<=20, else 200,000 flips); BCa 10,000; Holm over 14"
+}

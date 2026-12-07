@@ -4,7 +4,7 @@ Tests of teams of AI agents on planning problems with known best answers, run to
 
 This repository is the record behind the essay "Nobody Was Afraid" by Brandon Freitag (workthatholds.com). It holds the registered predictions, the code that built every task and scored every answer, the analysis, the full agent transcripts, and an independent re-analysis.
 
-**Read `LIMITS.md` before citing any figure.** Study 1 is exploratory. `CLAIMS.md` lists every headline claim with how it was tested and whether it survives a stricter analysis.
+**Read `LIMITS.md` before citing any figure.** Study 1 is exploratory. Study 2 is a registered replication of four of its results. `CLAIMS.md` lists every headline claim with how it was tested, whether it survives a stricter analysis, and what the replication found.
 
 ## What was done
 
@@ -12,7 +12,9 @@ Teams of agents chose projects to fund, options to offer a customer and similar 
 
 Study 1 ran from 2026-12-01 to 2026-12-04: 192 workflow runs and 28,571 agent calls. This repository publishes 186 runs and 27,832 calls; the 8 runs of a case audit that used unpublished case material are left out.
 
-An AI assistant designed, built, ran and analyzed the study under the owner's direction. `LIMITS.md` says what that means for the results.
+Study 2 ran on 2026-12-07: 16 workflow runs and 5,854 agent calls, all published. It reran four results on fresh instances with two draws each, under a registration committed before the first run. Three repeated at close to their study 1 size; the fourth, a sales target passed down without its reason, repeated in direction at about a fifth of its study 1 size on the stronger model. See `study2/results.md`.
+
+An AI assistant designed, built, ran and analyzed both studies under the owner's direction. `LIMITS.md` says what that means for the results.
 
 ## Layout
 
@@ -24,6 +26,9 @@ An AI assistant designed, built, ran and analyzed the study under the owner's di
 | `study1/data/` | Per-run results and analysis outputs |
 | `study1/analysis/` | The written analysis of each test |
 | `study1/transcripts/` | Every agent call: the exact task text it received and everything it returned. See `study1/transcripts/README.md` |
+| `study2/preregistration.md` | The study 2 registration, committed before any study 2 call, with its deviation log |
+| `study2/results.md` | Study 2 results; `study2/analyze.py` reproduces them from `study2/data/` |
+| `study2/transcripts/` | Every study 2 agent call, in the study 1 format |
 | `reanalysis/` | The re-analysis: per-model estimates, intervals clustered by instance, permutation tests and a multiple-comparison correction |
 | `runner/` | Reruns any study 1 run against the public Claude API |
 | `CLAIMS.md` | Every headline claim, how it was tested, and whether it holds |
@@ -47,4 +52,4 @@ ANTHROPIC_API_KEY=... node run_api.mjs --run <runId> --out results.jsonl
 
 ## License
 
-Code (`study1/harness/`, `reanalysis/`, `runner/`): MIT. Text, data and transcripts: CC BY 4.0. See `LICENSE`.
+Code (`study1/harness/`, `study2/analyze.py`, `reanalysis/`, `runner/`): MIT. Text, data and transcripts: CC BY 4.0. See `LICENSE`.
